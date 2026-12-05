@@ -4,7 +4,7 @@
 {% block content %}
 <div class="page-head">
   <h1>Find a counter before the round starts</h1>
-  <p>Three ways in. Start from your plan, from what is beating you, or from one enemy unit.</p>
+  <p>Four ways in. Start from your plan, from what is beating you, from one enemy unit, or from the techs to buy.</p>
 </div>
 <div class="doors">
   <section class="door">
@@ -26,6 +26,13 @@
     <div class="cell">
       <p>Pick one enemy unit and see what works against it, under which conditions. {{ counts.units }} units, {{ counts.matchups }} matchups.</p>
       <ul class="jumps">{% for e in enemies %}<li><a href="matchups.html#{{ e.unit.id }}">{{ e.unit.name }}</a></li>{% endfor %}</ul>
+    </div>
+  </section>
+  <section class="door">
+    <a class="band" href="upgrades.html">Upgrades</a>
+    <div class="cell">
+      <p>See which tech to buy first on each unit, which ones pay off only in certain fights, and which techs work together across units. {{ counts.techsets }} units, {{ counts.tech_synergies }} tech synergies.</p>
+      <ul class="jumps">{% for row in intents %}{% for id in row.intent.core %}<li><a href="upgrades.html#up-{{ id }}">{{ unit_name(id) }}</a></li>{% endfor %}{% endfor %}<li><a href="upgrades.html#tech-synergies">Tech synergies</a></li></ul>
     </div>
   </section>
 </div>
@@ -52,6 +59,11 @@
       <h2>Patch</h2>
       <p>{{ m.validated(meta.live_patch) }} shows the live patch the entry was last checked against.</p>
       <p>When a later patch changes a unit the entry depends on, the entry shows a <span class="badge review">needs review</span> warning until someone rechecks it.</p>
+    </div>
+    <div>
+      <h2>Upgrades</h2>
+      <p><b>Core</b> is the standard buy once you field several of the unit; <b>1st</b>, <b>2nd</b> and <b>3rd</b> give the order. <b>Strong</b> is a good buy with no set order. <b>Situational</b> pays off only in the fight described. <b>Beginner trap</b> looks good but costs more than it returns.</p>
+      <p>A tech synergy carries two verdicts. <b>Works</b> says whether it happens in the game: confirmed by the game, or reported by players and guides. <b>Worth it</b> says whether it pays for its supply.</p>
     </div>
   </div>
   {% if meta.next_announced %}<p class="note">{{ meta.next_announced }}</p>{% endif %}

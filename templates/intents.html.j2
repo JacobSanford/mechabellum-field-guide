@@ -12,8 +12,8 @@
   <div class="band"><h2>{{ i.title | replace('I want to ', '') | replace('I want ', '') }}</h2><span class="looks">{{ i.summary }}</span></div>
   <div class="cell">
     <p class="cell-label">Core units</p>
-    <ul class="answers">{% for id in i.core %}<li><span class="units">{{ m.unit(id) }}</span>{{ m.upgrade(id, i.upgrades) }}</li>{% endfor %}</ul>
-    {% if i.partners %}<div class="sub"><p class="cell-label">Partners</p><ul class="answers partners">{% for id in i.partners %}<li><span class="units partners">{{ m.unit(id) }}</span>{{ m.upgrade(id, i.upgrades) }}</li>{% endfor %}</ul></div>{% endif %}
+    <ul class="answers">{% for id in i.core %}<li><span class="units">{{ m.unit(id, as_answer=true) }}</span>{{ m.upgrade(id, i.upgrades) }}</li>{% endfor %}</ul>
+    {% if i.partners %}<div class="sub"><p class="cell-label">Partners</p><ul class="answers partners">{% for id in i.partners %}<li><span class="units partners">{{ m.unit(id, as_answer=true) }}</span>{{ m.upgrade(id, i.upgrades) }}</li>{% endfor %}</ul></div>{% endif %}
     {% set shown = namespace(refs=[]) %}{% for id in i.core + (i.partners or []) %}{% set shown.refs = shown.refs + upgrade_path(id, i.upgrades) %}{% endfor %}
     {% set extra = (i.tech_directions or []) | reject('in', shown.refs) | list %}
     {% if extra %}<div class="sub"><p class="cell-label">Also worth knowing</p><p class="techs-line">{{ m.techs(extra) }}</p></div>{% endif %}

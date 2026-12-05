@@ -335,7 +335,7 @@ The armature is a four-column grid shared by column heads, answer rows and chart
 
 Rows stack with a 0.4rem gap of Warm Paper between them. Cells pad 0.85rem by 1rem and divide with 1px hairlines. The page gutter is clamp(1rem, 3vw, 2.5rem); main content caps at 92rem. Page heads end in a 3px heavy rule with 1.25rem below.
 
-Unit counters add a 13.5rem sticky picker column to the left of the chart, with a 2.25rem gap. The home page uses doors: a 17rem shell band beside a white description cell, then a legend in auto-fit columns of at least 14rem.
+Unit counters add a 13.5rem sticky picker column to the left of the chart, with a 2.25rem gap. The home page uses doors: a 17rem shell band beside a white description cell, then a legend in auto-fit columns of at least 14rem: Strength, Confidence, Patch and Upgrades (tiers and the Works and Worth it verdicts).
 
 **Breakpoints.** At 70rem and below the header wraps: brand and stamp on their own lines, tabs below on a row that wraps. At 30rem and below the four tabs form a 2x2 grid of centred cells. At 56rem and below the grid collapses to one column: column heads hide, each band becomes a strip above its cells, cells divide with top hairlines and show their labels, the picker becomes a sticky horizontal chip row on paper, and on Unit counters the page head moves to screen-reader-only so the chosen enemy and its first answer fill the first screen.
 
@@ -364,7 +364,7 @@ The colour block at the left of every answer row.
 
 ### Answer Row
 - **Background:** Row White; four cells with hairline dividers; a footer strip of badges and evidence links in Muted at 0.8rem.
-- **Build cell:** unit name in Title type, linking to its counters entry in ink with a 2px underline on hover (threat-row unit lists behave the same); a one-line why in Ink Two; tech chips below.
+- **Build cell:** unit name in Title type with a 1px resting underline, linking to that unit's Upgrades entry because the unit is the reader's answer (threat and plan answer lists behave the same). A unit shown as an enemy, as in "strong against", links to its counters entry with the title "What beats …"; a one-line why in Ink Two; tech chips below.
 
 ### Enemy Heading
 The chosen enemy's name in Display type, opened by the inline lead-in "Enemy" in small tracked Muted capitals inside the same heading element, followed on the same baseline row by a facts line in 0.92rem Ink Two with values in Ink at 600. A 3px heavy rule closes it. This treatment belongs to the enemy heading on Unit counters.
@@ -381,6 +381,7 @@ The chosen enemy's name in Display type, opened by the inline lead-in "Enemy" in
 ### Picker
 - **Desktop:** a sticky list of unit names at 600 weight; hover fills Row White; the selected unit inverts to Shell Black with Shell Paper text.
 - **Phone:** a horizontal chip row with 1.5px Heavy Rule outlines.
+- **Search:** "/" focuses the box anywhere on the page; Enter opens the first match. With no match, the list says the unit has no counter entry and links to "I'm losing to…". A link to a unit without an entry shows the first enemy under a status line that says so.
 
 ### Badges and Chips
 - **Badge:** Barlow 600 at 0.76rem, 1.5px border, square. High confidence is solid green; medium is a 3px double Ink Two border; low and unvalidated are dotted; patch-sensitive is dashed; checked-patch is solid Ink Two; needs review is dashed blue on the blue tint.
@@ -391,7 +392,7 @@ The chosen enemy's name in Display type, opened by the inline lead-in "Enemy" in
 A Review Tint panel with a 1.5px dashed Review Blue border, 0.88rem text, bold lead "Needs review:" and a list of the patch changes behind it. It sits in the row footer, under an enemy's summary, or under a threat.
 
 ### Door (home page)
-A 17rem Shell Black band holding the sheet title at 1.9rem as a link, beside a white cell with a description and jump chips. On hover the band shifts to Shell Hover and underlines at 2px.
+Four doors, one per sheet: I want to…, I'm losing to…, Unit counters and Upgrades. Each is a 17rem Shell Black band holding the sheet title at 1.9rem as a link, beside a white cell with a description and jump chips. On hover the band shifts to Shell Hover and underlines at 2px.
 
 ### Tech Pictogram
 Original line drawings, one per tech effect, from `src/mfg/icons.py`, each drawn from what the tech does.
@@ -401,7 +402,7 @@ Original line drawings, one per tech effect, from `src/mfg/icons.py`, each drawn
 - **Delivery:** one hidden SVG sprite inlined at the top of every page; each icon is a `<use>` of its frame, glyph and badge.
 
 ### Upgrade Line
-Under every recommended unit on plans, threats and unit counters: a "Tech first" label in 0.74rem tracked Muted capitals linking to the unit's Upgrades entry, then one to three tech names (pictogram plus the name at 600, unboxed) joined by inline SVG arrows in a second grid column, so wrapped techs align under the first. Each arrow stays on the line of the tech it leads to. With no standard first tech it reads "No standard first tech; pick by the fight" in Muted. On unit counters, a tech the matchup depends on replaces the line and keeps the boxed Tech chip, under its own "Techs in play" label (the chips can be the enemy's techs).
+Under every recommended unit on plans, threats and unit counters: a plain "Tech first" label in 0.74rem tracked Muted capitals, then one to three tech names (pictogram plus the name at 600, unboxed). Each tech name links to the unit's Upgrades entry and carries its effect as a tooltip; on the Upgrades page itself the names are plain text joined by inline SVG arrows in a second grid column, so wrapped techs align under the first. Each arrow stays on the line of the tech it leads to. With no standard first tech it reads "No standard first tech; pick by the fight" in Muted. On unit counters, a tech the matchup depends on replaces the line and keeps the boxed Tech chip, under its own "Techs in play" label (the chips can be the enemy's techs).
 
 ### Tech Chain
 A 1.5px Heavy Rule box holding unit nodes in Title type capitals, joined by arrows that carry the producing tech's pictogram, name and a Muted note on the rank of the units it makes. A combination uses the same box with its techs and owners.
@@ -410,7 +411,7 @@ A 1.5px Heavy Rule box holding unit nodes in Title type capitals, joined by arro
 Two badges on every tech synergy, in the Badge style. Works: confirmed is solid green, reported is a solid Ink Two outline, unverified is a Rule outline in Muted. Works badges stay solid: dashes and dots keep their review and confidence meanings, and the badge words carry the verdict. Worth it: strong is solid Ink, situational is an Ink outline, the rest are a Rule outline in Muted. Grade hues stay reserved for grades.
 
 ### Upgrades Page
-A Row White tax panel with a 1.5px Heavy Rule border explains the 200-supply tech tax; jump chips list every unit; unit sections flow in 24rem CSS columns, top to bottom, so a short unit leaves no gap. Each section has an ordered buy list (tier in 0.82rem tracked capitals, name with pictogram, effect in Ink Two, Take it / Skip it lines), a "Strong picks, in no set order" list for strong techs without a sourced order, an "Only when the fight calls for it" list, a Beginner trap list and the other techs in a disclosure.
+A Row White tax panel with a 1.5px Heavy Rule border explains the 200-supply tech tax; a search box ("/" to focus, Enter jumps to the first match) filters the jump chips and unit sections; jump chips list every unit; a key under the tax text explains 1st · Core, Strong, Only when and Beginner trap; unit sections flow in 24rem CSS columns, top to bottom, so a short unit leaves no gap. Each section has an ordered buy list (tier in 0.82rem tracked capitals, name with pictogram, effect in Ink Two, Take it / Skip it lines), a "Strong picks, in no set order" list for strong techs without a sourced order, an "Only when the fight calls for it" list, a Beginner trap list and the other techs in a disclosure.
 
 ### Table (sources)
 Full-width on Row White, 0.9rem, hairline row tops, Shell Black head row in Label type.

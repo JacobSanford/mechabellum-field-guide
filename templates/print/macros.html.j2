@@ -45,7 +45,7 @@
 {%- endmacro %}
 
 {% macro works_word(v) -%}
-{{ {'confirmed': 'Confirmed in game text', 'reported': 'Reported, not in game text', 'unverified': 'Not verified'}[v] }}
+{{ {'confirmed': 'Confirmed by the game', 'reported': 'Reported by players and guides', 'unverified': 'Not verified'}[v] }}
 {%- endmacro %}
 
 {% macro worth_word(v) -%}

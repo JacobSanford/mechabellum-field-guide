@@ -84,3 +84,25 @@ def test_sprite_has_every_glyph_in_use(data, tmp_path):
             assert f'id="ti-g-{t["icon"]["glyph"]}"' in html
             if "badge" in t["icon"]:
                 assert f'id="ti-b-{t["icon"]["badge"]}"' in html
+
+
+def test_recommended_units_open_their_upgrades_entry(data, tmp_path):
+    render(load(data), tmp_path / "site")
+    threats = _page(tmp_path, "threats.html")
+    assert 'href="upgrades.html#up-arclight"' in threats
+    assert 'class="unit" href="matchups.html#vulcan"' not in threats
+
+
+def test_home_lists_four_ways_in(data, tmp_path):
+    render(load(data), tmp_path / "site")
+    home = _page(tmp_path, "index.html")
+    assert home.count('class="door"') == 4
+    assert 'href="upgrades.html"' in home
+
+
+def test_tech_names_carry_their_effect_outside_upgrades(data, tmp_path):
+    ds = load(data)
+    render(ds, tmp_path / "site")
+    effect = ds.tech("melting-point/range-enhancement")["effect"]
+    assert f'title="{effect}"' in _page(tmp_path, "intents.html")
+    assert 'class="tn" href=' not in _page(tmp_path, "upgrades.html")

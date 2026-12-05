@@ -10,13 +10,14 @@
   <nav class="picker" aria-labelledby="picker-title">
     <h2 id="picker-title">Enemy unit</h2>
     <label class="sr-only" for="unit-filter">Find a unit</label>
-    <input id="unit-filter" type="search" placeholder="Find a unit" autocomplete="off" hidden>
+    <input id="unit-filter" type="search" placeholder="Find a unit" aria-keyshortcuts="/" title="Press / to jump here" autocomplete="off" hidden>
     <ul>
       {% for e in enemies %}<li><a href="#{{ e.unit.id }}" data-name="{{ e.unit.name | lower }}">{{ e.unit.name }}</a></li>{% endfor %}
-      <li class="none" hidden>No unit matches.</li>
+      <li class="none" hidden>No counter entry for that unit yet. Try <a href="threats.html">I'm losing to…</a>, which starts from what the enemy army does.</li>
     </ul>
   </nav>
   <div class="enemies">
+  <p id="unit-notice" class="unit-notice" role="status" hidden></p>
   {% for e in enemies %}{% set u = e.unit %}
   <section class="enemy" id="{{ u.id }}" data-name="{{ u.name | lower }}" aria-labelledby="{{ u.id }}-title">
     <div class="enemy-head">
@@ -36,7 +37,7 @@
     <article class="answer grade-{{ g }} rel-{{ c.relation }}">
       <div class="band">{% if c.relation == 'contextual' %}Situational{% elif c.relation == 'even' %}Even{% else %}{{ c.grade }}{% endif %}</div>
       <div class="cell build">
-        <h3>{{ m.unit(row.answer) }}</h3>
+        <h3>{{ m.unit(row.answer, as_answer=true) }}</h3>
         <p class="why">{{ c.why }}</p>
         {% if not (c.techs and c.techs.subject) %}{{ m.upgrade(row.answer) }}{% endif %}
         {% if c.techs %}<p class="techs-line"><span class="up-label">Techs in play</span> {{ m.techs(c.techs.subject | default([]) + c.techs.object | default([])) }}</p>{% endif %}

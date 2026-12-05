@@ -12,7 +12,7 @@
   <div class="band"><h2>{{ t.title }}</h2><span class="looks">{{ t.looks_like }}</span></div>
   <div class="cell">
     <p class="cell-label">First answers</p>
-    <ul class="answers">{% for id in t.candidates %}<li><span class="units">{{ m.unit(id) }}</span>{{ m.upgrade(id, t.upgrades) }}</li>{% endfor %}</ul>
+    <ul class="answers">{% for id in t.candidates %}<li><span class="units">{{ m.unit(id, as_answer=true) }}</span>{{ m.upgrade(id, t.upgrades) }}</li>{% endfor %}</ul>
   </div>
   <div class="cell"><p class="cell-label">You also need</p><p>{{ t.complement }}</p></div>
   <div class="cell"><p class="cell-label">Typical way it fails</p><p>{{ t.failure_mode }}</p></div>

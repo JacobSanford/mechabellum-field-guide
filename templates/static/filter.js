@@ -6,12 +6,20 @@
   const input = document.getElementById("unit-filter");
   const links = Array.from(picker.querySelectorAll("a[href^='#']"));
   const none = picker.querySelector(".none");
+  const notice = document.getElementById("unit-notice");
   const sections = new Map(
     Array.from(document.querySelectorAll("section.enemy")).map((s) => [s.id, s]),
   );
 
   function show(id, animate) {
+    const missing = id !== "" && !sections.has(id);
     if (!sections.has(id)) id = links[0].hash.slice(1);
+    notice.hidden = !missing;
+    if (missing) {
+      const asked = decodeURIComponent(location.hash.slice(1)).replace(/-/g, " ");
+      const shown = links.find((a) => a.hash === `#${id}`).textContent;
+      notice.textContent = `No counter entry for “${asked}” yet. Showing ${shown}.`;
+    }
     for (const [sid, s] of sections) {
       s.hidden = sid !== id;
       s.classList.remove("entering");
@@ -58,6 +66,12 @@
     if (ev.key !== "Enter") return;
     const first = links.find((a) => !a.parentElement.hidden);
     if (first) first.click();
+  });
+
+  addEventListener("keydown", (ev) => {
+    if (ev.key !== "/" || ev.target.closest("input, textarea")) return;
+    ev.preventDefault();
+    input.focus();
   });
 
   show(location.hash.slice(1), false);

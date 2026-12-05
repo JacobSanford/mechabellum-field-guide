@@ -1,5 +1,6 @@
-{% macro unit(id) -%}
-{%- if id in units -%}<a class="unit" href="matchups.html#{{ id }}">{{ unit_name(id) }}</a>
+{% macro unit(id, as_answer=false) -%}
+{%- if as_answer and techset_for[id] is defined -%}<a class="unit" href="upgrades.html#up-{{ id }}" title="{{ unit_name(id) }}: techs and when to buy them">{{ unit_name(id) }}</a>
+{%- elif id in units -%}<a class="unit" href="matchups.html#{{ id }}" title="What beats {{ unit_name(id) }}">{{ unit_name(id) }}</a>
 {%- else -%}<span class="unit">{{ unit_name(id) }}</span>{%- endif -%}
 {%- endmacro %}
 
@@ -8,7 +9,7 @@
 {%- endmacro %}
 
 {% macro techs(refs) -%}
-{% for ref in refs %}{% set t = tech(ref) %}<span class="tech">{{ icon(ref) }}<span>{{ unit_name(ref.split('/')[0]) }}: {{ t.name if t else ref }}</span></span>{% if not loop.last %} {% endif %}{% endfor %}
+{% for ref in refs %}{% set t = tech(ref) %}<span class="tech"{% if t %} title="{{ t.effect }}"{% endif %}>{{ icon(ref) }}<span>{{ unit_name(ref.split('/')[0]) }}: {{ t.name if t else ref }}</span></span>{% if not loop.last %} {% endif %}{% endfor %}
 {%- endmacro %}
 
 {% macro arrow() -%}
@@ -17,14 +18,14 @@
 
 {# One tech with its pictogram; `bare` drops the unit name. #}
 {% macro tech_name(ref) -%}
-{% set t = tech(ref) %}<span class="tn">{{ icon(ref) }}<span>{{ t.name if t else ref }}</span></span>
+{% set t = tech(ref) %}{% if page == 'upgrades.html' %}<span class="tn">{{ icon(ref) }}<span>{{ t.name if t else ref }}</span></span>{% else %}<a class="tn" href="upgrades.html#up-{{ ref.split('/')[0] }}"{% if t %} title="{{ t.effect }}"{% endif %}>{{ icon(ref) }}<span>{{ t.name if t else ref }}</span></a>{% endif %}
 {%- endmacro %}
 
 {# "Upgrade first" line for a recommended unit: the context's list or the unit's own order. #}
 {% macro upgrade(unit_id, upgrades=none) -%}
 {% set path = upgrade_path(unit_id, upgrades) %}
-{% if path %}<p class="upgrade"><a class="up-label" href="upgrades.html#up-{{ unit_id }}" title="All {{ unit_name(unit_id) }} techs">Tech first</a><span class="path">{% for ref in path %}<span class="step">{% if not loop.first %}{{ arrow() }}{% endif %}{{ tech_name(ref) }}</span>{% endfor %}</span></p>
-{% elif techset_for[unit_id] is defined %}{% set strong = techset_for[unit_id].techs | selectattr('tier', 'equalto', 'strong') | list %}<p class="upgrade no-path"><a class="up-label" href="upgrades.html#up-{{ unit_id }}">Tech first</a><span class="path">{% if strong %}<span class="np">No set order; strong picks:</span>{% for t in strong %}<span class="step">{{ tech_name(unit_id ~ '/' ~ t.id) }}</span>{% endfor %}{% else %}<span class="np">No standard first tech; <a href="upgrades.html#up-{{ unit_id }}">pick by the fight</a></span>{% endif %}</span></p>{% endif %}
+{% if path %}<p class="upgrade"><span class="up-label">Tech first</span><span class="path">{% for ref in path %}<span class="step">{% if not loop.first %}{{ arrow() }}{% endif %}{{ tech_name(ref) }}</span>{% endfor %}</span></p>
+{% elif techset_for[unit_id] is defined %}{% set strong = techset_for[unit_id].techs | selectattr('tier', 'equalto', 'strong') | list %}<p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path">{% if strong %}<span class="np">No set order; strong picks:</span>{% for t in strong %}<span class="step">{{ tech_name(unit_id ~ '/' ~ t.id) }}</span>{% endfor %}{% else %}<span class="np">No standard first tech; <a href="upgrades.html#up-{{ unit_id }}">pick by the fight</a></span>{% endif %}</span></p>{% endif %}
 {%- endmacro %}
 
 {% macro tier_label(t) -%}
@@ -33,7 +34,7 @@
 {%- endmacro %}
 
 {% macro works_label(v) -%}
-{% set w = {'confirmed': 'Confirmed in game text', 'reported': 'Reported, not in game text', 'unverified': 'Not verified'} %}<span class="badge works works-{{ v }}" title="Does the interaction happen in the game?">Works: {{ w[v] }}</span>
+{% set w = {'confirmed': 'Confirmed by the game', 'reported': 'Reported by players and guides', 'unverified': 'Not verified'} %}<span class="badge works works-{{ v }}" title="Does the interaction happen in the game?">Works: {{ w[v] }}</span>
 {%- endmacro %}
 
 {% macro worth_label(v) -%}
