@@ -10,6 +10,7 @@
   <nav class="picker" aria-labelledby="picker-title">
     <h2 id="picker-title">Enemy unit</h2>
     <label class="sr-only" for="unit-filter">Find a unit</label>
+    <p id="unit-filter-status" class="sr-only" role="status"></p>
     <input id="unit-filter" type="search" placeholder="Find a unit" aria-keyshortcuts="/" title="Press / to jump here" autocomplete="off" hidden>
     <ul>
       {% for e in enemies %}<li><a href="#{{ e.unit.id }}" data-name="{{ e.unit.name | lower }}">{{ e.unit.name }}</a></li>{% endfor %}
@@ -21,7 +22,7 @@
   {% for e in enemies %}{% set u = e.unit %}
   <section class="enemy" id="{{ u.id }}" data-name="{{ u.name | lower }}" aria-labelledby="{{ u.id }}-title">
     <div class="enemy-head">
-      <h2 id="{{ u.id }}-title"><span class="pre">Enemy</span>{{ u.name }}</h2>
+      <h2 id="{{ u.id }}-title"><span class="pre">Enemy </span>{{ u.name }}</h2>
       <p class="facts">
         <span><b>{{ u.weight | capitalize }} {{ u.movement }}</b> unit</span>
         <span><b>{{ u.squad_size }}</b> per squad</span>

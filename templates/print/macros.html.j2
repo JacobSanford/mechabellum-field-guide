@@ -18,8 +18,8 @@
 {% for ref in refs %}{% set t = tech(ref) %}<span class="tn">{{ icon(ref) }}{{ unit_name(ref.split('/')[0]) }}: {{ t.name if t else ref }}</span>{% if not loop.last %}; {% endif %}{% endfor %}
 {%- endmacro %}
 
-{% macro arrow() -%}
-<svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+{% macro arrow(word='then') -%}
+<span class="sr-only">{{ word }} </span><svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
 {%- endmacro %}
 
 {% macro tech_name(ref) -%}
@@ -54,7 +54,7 @@
 
 {% macro chain(v) -%}
 {% set ts = v.ts %}
-{% if ts.kind == 'chain' %}{% for node in v.path %}{% if node.kind == 'unit' %}<b class="node">{{ unit_name(node.id) }}</b>{% else %} {{ arrow() }} {{ tech_name(node.ref) }}{% if node.rank == 'same' %} <i>same rank</i>{% elif node.rank == 'one' %} <i>rank 1</i>{% endif %} {{ arrow() }} {% endif %}{% endfor %}
+{% if ts.kind == 'chain' %}{% for node in v.path %}{% if node.kind == 'unit' %}<b class="node">{{ unit_name(node.id) }}</b>{% else %} {{ arrow('with') }} {{ tech_name(node.ref) }}{% if node.rank == 'same' %} <i>same rank</i>{% elif node.rank == 'one' %} <i>rank 1</i>{% endif %} {{ arrow('makes') }} {% endif %}{% endfor %}
 {% else %}{% for ref in ts.techs %}{{ tech_name(ref) }} <i>{{ unit_name(ref.split('/')[0]) }}</i>{% if not loop.last %} + {% endif %}{% endfor %}{% if ts.partners %} + {{ units(ts.partners) }}{% endif %}{% endif %}
 {%- endmacro %}
 

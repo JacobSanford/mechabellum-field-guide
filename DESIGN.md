@@ -385,7 +385,7 @@ The chosen enemy's name in Display type, opened by the inline lead-in "Enemy" in
 
 ### Badges and Chips
 - **Badge:** Barlow 600 at 0.76rem, 1.5px border, square. High confidence is solid green; medium is a 3px double Ink Two border; low and unvalidated are dotted; patch-sensitive is dashed; checked-patch is solid Ink Two; needs review is dashed blue on the blue tint.
-- **Tech chip:** 1.5px Ink outline, 0.78rem, used for tech requirements under an answer.
+- **Tech chip:** 1.5px Ink outline, 0.78rem, used for tech requirements under an answer. It is a link to the unit's Upgrades entry and carries the tech's effect as its title.
 - **Jump chip:** condensed capitals at 1.05rem with a 1.5px Heavy Rule outline; inverts to Shell Black on hover.
 
 ### Review Note
@@ -492,7 +492,7 @@ Marks are 9pt squares beside entry heads and in the legend; in the chart the mar
 - **Upgrade line elsewhere:** on unit counters it is the first row of the entry's label column, "Tech first"; a tech the matchup depends on is labelled "Techs in play". On the threats ledger the techs follow each answering unit, and each threat's two rows never split.
 
 ### Arrows
-Noto Sans carries no arrow glyphs, so arrows are inline SVG: a 1-unit stroke in `currentColor`, 6pt tall, aligned to the text baseline.
+Noto Sans carries no arrow glyphs, so arrows are inline SVG: a 1-unit stroke in `currentColor`, 6pt tall, aligned to the text baseline. Each arrow carries a screen-reader word in hidden text: "then" between techs in a buy order, "with" before the tech in a chain, and "makes" before the unit it produces. The web arrows follow the same rule.
 
 ### Do's and Don'ts (print)
 - **Do** print the grade word beside every grade mark.
@@ -501,3 +501,9 @@ Noto Sans carries no arrow glyphs, so arrows are inline SVG: a 1-unit stroke in 
 - **Don't** set printed text under 7pt.
 - **Don't** add tints, grade colours or a second grey to the sheets.
 - **Don't** use font glyphs for arrows; draw them as inline SVG.
+
+## Accessibility
+- Strong Red-Orange stays `#d93a24` in dark mode so white band text holds 4.5:1 at the legend size.
+- Every script-driven change writes to a hidden `role="status"` line: search result counts on Unit counters and Upgrades, and the enemy chosen on Unit counters.
+- Headings hold text only; the "What beats …" link sits beside the Upgrades unit heading. The enemy heading keeps a space inside its "Enemy " label so it reads as two words.
+- Touch targets are at least 24px tall; the Sources table scrolls inside its own labelled region.

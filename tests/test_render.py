@@ -106,3 +106,22 @@ def test_tech_names_carry_their_effect_outside_upgrades(data, tmp_path):
     effect = ds.tech("melting-point/range-enhancement")["effect"]
     assert f'title="{effect}"' in _page(tmp_path, "intents.html")
     assert 'class="tn" href=' not in _page(tmp_path, "upgrades.html")
+
+
+def test_enemy_headings_read_as_two_words(data, tmp_path):
+    render(load(data), tmp_path / "site")
+    assert '<span class="pre">Enemy </span>Crawler' in _page(tmp_path, "matchups.html")
+
+
+def test_arrows_carry_their_meaning_for_screen_readers(data, tmp_path):
+    render(load(data), tmp_path / "site")
+    assert '<span class="sr-only"> then </span>' in _page(tmp_path, "threats.html")
+    assert '<span class="sr-only"> makes </span>' in _page(tmp_path, "upgrades.html")
+
+
+def test_search_boxes_have_status_regions(data, tmp_path):
+    render(load(data), tmp_path / "site")
+    assert 'id="unit-filter-status" class="sr-only" role="status"' in _page(
+        tmp_path, "matchups.html"
+    )
+    assert 'id="up-filter-status" class="sr-only" role="status"' in _page(tmp_path, "upgrades.html")

@@ -17,6 +17,7 @@
 </div>
 <div class="prose wide">
 <h2>Every page cited</h2>
+<div class="table-scroll" role="region" aria-label="Every page cited" tabindex="0">
 <table class="sources">
   <thead><tr><th scope="col">Page</th><th scope="col">Type</th><th scope="col">Reuse terms</th></tr></thead>
   <tbody>
@@ -25,6 +26,7 @@
   {% endfor %}
   </tbody>
 </table>
+</div>
 <h2>Patches recorded</h2>
 <ul>{% for p in ds.patches | reverse %}<li><strong>{{ p.version }}</strong> ({{ p.released }}, {{ p.kind }}){% if p.summary %}: {{ p.summary }}{% endif %}</li>{% endfor %}</ul>
 <p><a href="source-data.json">Download the full dataset (JSON)</a></p>

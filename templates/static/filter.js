@@ -7,6 +7,8 @@
   const links = Array.from(picker.querySelectorAll("a[href^='#']"));
   const none = picker.querySelector(".none");
   const notice = document.getElementById("unit-notice");
+  const status = document.getElementById("unit-filter-status");
+  const nameOf = (id) => links.find((a) => a.hash === `#${id}`).textContent;
   const sections = new Map(
     Array.from(document.querySelectorAll("section.enemy")).map((s) => [s.id, s]),
   );
@@ -17,8 +19,7 @@
     notice.hidden = !missing;
     if (missing) {
       const asked = decodeURIComponent(location.hash.slice(1)).replace(/-/g, " ");
-      const shown = links.find((a) => a.hash === `#${id}`).textContent;
-      notice.textContent = `No counter entry for “${asked}” yet. Showing ${shown}.`;
+      notice.textContent = `No counter entry for “${asked}” yet. Showing ${nameOf(id)}.`;
     }
     for (const [sid, s] of sections) {
       s.hidden = sid !== id;
@@ -26,6 +27,8 @@
     }
     const current = sections.get(id);
     if (animate) {
+      const n = current.querySelectorAll("article.answer").length;
+      status.textContent = `Showing counters for ${nameOf(id)}, ${n} answer${n === 1 ? "" : "s"}.`;
       void current.offsetWidth;
       current.classList.add("entering");
     }
@@ -61,6 +64,8 @@
       if (match) shown += 1;
     }
     none.hidden = shown > 0;
+    status.textContent =
+      q === "" ? "" : shown === 0 ? "No units match." : `${shown} unit${shown === 1 ? "" : "s"} match.`;
   });
   input.addEventListener("keydown", (ev) => {
     if (ev.key !== "Enter") return;

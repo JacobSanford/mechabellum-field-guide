@@ -5,6 +5,7 @@
   if (!input) return;
   const nav = input.closest(".jump");
   const none = nav.querySelector(".none");
+  const status = document.getElementById("up-filter-status");
   const units = Array.from(document.querySelectorAll("section.up-unit"));
   const chips = new Map(
     Array.from(nav.querySelectorAll("a[href^='#up-']")).map((a) => [a.hash.slice(1), a.parentElement]),
@@ -21,6 +22,8 @@
       if (match) shown += 1;
     }
     none.hidden = shown > 0;
+    status.textContent =
+      q === "" ? "" : shown === 0 ? "No units match." : `${shown} unit${shown === 1 ? "" : "s"} match.`;
   });
   input.addEventListener("keydown", (ev) => {
     if (ev.key !== "Enter") return;

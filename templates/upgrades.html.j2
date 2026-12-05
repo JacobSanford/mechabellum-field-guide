@@ -15,13 +15,17 @@
 </aside>
 <nav class="jump" aria-label="Units on this page">
   <label class="sr-only" for="up-filter">Find a unit</label>
+  <p id="up-filter-status" class="sr-only" role="status"></p>
   <input id="up-filter" type="search" placeholder="Find a unit" aria-keyshortcuts="/" title="Press / to jump here" autocomplete="off" hidden>
   <ul>{% for v in techsets %}<li><a href="#up-{{ v.unit }}">{{ unit_name(v.unit) }}</a></li>{% endfor %}<li class="to-syn"><a href="#tech-synergies">Tech synergies</a></li><li class="none" hidden>No unit matches.</li></ul>
 </nav>
 <div class="up-grid">
 {% for v in techsets %}{% set ts = v.set %}
 <section class="up-unit" id="up-{{ v.unit }}" data-name="{{ unit_name(v.unit) | lower }}" aria-labelledby="up-{{ v.unit }}-t">
-  <h2 id="up-{{ v.unit }}-t">{{ unit_name(v.unit) }}{% if v.charted %} <a class="to-counters" href="matchups.html#{{ v.unit }}">counters</a>{% endif %}</h2>
+  <div class="up-head">
+    <h2 id="up-{{ v.unit }}-t">{{ unit_name(v.unit) }}</h2>
+    {% if v.charted %}<a class="to-counters" href="matchups.html#{{ v.unit }}">What beats {{ unit_name(v.unit) }}</a>{% endif %}
+  </div>
   {% if v.ordered %}
   <ol class="buy">
     {% for t in v.ordered %}
