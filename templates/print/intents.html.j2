@@ -1,0 +1,43 @@
+{% extends "print/base.html.j2" %}
+{% import "print/macros.html.j2" as p with context %}
+{% block title %}I want to…{% endblock %}
+{% block heading %}I want to…{% endblock %}
+{% block how %}Pick a plan. The overview shows which units carry it; each entry below lists the partners that cover its gaps and what makes it fail. Unit details are on the Unit counters sheet.{% endblock %}
+{% block colophon %}{% endblock %}
+{% block content %}
+<table class="ledger overview">
+  <thead><tr><th scope="col">Plan</th><th scope="col">Core units</th><th scope="col">Partners</th></tr></thead>
+  <tbody>
+  {% for row in intents %}{% set i = row.intent %}
+    <tr class="main">
+      <th scope="row"><span class="t">{{ i.title | replace('I want to ', '') | replace('I want ', '') }}</span></th>
+      <td class="answers">{% for id in i.core %}<span>{{ unit_name(id) }}</span>{% endfor %}</td>
+      <td>{{ p.units(i.partners or []) }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+<section class="entries plans">
+  {% for row in intents %}{% set i = row.intent %}
+  <article class="entry plan" id="{{ i.id }}">
+    <h2>{{ i.title | replace('I want to ', '') | replace('I want ', '') }}</h2>
+    <p class="why">{{ i.summary }}</p>
+    <dl>
+      <dt>Core units</dt><dd>{% for id in i.core %}<span class="u-up"><b>{{ unit_name(id) }}</b> {{ p.upgrade(id, i.upgrades) }}</span>{% endfor %}</dd>
+      {% if i.partners %}<dt>Partners</dt><dd>{% for id in i.partners %}<span class="u-up"><b>{{ unit_name(id) }}</b> {{ p.upgrade(id, i.upgrades) }}</span>{% endfor %}</dd>{% endif %}
+      <dt>Works when</dt><dd><ul>{% for w in i.works_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>
+      <dt>Breaks when</dt><dd><ul>{% for b in i.breaks_when %}<li>{{ b }}</li>{% endfor %}</ul></dd>
+      {% set shown = namespace(refs=[]) %}{% for id in i.core + (i.partners or []) %}{% set shown.refs = shown.refs + upgrade_path(id, i.upgrades) %}{% endfor %}
+      {% set extra = (i.tech_directions or []) | reject('in', shown.refs) | list %}
+      {% if extra %}<dt>Also know</dt><dd>{{ p.techs(extra) }}</dd>{% endif %}
+      {% set syn = synergies_for(i.core + (i.partners or [])) %}
+      {% if syn %}<dt>Synergies</dt><dd>{% for v in syn %}<span class="syn"><b>{{ v.ts.title }}</b> · works: {{ p.works_word(v.ts.works) | lower }} · worth it: {{ p.worth_word(v.ts.worth) | lower }}</span>{% endfor %}</dd>{% endif %}
+      {% if i.patch_note %}<dt>Patch note</dt><dd>{{ i.patch_note }}</dd>{% endif %}
+    </dl>
+    {{ p.review(row.stale) }}
+    <p class="status">{{ p.status(i.confidence, i.validated_through) }} · {{ p.sources_line(i.evidence) }}</p>
+  </article>
+  {% endfor %}
+  {{ p.colophon() }}
+</section>
+{% endblock %}

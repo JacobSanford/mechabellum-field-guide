@@ -44,6 +44,8 @@ class Dataset:
     synergies: list[dict]
     intents: list[dict]
     threats: list[dict]
+    techsets: list[dict] = field(default_factory=list)
+    tech_synergies: list[dict] = field(default_factory=list)
     # file each record came from, keyed by (kind, id), for error messages
     origin: dict[tuple[str, str], Path] = field(default_factory=dict)
 
@@ -67,12 +69,28 @@ class Dataset:
         entry = self.roster_by_id.get(unit_id)
         return entry["name"] if entry else unit_id
 
+    @property
+    def techset_by_unit(self) -> dict[str, dict]:
+        return {t["unit"]: t for t in self.techsets}
+
     def tech(self, ref: str) -> dict | None:
         unit_id, tech_id = ref.split("/", 1)
-        unit = self.unit_by_id.get(unit_id)
-        if not unit:
+        techset = self.techset_by_unit.get(unit_id)
+        if not techset:
             return None
-        return next((t for t in unit["techs"] if t["id"] == tech_id), None)
+        return next((t for t in techset["techs"] if t["id"] == tech_id), None)
+
+    def upgrade_path(self, unit_id: str, upgrades: dict | None = None) -> list[str]:
+        """Tech refs to buy first on a unit: the context's own list, else the unit's order."""
+        if upgrades and unit_id in upgrades:
+            return list(upgrades[unit_id])
+        techset = self.techset_by_unit.get(unit_id)
+        if not techset:
+            return []
+        ordered = sorted((t for t in techset["techs"] if "order" in t), key=lambda t: t["order"])
+        if not ordered:
+            ordered = [t for t in techset["techs"] if t["tier"] == "core"]
+        return [f"{unit_id}/{t['id']}" for t in ordered[:2]]
 
 
 # file kind -> schema file; used by load() and validate()
@@ -86,6 +104,8 @@ SCHEMAS = {
     "synergies": "synergies.schema.json",
     "intents": "intents.schema.json",
     "threats": "threat-classes.schema.json",
+    "techs": "techs.schema.json",
+    "tech_synergies": "tech-synergies.schema.json",
 }
 
 
@@ -98,10 +118,12 @@ def data_files(root: Path) -> list[tuple[str, Path]]:
         ("synergies", root / "synergies.yaml"),
         ("intents", root / "intents.yaml"),
         ("threats", root / "threat-classes.yaml"),
+        ("tech_synergies", root / "tech-synergies.yaml"),
     ]
     files += [("patch", p) for p in sorted((root / "patches").glob("*.yaml"))]
     files += [("unit", p) for p in sorted((root / "units").glob("*.yaml"))]
     files += [("matchups", p) for p in sorted((root / "matchups").glob("*.yaml"))]
+    files += [("techs", p) for p in sorted((root / "techs").glob("*.yaml"))]
     return files
 
 
@@ -127,6 +149,8 @@ def load(root: Path) -> Dataset:
             for item in items:
                 if isinstance(item, dict) and "id" in item:
                     origin[(kind, str(item["id"]))] = path
+                if isinstance(item, dict) and "unit" in item and kind == "techs":
+                    origin[(kind, str(item["unit"]))] = path
                 if isinstance(item, dict) and "version" in item:
                     origin[(kind, str(item["version"]))] = path
                 out.append(item)
@@ -145,5 +169,7 @@ def load(root: Path) -> Dataset:
         synergies=single("synergies") or [],
         intents=single("intents") or [],
         threats=single("threats") or [],
+        techsets=merged("techs"),
+        tech_synergies=single("tech_synergies") or [],
         origin=origin,
     )

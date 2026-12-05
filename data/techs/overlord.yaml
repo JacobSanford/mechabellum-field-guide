@@ -1,0 +1,128 @@
+unit: overlord
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-overlord, checked: 2026-12-05}
+  - {source: mm-overlord, checked: 2026-12-05}
+  - {source: wikigg-photon-coating, checked: 2026-12-05}
+  - {source: wikigg-status-effects, checked: 2026-12-05}
+techs:
+  - id: overlord-artillery
+    name: Overlord Artillery
+    effect: Adds two long-range ground-only cannons whose damage rises with rank.
+    icon: {glyph: artillery}
+    tier: strong
+    take_when:
+      - You face ground pushes or barriers, or you use Jump Drive.
+    skip_when:
+      - You also take Range Enhancement and the cannons end up out-ranged by the main guns.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval but cuts range by 20.
+    icon: {glyph: overload}
+    tier: core
+    take_when:
+      - Paired with Range Enhancement to build a carry Overlord.
+    skip_when:
+      - You cannot also afford Range and the Overlord would walk into the enemy.
+    confidence: high
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+  - id: mothership
+    name: Mothership
+    effect: Releases a wave of five Wasps every 32 s, three times.
+    icon: {glyph: summon, badge: production}
+    summons: {unit: wasp, rank: unstated}
+    tier: situational
+    take_when:
+      - Enemy single-target damage such as Melting Point, Phoenix or Marksman threatens the Overlord.
+    skip_when:
+      - The enemy already has Mustangs or other anti-air that clears Wasps.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+      - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+  - id: jump-drive
+    name: Jump Drive
+    effect: Adds movement speed; lets you reposition the Overlord every deployment phase.
+    icon: {glyph: jump}
+    tier: situational
+    take_when:
+      - You want to keep the opponent guessing where the Overlords will be each round.
+    skip_when:
+      - Midgame, when you need the Overlord build to stay flexible.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+  - id: photon-emission
+    name: Photon Emission
+    effect: For 20 s, nearby allies take 30% less damage and ignore EMP, Ignite, Acid.
+    icon: {glyph: aura}
+    tier: situational
+    take_when:
+      - Aggressive armies built on Steel Balls or Rhinos.
+      - The enemy uses EMP, Acid, Ignite or Degeneration Beam on your units, especially air units.
+    skip_when:
+      - The enemy has no status effects to block.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+      - {source: wikigg-photon-coating, checked: 2026-12-05}
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: Adds 40 range.
+    icon: {glyph: range}
+    tier: core
+    take_when:
+      - Paired with Launcher Overload.
+    skip_when:
+      - As the only Overlord tech; MechaMonarch calls Range alone mostly useless.
+    confidence: high
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: Adds 35% HP and blocks flat damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: situational
+    take_when:
+      - The enemy relies on Mustangs or other low-damage-per-hit anti-air.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+  - id: field-maintenance
+    name: Field Maintenance
+    effect: Adds 30% HP and regenerates HP while taking damage.
+    icon: {glyph: repair}
+    tier: situational
+    take_when:
+      - The enemy relies on Fortress anti-air or Mustangs.
+    skip_when:
+      - The enemy has Ignite, which blocks healing.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}
+      - {source: wikigg-status-effects, checked: 2026-12-05}
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Wider missile splash, but 40% less attack.
+    icon: {glyph: explosive}
+    tier: situational
+    take_when:
+      - The enemy board is heavy on Crawlers, Fangs, Wasps or Mustangs.
+    skip_when:
+      - The Overlord's job is killing large, durable targets.
+    confidence: medium
+    evidence:
+      - {source: wikigg-overlord, checked: 2026-12-05}
+      - {source: mm-overlord, checked: 2026-12-05}

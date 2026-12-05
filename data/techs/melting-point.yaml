@@ -1,0 +1,73 @@
+unit: melting-point
+trap: Relying on Energy Diffraction or Energy Absorption when the enemy has EMP.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-melting-point, checked: 2026-12-05}
+  - {source: mm-melting-point, checked: 2026-12-05}
+techs:
+  - id: energy-absorption
+    name: Energy Absorption
+    effect: More HP, and damage dealt heals the Melting Point.
+    advice: Best against Fortress; EMP shuts it down.
+    icon: {glyph: absorb}
+    tier: situational
+    take_when:
+      - Against Fortresses.
+      - Your Melting Point is gaining ranks.
+    skip_when:
+      - The enemy has EMP.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    advice: Usually the first tech, so the beam connects from the back line.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - The Melting Point sits in the back line and must reach enemy giants.
+    confidence: high
+  - id: energy-diffraction
+    name: Energy Diffraction
+    effect: Five rays at 17% damage each; -30 range.
+    advice: Fine against medium units and Crawler masses; poor against giants and EMP.
+    icon: {glyph: beam-split}
+    tier: situational
+    take_when:
+      - The enemy fields medium units or Crawler masses and you have several Melting Points.
+    skip_when:
+      - The enemy has giants, its own Melting Points or EMP.
+    confidence: high
+  - id: electromagnetic-barrage
+    name: Electromagnetic Barrage
+    effect: Every 15 s, 16 EMP shots damage shields, slow units and disable techs.
+    icon: {glyph: emp}
+    tier: strong
+    take_when:
+      - The enemy relies on shields, barriers or expensive techs.
+    confidence: high
+  - id: crawler-production
+    name: Crawler Production
+    effect: Produces eight Crawlers every 36 s, three times per fight.
+    advice: Late-game protection for the beam.
+    icon: {glyph: summon, badge: production}
+    summons: {unit: crawler, rank: unstated}
+    tier: situational
+    take_when:
+      - Late game, with several Melting Points that need chaff to protect them.
+    skip_when:
+      - Early rounds or short fights.
+    confidence: high
+    evidence:
+      - {source: wikigg-melting-point, checked: 2026-12-05}
+      - {source: mm-melting-point, checked: 2026-12-05}
+      - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+      - {source: steam-guide-mechanics-faq, checked: 2026-12-05}
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +50% HP and blocks 60 damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: niche
+    skip_when:
+      - The threats to the Melting Point are high-damage hits.
+    confidence: medium

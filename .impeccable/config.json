@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "noto sans",
+        "createdAt": "2026-12-05T15:48:49.772Z",
+        "reason": "user confirmed: asked for Noto Sans for the printed PDFs (pass 2); DESIGN.md gains a print section at finish"
+      }
+    ]
+  }
+}

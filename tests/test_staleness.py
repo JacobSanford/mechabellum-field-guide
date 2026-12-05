@@ -1,6 +1,6 @@
 from mfg.load import load
 from mfg.render import render
-from mfg.staleness import stale_report
+from mfg.staleness import record_id, stale_report
 
 
 def add_patch(data, unit="crawler"):
@@ -22,7 +22,7 @@ def test_nothing_stale_at_live_patch(data):
 
 def test_later_patch_marks_dependants(data):
     add_patch(data)
-    report = {(kind, r["id"]) for kind, r, _ in stale_report(load(data))}
+    report = {(kind, record_id(r)) for kind, r, _ in stale_report(load(data))}
     assert ("matchup", "vulcan-vs-crawler") in report
     assert ("matchup", "crawler-vs-marksman") in report
     assert ("intent", "swarm") in report
@@ -40,7 +40,7 @@ def test_revalidating_clears_flag(data):
         .replace('validated_through: "2.1.0.3"', 'validated_through: "2.2"', 1),
         encoding="utf-8",
     )
-    report = {r["id"] for _, r, _ in stale_report(load(data))}
+    report = {record_id(r) for _, r, _ in stale_report(load(data))}
     assert "vulcan-vs-crawler" not in report
 
 

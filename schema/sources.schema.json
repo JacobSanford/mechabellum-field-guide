@@ -6,14 +6,38 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "title", "url", "type", "publisher"],
+    "required": [
+      "id",
+      "title",
+      "url",
+      "type",
+      "publisher"
+    ],
     "properties": {
-      "id": {"$ref": "defs.schema.json#/$defs/slug"},
-      "title": {"type": "string"},
-      "url": {"type": "string", "format": "uri"},
-      "type": {"enum": ["official", "community-wiki", "expert-guide"]},
-      "publisher": {"$ref": "defs.schema.json#/$defs/slug"},
-      "licence": {"type": "string"}
+      "id": {
+        "$ref": "defs.schema.json#/$defs/slug"
+      },
+      "title": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "type": {
+        "enum": [
+          "official",
+          "community-wiki",
+          "expert-guide",
+          "player-report"
+        ]
+      },
+      "publisher": {
+        "$ref": "defs.schema.json#/$defs/slug"
+      },
+      "licence": {
+        "type": "string"
+      }
     }
   }
 }

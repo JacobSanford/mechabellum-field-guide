@@ -2,22 +2,31 @@
 {% import "macros.html.j2" as m with context %}
 {% block title %}I want to…{% endblock %}
 {% block content %}
-<h1>I want to…</h1>
-<p class="lede">Pick a plan. Each one lists the units that carry it, the partners that cover its gaps, and the situations that make it fail.</p>
+<div class="page-head">
+  <h1>I want to…</h1>
+  <p>Pick a plan. Each one lists the units that carry it, the partners that cover its gaps, and what makes it fail.</p>
+</div>
+{{ m.cols(['Plan', 'Build', 'Works when', 'Breaks when']) }}
 {% for row in intents %}{% set i = row.intent %}
-<article class="entry intent" id="{{ i.id }}">
-  <h2>{{ i.title }}</h2>
-  <p class="summary">{{ i.summary }}</p>
-  <dl class="grid">
-    <dt>Core units</dt><dd>{{ m.unit_list(i.core) }}</dd>
-    {% if i.partners %}<dt>Partners</dt><dd>{{ m.unit_list(i.partners) }}</dd>{% endif %}
-    <dt>Works when</dt><dd><ul>{% for w in i.works_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>
-    <dt>Breaks when</dt><dd><ul>{% for b in i.breaks_when %}<li>{{ b }}</li>{% endfor %}</ul></dd>
-    {% if i.tech_directions %}<dt>Tech directions</dt><dd>{{ m.techs(i.tech_directions) }}</dd>{% endif %}
-  </dl>
-  {% if i.patch_note %}<p class="patch-note"><strong>Patch note:</strong> {{ i.patch_note }}</p>{% endif %}
-  {{ m.stale_badge(row.stale) }}
-  <p class="meta">{{ m.confidence(i.confidence) }} {{ m.validated(i.validated_through) }} {{ m.evidence(i.evidence) }}</p>
+<article class="chart-row entry intent" id="{{ i.id }}">
+  <div class="band"><h2>{{ i.title | replace('I want to ', '') | replace('I want ', '') }}</h2><span class="looks">{{ i.summary }}</span></div>
+  <div class="cell">
+    <p class="cell-label">Core units</p>
+    <ul class="answers">{% for id in i.core %}<li><span class="units">{{ m.unit(id) }}</span>{{ m.upgrade(id, i.upgrades) }}</li>{% endfor %}</ul>
+    {% if i.partners %}<div class="sub"><p class="cell-label">Partners</p><ul class="answers partners">{% for id in i.partners %}<li><span class="units partners">{{ m.unit(id) }}</span>{{ m.upgrade(id, i.upgrades) }}</li>{% endfor %}</ul></div>{% endif %}
+    {% set shown = namespace(refs=[]) %}{% for id in i.core + (i.partners or []) %}{% set shown.refs = shown.refs + upgrade_path(id, i.upgrades) %}{% endfor %}
+    {% set extra = (i.tech_directions or []) | reject('in', shown.refs) | list %}
+    {% if extra %}<div class="sub"><p class="cell-label">Also worth knowing</p><p class="techs-line">{{ m.techs(extra) }}</p></div>{% endif %}
+  </div>
+  <div class="cell"><p class="cell-label">Works when</p><ul>{% for w in i.works_when %}<li>{{ w }}</li>{% endfor %}</ul></div>
+  <div class="cell"><p class="cell-label">Breaks when</p><ul>{% for b in i.breaks_when %}<li>{{ b }}</li>{% endfor %}</ul></div>
+  {% set syn = synergies_for(i.core + (i.partners or [])) %}
+  {% if syn %}<div class="notes syn-notes"><p class="cell-label">Tech synergies for this plan</p><div class="syn-list compact">{% for v in syn %}{{ m.synergy(v, compact=true) }}{% endfor %}</div></div>{% endif %}
+  {% if i.patch_note %}<div class="notes"><p><strong>Patch note:</strong> {{ i.patch_note }}</p></div>{% endif %}
+  <div class="rowfoot">
+    {{ m.confidence(i.confidence) }} {{ m.validated(i.validated_through) }} {{ m.evidence(i.evidence) }}
+    {{ m.stale_badge(row.stale) }}
+  </div>
 </article>
 {% endfor %}
 {% endblock %}

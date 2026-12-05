@@ -94,3 +94,78 @@ def test_claim_in_wrong_file(data):
 
     edit_yaml(data / "matchups" / "fang.yaml", fn)
     assert "belongs in mustang.yaml" in errors_for(data)
+
+
+def _by_id(doc, record_id):
+    return next(r for r in doc if r["id"] == record_id)
+
+
+def test_chain_step_must_belong_to_the_unit_made_before_it(data):
+    def fn(doc):
+        _by_id(doc, "vulcan-marksman-fang")["steps"][1] = "fortress/fang-production"
+
+    edit_yaml(data / "tech-synergies.yaml", fn)
+    assert "must be a tech of 'marksman', the unit made before it" in errors_for(data)
+
+
+def test_upgrade_ref_on_wrong_unit(data):
+    def fn(doc):
+        _by_id(doc, "heavy-single-target")["upgrades"]["melting-point"] = ["vulcan/best-partner"]
+
+    edit_yaml(data / "intents.yaml", fn)
+    assert "belongs to 'vulcan', expected 'melting-point'" in errors_for(data)
+
+
+def test_upgrades_for_unit_the_record_does_not_recommend(data):
+    def fn(doc):
+        _by_id(doc, "heavy-single-target")["upgrades"]["wasp"] = ["wasp/jump-drive"]
+
+    edit_yaml(data / "intents.yaml", fn)
+    assert "upgrades for 'wasp', which this record does not recommend" in errors_for(data)
+
+
+def test_duplicate_buy_order(data):
+    def fn(doc):
+        for t in doc["techs"]:
+            if t.get("order") == 2:
+                t["order"] = 1
+
+    edit_yaml(data / "techs" / "marksman.yaml", fn)
+    assert "marksman tech order: duplicate id 1" in errors_for(data)
+
+
+def test_confirmed_needs_more_than_player_reports(data):
+    def fn(doc):
+        r = _by_id(doc, "vulcan-best-partner")
+        r["evidence"] = [{"source": "steam-thread-spawning-rules", "checked": "2026-12-05"}]
+        r["confidence"] = "low"
+
+    edit_yaml(data / "tech-synergies.yaml", fn)
+    assert "works confirmed needs a source other than player reports" in errors_for(data)
+
+
+def test_player_reports_do_not_count_as_publishers(data):
+    def fn(doc):
+        r = _by_id(doc, "vulcan-best-partner")
+        r["evidence"] = [
+            {"source": "wikigg-vulcan", "checked": "2026-12-05"},
+            {"source": "steam-thread-spawning-rules", "checked": "2026-12-05"},
+        ]
+
+    edit_yaml(data / "tech-synergies.yaml", fn)
+    assert "needs evidence from two or more publishers" in errors_for(data)
+
+
+def test_recommended_unit_needs_techs_file(data):
+    (data / "techs" / "sledgehammer.yaml").unlink()
+    assert "sledgehammer: recommended by the guide but has no data/techs/sledgehammer.yaml" in (
+        errors_for(data)
+    )
+
+
+def test_unknown_icon_glyph(data):
+    def fn(doc):
+        doc["techs"][0]["icon"] = {"glyph": "laser-eyes"}
+
+    edit_yaml(data / "techs" / "marksman.yaml", fn)
+    assert "unknown icon glyph 'laser-eyes'" in errors_for(data)

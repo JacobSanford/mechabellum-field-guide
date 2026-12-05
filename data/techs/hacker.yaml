@@ -1,0 +1,62 @@
+unit: hacker
+trap: Pairing Hackers with heavy single-target damage that kills the units they are trying to take over.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-hacker, checked: 2026-12-05}
+  - {source: mm-hacker, checked: 2026-12-05}
+techs:
+  - id: multi-control
+    name: Multi Control
+    effect: Fires five much weaker control beams at 25 less range.
+    icon: {glyph: beam-split}
+    tier: niche
+    take_when:
+      - The enemy board has no large units, only many small ones.
+      - Your Hackers are high rank and face many teched Fangs.
+    skip_when:
+      - Anything high rank stands in front of your Hackers.
+    confidence: high
+  - id: barrier
+    name: Barrier
+    effect: Projects a shield dome over nearby allies; dome HP grows with rank.
+    icon: {glyph: barrier}
+    tier: situational
+    take_when:
+      - Late game, when the Hackers stand near valuable allies to protect.
+      - Hackers sit behind fragile units such as Mustangs.
+      - Fire or missiles threaten your line during a push.
+    skip_when:
+      - Few allied units stand inside the dome's reach.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - Your Hackers die before their hacks complete.
+    confidence: high
+  - id: enhanced-control
+    name: Enhanced Control
+    effect: Hacked units heal to full HP the moment they switch sides.
+    icon: {glyph: control}
+    tier: situational
+    take_when:
+      - Late game, when hacks regularly complete on big units.
+      - The enemy sends large units down the flanks or line.
+    skip_when:
+      - Hacks rarely finish before the target dies or the Hacker falls.
+    confidence: low
+  - id: electromagnetic-interference
+    name: Electromagnetic Interference
+    effect: Hits disable the target's techs and slow it by 40%.
+    advice: Strips Marksman Assault Mode before the hack lands.
+    icon: {glyph: emp}
+    tier: situational
+    take_when:
+      - Enemy tanks rely on techs such as Marksman Assault Mode.
+      - You need to slow rushing units cheaply.
+    skip_when:
+      - Enemy frontline units carry no important techs.
+    confidence: medium

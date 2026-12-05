@@ -8,10 +8,15 @@
 | Community wiki | Unit statistics, tech effects, documented counters | mechabellum.wiki.gg |
 | Expert guide | Why a matchup works, conditions, tech choices | MechaMonarch unit guides |
 | Observation (future) | What strong players actually build | Replay statistics |
+| Player report | Leads to re-check; mechanics that no other source states | Reddit and Steam forum threads |
 
 Mechanics come from official notes and the wiki. Interpretation comes from expert guides.
 Observations show behaviour, and a pick rate alone never establishes that one unit counters
-another.
+another. Developer statements in official patch notes count as official.
+
+Player reports count as zero publishers: they never raise `confidence`, and a tech synergy
+whose only evidence is player reports is `works: reported`. Tech tiers and buy order are
+interpretation, so they need an expert guide or the wiki's own strategy text.
 
 ## Confidence
 

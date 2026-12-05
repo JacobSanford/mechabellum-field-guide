@@ -1,0 +1,77 @@
+unit: abyss
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-abyss, checked: 2026-12-05}
+  - {source: wikigg-wraith, checked: 2026-12-05}
+  - {source: wikigg-photon-coating, checked: 2026-12-05}
+techs:
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: Adds 40 range.
+    icon: {glyph: range}
+    tier: unranked
+    confidence: low
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}
+  - id: dark-companion
+    name: Dark Companion
+    effect: Summons one Wraith of the Abyss's rank when each fight starts.
+    icon: {glyph: summon}
+    summons: {unit: wraith, rank: same}
+    tier: unranked
+    take_when:
+      - Your army lacks chaff clear and the Abyss is your main damage.
+    skip_when:
+      - The enemy can already kill air units quickly with single-target anti-air.
+    confidence: medium
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: steam-patch-1-11-1-2, checked: 2026-12-05}
+  - id: photon-coating
+    name: Photon Coating
+    effect: For 30 s from fight start, takes 30% less damage; ignores EMP, Ignite, Acid, Degeneration.
+    icon: {glyph: photon}
+    tier: unranked
+    take_when:
+      - The enemy relies on EMP, Ignite, Acid or Degeneration Beam against the Abyss.
+    confidence: medium
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}
+      - {source: wikigg-photon-coating, checked: 2026-12-05}
+  - id: disintegration
+    name: Disintegration
+    effect: Every 15 s, ground enemies within 250m lose 20% current HP and slow.
+    icon: {glyph: disintegrate}
+    tier: unranked
+    skip_when:
+      - The enemy army is mostly air.
+    confidence: medium
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}
+  - id: swarm-missiles
+    name: Swarm Missiles
+    effect: Every 15 s fires a volley of missiles at nearby ground enemies.
+    icon: {glyph: volley}
+    tier: strong
+    skip_when:
+      - The enemy army is mostly air.
+    confidence: low
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}
+  - id: wreckage-recycling
+    name: Wreckage Recycling
+    effect: Adds 35% attack; each kill heals the Abyss by the victim's HP.
+    icon: {glyph: recycle}
+    tier: unranked
+    confidence: low
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}
+  - id: vertical-sweep
+    name: Vertical Sweep
+    effect: Adds 50% attack; the beam sweeps front-to-back across targets.
+    icon: {glyph: sweep}
+    tier: unranked
+    confidence: low
+    evidence:
+      - {source: wikigg-abyss, checked: 2026-12-05}

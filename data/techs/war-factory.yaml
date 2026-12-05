@@ -1,0 +1,124 @@
+unit: war-factory
+trap: Building a production War Factory from scratch, which costs so much economy that cheap counters punish it.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-war-factory, checked: 2026-12-05}
+  - {source: mm-war-factory, checked: 2026-12-05}
+  - {source: wikigg-photon-coating, checked: 2026-12-05}
+techs:
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: Adds 40 range.
+    icon: {glyph: range}
+    tier: strong
+    take_when:
+      - The enemy answers with Acid Scorpions or Melting Points and you need to shoot them from the back.
+    confidence: medium
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+  - id: phoenix-production
+    name: Phoenix Production
+    effect: Produces one Phoenix every 17.2 s during the fight, six times.
+    icon: {glyph: summon, badge: production}
+    summons: {unit: phoenix, rank: same}
+    tier: situational
+    take_when:
+      - Your army lacks anti-air; the War Factory cannot shoot air.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+      - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+      - {source: steam-patch-1-11-0-1, checked: 2026-12-05}
+  - id: steel-ball-production
+    name: Steel Ball Production
+    effect: Produces one Steel Ball every 9.7 s during the fight, ten times.
+    icon: {glyph: summon, badge: production}
+    summons: {unit: steel-ball, rank: same}
+    tier: situational
+    take_when:
+      - You already have Steel Ball tech, especially Mechanical Division, for a stream of chaff.
+    skip_when:
+      - You would have to buy the Steel Ball techs from scratch.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+      - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+      - {source: steam-patch-1-11-0-1, checked: 2026-12-05}
+  - id: sledgehammer-production
+    name: Sledgehammer Production
+    effect: Produces one Sledgehammer every 6.6 s during the fight, 14 times.
+    icon: {glyph: summon, badge: production}
+    summons: {unit: sledgehammer, rank: same}
+    tier: situational
+    take_when:
+      - You want screening bodies that move with the factory.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+      - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+      - {source: steam-patch-1-11-0-1, checked: 2026-12-05}
+  - id: missile-interceptor
+    name: Missile Interceptor
+    effect: Shoots down enemy missiles within 150m; weakens under sustained use.
+    icon: {glyph: intercept}
+    tier: situational
+    take_when:
+      - The enemy relies on missiles such as Stormcallers, Fortress anti-air or Melting Point EMP barrages.
+    skip_when:
+      - The enemy uses Overlords with Launcher Overload, which overwhelm it.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval but cuts range by 20.
+    icon: {glyph: overload}
+    tier: situational
+    take_when:
+      - After Range Enhancement, in War Factory mirrors or against Fortresses.
+    skip_when:
+      - You do not have Range yet.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+  - id: photon-coating
+    name: Photon Coating
+    effect: For 30 s from fight start, takes 30% less damage; ignores EMP, Ignite, Acid, Degeneration.
+    icon: {glyph: photon}
+    tier: niche
+    take_when:
+      - A one-round play placing the factory on the front line to soak damage.
+    confidence: medium
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+      - {source: wikigg-photon-coating, checked: 2026-12-05}
+      - {source: steam-patch-1-11-1, checked: 2026-12-05}
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: Adds 50% HP and blocks flat damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: niche
+    skip_when:
+      - The threats are Melting Points or Acid, which armor does not stop.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Wider main-gun splash, but 40% less attack.
+    icon: {glyph: explosive}
+    tier: niche
+    take_when:
+      - Rhino or Crawler all-ins, though a Wraith answers those better.
+    confidence: low
+    evidence:
+      - {source: wikigg-war-factory, checked: 2026-12-05}
+      - {source: mm-war-factory, checked: 2026-12-05}

@@ -1,0 +1,71 @@
+unit: fang
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-fang, checked: 2026-12-05}
+  - {source: mm-fang, checked: 2026-12-05}
+techs:
+  - id: ignite
+    name: Ignite
+    effect: Hits may set the target on fire, draining HP and blocking healing.
+    advice: Worth it when a giant stands in front of the Fangs.
+    icon: {glyph: fire}
+    tier: situational
+    take_when:
+      - A giant such as a Melting Point with Energy Absorption or a War Factory stands in front of the Fangs.
+    skip_when:
+      - The Fangs face no giants.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    tier: situational
+    take_when:
+      - You are building Grenade Launcher Fangs to clear chaff.
+    skip_when:
+      - The Fangs are only chaff.
+    confidence: low
+  - id: mechanical-rage
+    name: Mechanical Rage
+    effect: +5 move speed and 0.5 s shorter attack interval.
+    icon: {glyph: rage}
+    tier: situational
+    take_when:
+      - Fortress Fang Production Fangs need to reach the front faster.
+      - Grenade Launcher Fangs need to clear chaff faster.
+    skip_when:
+      - The Fangs are only chaff.
+    confidence: high
+  - id: portable-shield
+    name: Portable Shield
+    effect: Each Fang gets a shield equal to its HP, blocking at least one hit.
+    advice: Best against slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer.
+    icon: {glyph: shield}
+    tier: situational
+    take_when:
+      - The enemy relies on slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer.
+    skip_when:
+      - The enemy clears chaff with fire or fast area damage.
+    confidence: high
+  - id: armor-piercing-bullets
+    name: Armor-Piercing Bullets
+    effect: +50% attack.
+    icon: {glyph: pierce}
+    tier: niche
+    take_when:
+      - You are deliberately building damage Fangs with Range and Mechanical Rage.
+    skip_when:
+      - The Fangs are chaff.
+    confidence: low
+  - id: grenade-launcher
+    name: Grenade Launcher
+    effect: Splash grenades and +10 range, but the Fangs can no longer hit air.
+    icon: {glyph: lob}
+    tier: situational
+    take_when:
+      - You need extra ground chaff clear and other units cover anti-air.
+    skip_when:
+      - The Fangs are part of your anti-air.
+    confidence: medium
+    evidence:
+      - {source: wikigg-fang, checked: 2026-12-05}

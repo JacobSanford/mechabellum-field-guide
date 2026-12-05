@@ -44,8 +44,13 @@ def schema_errors(root: Path) -> list[str]:
 
 
 def _publishers(ds: Dataset, evidence: list[dict]) -> set[str]:
+    """Publishers that count towards confidence; player reports count as none."""
     by_id = ds.source_by_id
-    return {by_id[e["source"]]["publisher"] for e in evidence if e["source"] in by_id}
+    return {
+        by_id[e["source"]]["publisher"]
+        for e in evidence
+        if e["source"] in by_id and by_id[e["source"]]["type"] != "player-report"
+    }
 
 
 def integrity_errors(ds: Dataset) -> list[str]:
@@ -73,6 +78,9 @@ def integrity_errors(ds: Dataset) -> list[str]:
     dupes("synergies", [s["id"] for s in ds.synergies])
     dupes("intents", [i["id"] for i in ds.intents])
     dupes("threat-classes", [t["id"] for t in ds.threats])
+    dupes("techs", [t["unit"] for t in ds.techsets])
+    dupes("tech-synergies", [t["id"] for t in ds.tech_synergies])
+    techsets = ds.techset_by_unit
 
     for key in ("live_patch", "balance_baseline"):
         if ds.meta[key] not in patches:
@@ -104,8 +112,8 @@ def integrity_errors(ds: Dataset) -> list[str]:
         unit_id = ref.split("/", 1)[0]
         if owner and unit_id != owner:
             err(f"{label}: tech {ref!r} belongs to {unit_id!r}, expected {owner!r}")
-        if unit_id not in units:
-            err(f"{label}: tech {ref!r} refers to a unit without a data/units file")
+        if unit_id not in techsets:
+            err(f"{label}: tech {ref!r} refers to a unit without a data/techs file")
         elif ds.tech(ref) is None:
             err(f"{label}: unknown tech {ref!r}")
 
@@ -116,7 +124,7 @@ def integrity_errors(ds: Dataset) -> list[str]:
         for c in p["changes"]:
             if c["unit"] not in roster:
                 err(f"{label}: change refers to unknown unit {c['unit']!r}")
-            elif "tech" in c and c["unit"] in units:
+            elif "tech" in c and c["unit"] in techsets:
                 check_tech(label, f"{c['unit']}/{c['tech']}")
 
     for u in ds.units:
@@ -126,7 +134,8 @@ def integrity_errors(ds: Dataset) -> list[str]:
             err(f"{label}: file name must be {u['id']}.yaml")
         if u["id"] not in roster:
             err(f"{label}: unit missing from roster.yaml")
-        dupes(f"{u['id']} techs", [t["id"] for t in u["techs"]])
+        if u["id"] not in techsets:
+            err(f"{label}: charted unit has no data/techs/{u['id']}.yaml")
         check_evidence(label, u["evidence"])
         if u["checked_patch"] not in patches:
             err(f"{label}: checked_patch {u['checked_patch']!r} has no file in data/patches/")
@@ -176,12 +185,92 @@ def integrity_errors(ds: Dataset) -> list[str]:
         check_validated(label, i["validated_through"])
         check_confidence(label, i)
 
+    def check_upgrades(label, record, allowed):
+        for unit_id, refs in record.get("upgrades", {}).items():
+            if unit_id not in allowed:
+                err(f"{label}: upgrades for {unit_id!r}, which this record does not recommend")
+            for ref in refs:
+                check_tech(label, ref, owner=unit_id)
+
+    for i in ds.intents:
+        check_upgrades(f"intents.yaml: {i['id']}", i, set(i["core"]) | set(i.get("partners", [])))
+
     for t in ds.threats:
         label = f"threat-classes.yaml: {t['id']}"
         check_roster(label, t["candidates"] + t.get("examples", []))
+        check_upgrades(label, t, set(t["candidates"]))
         check_evidence(label, t["evidence"])
         check_validated(label, t["validated_through"])
         check_confidence(label, t)
+
+    from .icons import GLYPHS
+
+    for ts in ds.techsets:
+        label = where("techs", ts["unit"])
+        path = ds.origin.get(("techs", ts["unit"]))
+        if path and path.stem != ts["unit"]:
+            err(f"{label}: file name must be {ts['unit']}.yaml")
+        if ts["unit"] not in roster:
+            err(f"{label}: unit missing from roster.yaml")
+        dupes(f"{ts['unit']} techs", [t["id"] for t in ts["techs"]])
+        dupes(f"{ts['unit']} tech order", [t["order"] for t in ts["techs"] if "order" in t])
+        check_evidence(label, ts["evidence"])
+        check_validated(label, ts["validated_through"])
+        for t in ts["techs"]:
+            tlabel = f"{label}/{t['id']}"
+            if t["icon"]["glyph"] not in GLYPHS:
+                err(f"{tlabel}: unknown icon glyph {t['icon']['glyph']!r}")
+            if "summons" in t and t["summons"]["unit"] not in roster:
+                err(f"{tlabel}: summons unknown unit {t['summons']['unit']!r}")
+            evidence = t.get("evidence", ts["evidence"])
+            check_evidence(tlabel, evidence)
+            check_confidence(tlabel, {"confidence": t["confidence"], "evidence": evidence})
+
+    synergy_ids = {t["id"] for t in ds.tech_synergies}
+    for s in ds.synergies:
+        for ref in s.get("tech_synergies", []):
+            if ref not in synergy_ids:
+                err(f"synergies.yaml: {s['id']}: unknown tech synergy {ref!r}")
+
+    for ts in ds.tech_synergies:
+        label = f"tech-synergies.yaml: {ts['id']}"
+        refs = ts.get("steps", []) + ts.get("techs", []) + ts.get("carries", [])
+        for ref in refs:
+            check_tech(label, ref)
+        check_roster(label, ts.get("partners", []))
+        produced = None
+        for ref in ts.get("steps", []):
+            owner = ref.split("/", 1)[0]
+            if produced and owner != produced:
+                err(
+                    f"{label}: step {ref!r} must be a tech of {produced!r}, the unit made before it"
+                )
+            tech = ds.tech(ref)
+            if tech is not None and "summons" not in tech:
+                err(f"{label}: step {ref!r} does not summon or produce a unit")
+            produced = tech["summons"]["unit"] if tech and "summons" in tech else None
+        for ref in ts.get("carries", []):
+            if produced and ref.split("/", 1)[0] != produced:
+                err(f"{label}: carried tech {ref!r} must belong to {produced!r}")
+        if ts["works"] == "confirmed" and not _publishers(ds, ts["evidence"]):
+            err(f"{label}: works confirmed needs a source other than player reports")
+        check_evidence(label, ts["evidence"])
+        check_validated(label, ts["validated_through"])
+        check_confidence(label, ts)
+
+    recommended = set()
+    for t in ds.threats:
+        recommended |= set(t["candidates"])
+    for i in ds.intents:
+        recommended |= set(i["core"]) | set(i.get("partners", []))
+    for s in ds.synergies:
+        recommended |= set(s["units"])
+    for ts in ds.tech_synergies:
+        refs = ts.get("steps", []) + ts.get("techs", [])
+        recommended |= {r.split("/", 1)[0] for r in refs} | set(ts.get("partners", []))
+    for unit_id in sorted(recommended - set(techsets)):
+        if unit_id in roster:
+            err(f"{unit_id}: recommended by the guide but has no data/techs/{unit_id}.yaml")
 
     return errors
 

@@ -35,6 +35,11 @@ def dependencies(kind: str, record: dict) -> set[str]:
         return deps | {r.split("/", 1)[0] for r in record.get("tech_directions", [])}
     if kind == "threat":
         return set(record["candidates"]) | set(record.get("examples", []))
+    if kind == "techs":
+        return {record["unit"]}
+    if kind == "tech-synergy":
+        refs = record.get("steps", []) + record.get("techs", []) + record.get("carries", [])
+        return {r.split("/", 1)[0] for r in refs} | set(record.get("partners", []))
     raise ValueError(kind)
 
 
@@ -72,6 +77,15 @@ def all_records(ds: Dataset):
         yield "intent", i
     for t in ds.threats:
         yield "threat", t
+    for t in ds.techsets:
+        yield "techs", t
+    for t in ds.tech_synergies:
+        yield "tech-synergy", t
+
+
+def record_id(record: dict) -> str:
+    """The id a record is reported by; tech files are keyed by their unit."""
+    return record.get("id") or record["unit"]
 
 
 def stale_report(ds: Dataset) -> list[tuple[str, dict, list[StaleHit]]]:

@@ -2,36 +2,58 @@
 {% import "macros.html.j2" as m with context %}
 {% block title %}Home{% endblock %}
 {% block content %}
-<section class="intro">
-  <h1>Three ways to look up a counter</h1>
-  <div class="cards">
-    <a class="card" href="intents.html">
-      <h2>I want to…</h2>
-      <p>Start from a plan, such as swarming or killing giants, and see which units carry it, what makes it work and what breaks it.</p>
-      <span class="count">{{ counts.intents }} plans</span>
-    </a>
-    <a class="card" href="threats.html">
-      <h2>I'm losing to…</h2>
-      <p>Start from what is beating you, such as a swarm, air or long-range missiles, and see the kinds of answers that exist.</p>
-      <span class="count">{{ counts.threats }} threat types</span>
-    </a>
-    <a class="card" href="matchups.html">
-      <h2>Unit counters</h2>
-      <p>Look up one enemy unit and see what works against it, under which conditions, and how sure the evidence is.</p>
-      <span class="count">{{ counts.units }} units · {{ counts.matchups }} matchups</span>
-    </a>
-  </div>
-</section>
+<div class="page-head">
+  <h1>Find a counter before the round starts</h1>
+  <p>Three ways in. Start from your plan, from what is beating you, or from one enemy unit.</p>
+</div>
+<div class="doors">
+  <section class="door">
+    <a class="band" href="intents.html">I want to…</a>
+    <div class="cell">
+      <p>Start from a plan and see which units carry it, what makes it work and what breaks it.</p>
+      <ul class="jumps">{% for row in intents %}<li><a href="intents.html#{{ row.intent.id }}">{{ row.intent.title | replace('I want to ', '') | replace('I want ', '') }}</a></li>{% endfor %}</ul>
+    </div>
+  </section>
+  <section class="door">
+    <a class="band" href="threats.html">I'm losing to…</a>
+    <div class="cell">
+      <p>Start from what is beating you and see the kinds of answer that exist.</p>
+      <ul class="jumps">{% for row in threats %}<li><a href="threats.html#{{ row.threat.id }}">{{ row.threat.title }}</a></li>{% endfor %}</ul>
+    </div>
+  </section>
+  <section class="door">
+    <a class="band" href="matchups.html">Unit counters</a>
+    <div class="cell">
+      <p>Pick one enemy unit and see what works against it, under which conditions. {{ counts.units }} units, {{ counts.matchups }} matchups.</p>
+      <ul class="jumps">{% for e in enemies %}<li><a href="matchups.html#{{ e.unit.id }}">{{ e.unit.name }}</a></li>{% endfor %}</ul>
+    </div>
+  </section>
+</div>
 <section class="howto">
-  <h2>How to read the sheets</h2>
-  <dl>
-    <dt>Conditions</dt>
-    <dd>Counters in Mechabellum depend on positioning, chaff, range, levels and techs. Each entry lists when the answer works and when it gets weaker.</dd>
-    <dt>Confidence</dt>
-    <dd>{{ m.confidence('high') }} means at least two independent sources agree. {{ m.confidence('medium') }} means one source, or sources that only partly agree. It describes the evidence, and says nothing about the odds of winning a fight.</dd>
-    <dt>Patch</dt>
-    <dd>{{ m.validated(meta.live_patch) }} shows the live patch the entry was last checked against. When a later patch changes a unit the entry depends on, the entry shows a review warning until someone rechecks it.</dd>
-  </dl>
+  <div class="legend">
+    <div>
+      <h2>Strength</h2>
+      <ul class="ramp">
+        <li class="grade-strong"><span class="band">Strong</span></li>
+        <li class="grade-moderate"><span class="band">Moderate</span></li>
+        <li class="grade-weak"><span class="band">Weak</span></li>
+        <li class="grade-situational"><span class="band">Situational</span></li>
+      </ul>
+      <p>Answers are ranked strongest first. A situational answer depends on the board.</p>
+      <p>Counters depend on positioning, chaff, range, levels and techs. Every answer lists when it works and when it gets weaker.</p>
+    </div>
+    <div>
+      <h2>Confidence</h2>
+      <p>{{ m.confidence('high') }} means two or more independent publishers agree, checked against the live patch. Two wiki pages count as one publisher.</p>
+      <p>{{ m.confidence('medium') }} means one publisher, or sources that agree only in part.</p>
+      <p>It describes the evidence. It says nothing about the odds of winning a fight.</p>
+    </div>
+    <div>
+      <h2>Patch</h2>
+      <p>{{ m.validated(meta.live_patch) }} shows the live patch the entry was last checked against.</p>
+      <p>When a later patch changes a unit the entry depends on, the entry shows a <span class="badge review">needs review</span> warning until someone rechecks it.</p>
+    </div>
+  </div>
   {% if meta.next_announced %}<p class="note">{{ meta.next_announced }}</p>{% endif %}
 </section>
 {% endblock %}

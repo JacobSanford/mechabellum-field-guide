@@ -1,0 +1,100 @@
+unit: wraith
+trap: Buying Floating Artillery Array as an early second tech and losing a whole round of tempo to its price.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-wraith, checked: 2026-12-05}
+  - {source: mm-wraith, checked: 2026-12-05}
+  - {source: wikigg-status-effects, checked: 2026-12-05}
+techs:
+  - id: floating-artillery-array
+    name: Floating Artillery Array
+    effect: Doubles the floating cannons from four to eight.
+    icon: {glyph: artillery, badge: elite}
+    order: 2
+    tier: strong
+    take_when:
+      - In close-range fights, as the second tech after Range Enhancement.
+    skip_when:
+      - Supply is too tight to afford it as a second tech this round.
+    confidence: medium
+    evidence:
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: mm-wraith, checked: 2026-12-05}
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: Adds 40 range.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - The Wraith is your main chaff clear, ideally the round after you field it.
+    skip_when:
+      - You use the Wraith only to defend and it does not need the reach.
+    confidence: high
+    evidence:
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: mm-wraith, checked: 2026-12-05}
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: Adds 35% HP and blocks flat damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: niche
+    take_when:
+      - A one-round play to stall Mustang-heavy armies that cannot beat the damage block.
+    skip_when:
+      - The enemy has Melting Points or other high-damage counters.
+    confidence: medium
+    evidence:
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: mm-wraith, checked: 2026-12-05}
+  - id: degeneration-beam
+    name: Degeneration Beam
+    effect: Enemies within 120m move slower, deal 20% less and take 30% more damage.
+    icon: {glyph: degenerate}
+    tier: situational
+    take_when:
+      - Close-range fights where both armies meet near the middle.
+      - First tech on a unit-drop Wraith when another unit already clears chaff.
+      - Defending a heavy flank, where the attacker cannot apply photon coating.
+    skip_when:
+      - The enemy has or will buy photon coating sources such as Overlord Photon Emission.
+    confidence: medium
+  - id: field-maintenance
+    name: Field Maintenance
+    effect: Adds 30% HP and regenerates HP while taking damage.
+    icon: {glyph: repair}
+    tier: niche
+    skip_when:
+      - The enemy has EMP or Melting Points by midgame.
+    confidence: low
+    evidence:
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: mm-wraith, checked: 2026-12-05}
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Wider cannon splash, but 30% less attack.
+    icon: {glyph: explosive}
+    tier: niche
+    take_when:
+      - Late game with lots of chaff, Loose Formation Crawlers, or a Wraith mirror.
+    skip_when:
+      - The enemy fields medium units such as Steel Balls.
+    confidence: high
+    evidence:
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: mm-wraith, checked: 2026-12-05}
+  - id: land-cruiser
+    name: Land Cruiser
+    effect: Becomes a ground unit; gains 50 range, attacks slower, loses anti-air.
+    icon: {glyph: transform}
+    order: 3
+    tier: situational
+    take_when:
+      - As a third tech after Range and Floating Artillery Array.
+      - Enemy anti-air specialization keeps locking onto your Wraiths.
+    skip_when:
+      - The enemy fields Wasps, which a grounded Wraith cannot shoot.
+    confidence: medium
+    evidence:
+      - {source: wikigg-wraith, checked: 2026-12-05}
+      - {source: steam-patch-2-0-0-3, checked: 2026-12-05}

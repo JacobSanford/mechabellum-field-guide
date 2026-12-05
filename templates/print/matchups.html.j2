@@ -1,0 +1,68 @@
+{% extends "print/base.html.j2" %}
+{% import "print/macros.html.j2" as p with context %}
+{% block title %}Unit counters{% endblock %}
+{% block heading %}Unit counters{% endblock %}
+{% block how %}Find the enemy unit in the left column and read across. A marked cell is a unit you can build against it; the number points to its entry on the following pages, with the conditions that make it work or fail.{% endblock %}
+{% block pagesize %}<style>@page { size: legal; } .chart tbody tr { height: 0.62in; } .chart .colhead, .chart .corner { height: 1.15in; }</style>{% endblock %}
+{% block colophon %}{% endblock %}
+{% block content %}
+<section class="chart-page">
+  <table class="chart">
+    <caption class="sr-only">Answers to each enemy unit, by strength</caption>
+    <thead>
+      <tr>
+        <th class="corner" scope="col"><span class="axis-x">Build <svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></span><span class="axis-y">Enemy <svg class="arrow" viewBox="0 0 6 10" aria-hidden="true"><path d="M3 0v8M1 6l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></span></th>
+        {% for col in enemies %}<th scope="col" class="colhead"><span>{{ col.unit.name }}</span></th>{% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for e in enemies %}
+      <tr>
+        <th scope="row" class="rowhead">{{ e.unit.name }}<span>{{ e.unit.weight }} {{ e.unit.movement }}</span></th>
+        {% for col in enemies %}
+          {% set hit = e.answers | selectattr('answer', 'equalto', col.unit.id) | first %}
+          {% if col.unit.id == e.unit.id %}<td class="self"></td>
+          {% elif hit %}<td class="cell g-{{ p.gkey(hit.claim) }}"><a href="#n{{ hit.n }}"><span class="num">{{ hit.n }}</span></a><span class="sr-only"> {{ p.glabel(hit.claim) }}</span></td>
+          {% else %}<td></td>{% endif %}
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <div class="chart-key">
+    {{ p.legend() }}
+    <p>Blank: no curated answer yet. Diagonal line: the same unit. Grades rank answers against one enemy; read the entry before you commit, because every answer depends on its conditions.</p>
+  </div>
+  {{ p.colophon() }}
+</section>
+
+<section class="entries">
+  {% for e in enemies %}{% set u = e.unit %}
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>{{ u.name }}<span class="facts">{{ u.weight | capitalize }} {{ u.movement }} · {{ u.squad_size }} per squad · range {{ u.range if u.range else 'melee' }} · hits {% if u.targets.ground and u.targets.air %}ground and air{% elif u.targets.air %}air only{% else %}ground only{% endif %}</span></h2>
+    <p class="summary">{{ u.summary }}</p>
+    {{ p.review(e.stale) }}
+    {% if not e.answers %}<p class="none">No curated answers yet. Try the "I'm losing to…" sheet.</p></div>{% endif %}
+    {% for row in e.answers %}{% set c = row.claim %}
+    <article class="entry answer" id="n{{ row.n }}">
+      <p class="entry-head"><span class="n">{{ row.n }}</span>{{ p.mark(p.gkey(c)) }}<span class="grade">{{ p.glabel(c) }}</span><span class="who">{{ unit_name(row.answer) }}</span></p>
+      <p class="why">{{ c.why }}</p>
+      <dl>
+        {% if not (c.techs and c.techs.subject) %}<dt>Tech first</dt><dd>{% if upgrade_path(row.answer) %}{{ p.upgrade(row.answer, label=false) }}{% else %}{{ p.no_path(row.answer) }}{% endif %}</dd>{% endif %}
+        {% if c.favorable_when %}<dt>Works when</dt><dd><ul>{% for w in c.favorable_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>{% endif %}
+        {% if c.weaker_when %}<dt>Weaker when</dt><dd><ul>{% for w in c.weaker_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>{% endif %}
+        {% if c.avoid %}<dt>Avoid</dt><dd>{{ c.avoid }}</dd>{% endif %}
+        {% if c.cost_note %}<dt>Cost</dt><dd>{{ c.cost_note }}</dd>{% endif %}
+        {% if c.techs %}<dt>Techs in play</dt><dd>{{ p.techs(c.techs.subject | default([]) + c.techs.object | default([])) }}</dd>{% endif %}
+      </dl>
+      {{ p.review(row.stale) }}
+      <p class="status">{{ p.status(c.confidence, c.validated_through, c.durability == 'patch-sensitive') }} · {{ p.sources_line(c.evidence) }}</p>
+    </article>
+    {% if loop.first %}</div>{% endif %}
+    {% endfor %}
+    {% if e.synergies %}<p class="paired"><b>Often paired with</b> {% for s in e.synergies %}{{ p.units(s.units | reject('equalto', u.id) | list) }}: {{ s.why }}{% if not loop.last %} {% endif %}{% endfor %}</p>{% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

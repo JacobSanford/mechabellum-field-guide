@@ -5,21 +5,67 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "title", "core", "summary", "works_when", "breaks_when", "confidence",
-                 "validated_through", "evidence"],
+    "required": [
+      "id",
+      "title",
+      "core",
+      "summary",
+      "works_when",
+      "breaks_when",
+      "confidence",
+      "validated_through",
+      "evidence"
+    ],
     "properties": {
-      "id": {"$ref": "defs.schema.json#/$defs/slug"},
-      "title": {"type": "string"},
-      "core": {"type": "array", "minItems": 1, "items": {"$ref": "defs.schema.json#/$defs/slug"}},
-      "partners": {"type": "array", "items": {"$ref": "defs.schema.json#/$defs/slug"}},
-      "summary": {"$ref": "defs.schema.json#/$defs/text"},
-      "works_when": {"$ref": "defs.schema.json#/$defs/texts"},
-      "breaks_when": {"$ref": "defs.schema.json#/$defs/texts"},
-      "tech_directions": {"type": "array", "items": {"$ref": "defs.schema.json#/$defs/techRef"}},
-      "patch_note": {"$ref": "defs.schema.json#/$defs/text"},
-      "confidence": {"$ref": "defs.schema.json#/$defs/confidence"},
-      "validated_through": {"$ref": "defs.schema.json#/$defs/version"},
-      "evidence": {"$ref": "defs.schema.json#/$defs/evidence"}
+      "id": {
+        "$ref": "defs.schema.json#/$defs/slug"
+      },
+      "title": {
+        "type": "string"
+      },
+      "core": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "defs.schema.json#/$defs/slug"
+        }
+      },
+      "partners": {
+        "type": "array",
+        "items": {
+          "$ref": "defs.schema.json#/$defs/slug"
+        }
+      },
+      "summary": {
+        "$ref": "defs.schema.json#/$defs/text"
+      },
+      "works_when": {
+        "$ref": "defs.schema.json#/$defs/texts"
+      },
+      "breaks_when": {
+        "$ref": "defs.schema.json#/$defs/texts"
+      },
+      "tech_directions": {
+        "type": "array",
+        "items": {
+          "$ref": "defs.schema.json#/$defs/techRef"
+        }
+      },
+      "patch_note": {
+        "$ref": "defs.schema.json#/$defs/text"
+      },
+      "confidence": {
+        "$ref": "defs.schema.json#/$defs/confidence"
+      },
+      "validated_through": {
+        "$ref": "defs.schema.json#/$defs/version"
+      },
+      "evidence": {
+        "$ref": "defs.schema.json#/$defs/evidence"
+      },
+      "upgrades": {
+        "$ref": "defs.schema.json#/$defs/upgrades"
+      }
     }
   }
 }

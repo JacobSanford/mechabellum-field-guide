@@ -1,0 +1,88 @@
+unit: wasp
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-wasp, checked: 2026-12-05}
+  - {source: mm-wasp, checked: 2026-12-05}
+techs:
+  - id: energy-shield
+    name: Energy Shield
+    effect: Shield equal to its HP that blocks at least one hit.
+    icon: {glyph: shield}
+    tier: unranked
+    skip_when:
+      - Your Wasps serve as chaff against Mustangs; the shield is overkill there.
+    confidence: low
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    tier: situational
+    take_when:
+      - You are committing to Wasps.
+    skip_when:
+      - Early, before you want to reveal a heavy Wasp commitment.
+    confidence: medium
+    evidence:
+      - {source: mm-wasp, checked: 2026-12-05}
+  - id: jump-drive
+    name: Jump Drive
+    effect: More speed, and free repositioning in every deployment phase.
+    advice: Usually the first tech.
+    icon: {glyph: jump}
+    order: 1
+    tier: core
+    take_when:
+      - Almost always the first Wasp tech.
+    confidence: medium
+  - id: ground-specialization
+    name: Ground Specialization
+    effect: +200% attack against ground units.
+    icon: {glyph: ground}
+    tier: situational
+    take_when:
+      - Early game, when Wasps harass ground units.
+    skip_when:
+      - Late game, when enemy anti-air shoots Wasps down fast.
+    confidence: medium
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: +5 range and +25% attack per rank.
+    icon: {glyph: reticle, badge: elite}
+    tier: niche
+    take_when:
+      - Wasp-against-Wasp fights, where the extra range decides the exchange.
+    confidence: medium
+  - id: ignite
+    name: Ignite
+    effect: Hits may set the target burning, blocking healing for 2 s.
+    icon: {glyph: fire}
+    tier: niche
+    confidence: medium
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it by 40%.
+    icon: {glyph: emp}
+    tier: niche
+    confidence: medium
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Adds 7 m splash at the cost of 30% attack.
+    icon: {glyph: explosive}
+    tier: niche
+    confidence: medium
+  - id: armor-piercing-bullets
+    name: Armor-Piercing Bullets
+    effect: +50% attack.
+    icon: {glyph: pierce}
+    tier: niche
+    skip_when:
+      - A specialization tech fits; MechaMonarch rates those higher.
+    confidence: medium
+  - id: aerial-specialization
+    name: Aerial Specialization
+    effect: +90% attack and +30 range against air units.
+    icon: {glyph: air}
+    tier: core
+    take_when:
+      - You commit to Wasps and must win air-against-air fights.
+    confidence: medium

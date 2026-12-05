@@ -13,6 +13,8 @@
     - The enemy has area damage such as Vulcan, Arclight, Fire Badger or Wraith.
     - Stormcaller splash catches grouped Fangs.
   tech_directions: [crawler/replicate, crawler/subterranean-blitz, fang/portable-shield]
+  upgrades:
+    fang: [fang/portable-shield]
   patch_note: >-
     Update 2.1 cut Subterranean Blitz damage reduction from 40% to 35% and made Replicate
     cheaper (250 to 200).
@@ -41,6 +43,8 @@
     - melting-point/energy-absorption
     - melting-point/electromagnetic-barrage
     - melting-point/crawler-production
+  upgrades:
+    melting-point: [melting-point/range-enhancement, melting-point/energy-absorption]
   confidence: high
   validated_through: "2.1.0.3"
   evidence:
@@ -60,6 +64,8 @@
     - The enemy pivots into giants or air, which the Vulcan cannot answer.
     - Chaff arrives from several directions.
   tech_directions: [vulcan/best-partner, vulcan/incendiary-bomb, vulcan/scorching-fire]
+  upgrades:
+    vulcan: [vulcan/incendiary-bomb, vulcan/best-partner]
   confidence: high
   validated_through: "2.1.0.3"
   evidence:
@@ -79,6 +85,8 @@
     - Marksman, Mustang or Fang answer early.
     - A Fortress with Anti-Air Barrage appears, especially against three or more Phoenixes.
   tech_directions: [phoenix/jump-drive, phoenix/charged-shot]
+  upgrades:
+    phoenix: [phoenix/jump-drive]
   confidence: high
   validated_through: "2.1.0.3"
   evidence:

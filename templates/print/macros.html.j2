@@ -1,0 +1,88 @@
+{% macro gkey(claim) -%}
+{{ 'situational' if claim.relation in ('contextual', 'even') else claim.grade }}
+{%- endmacro %}
+
+{% macro glabel(claim) -%}
+{% if claim.relation == 'contextual' %}Situational{% elif claim.relation == 'even' %}Even{% else %}{{ claim.grade | capitalize }}{% endif %}
+{%- endmacro %}
+
+{% macro mark(key) -%}
+<span class="mark g-{{ key }}" aria-hidden="true"></span>
+{%- endmacro %}
+
+{% macro units(ids) -%}
+{% for id in ids %}{{ unit_name(id) }}{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro techs(refs) -%}
+{% for ref in refs %}{% set t = tech(ref) %}<span class="tn">{{ icon(ref) }}{{ unit_name(ref.split('/')[0]) }}: {{ t.name if t else ref }}</span>{% if not loop.last %}; {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro arrow() -%}
+<svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+{%- endmacro %}
+
+{% macro tech_name(ref) -%}
+{% set t = tech(ref) %}<span class="tn">{{ icon(ref) }}{{ t.name if t else ref }}</span>
+{%- endmacro %}
+
+{% macro no_path(unit_id) -%}
+{% set strong = techset_for[unit_id].techs | selectattr('tier', 'equalto', 'strong') | list %}
+{%- if strong %}No set order; strong picks: {% for t in strong %}{{ tech_name(unit_id ~ '/' ~ t.id) }}{% if not loop.last %}, {% endif %}{% endfor %}.{% else %}No standard first tech; see the Upgrades sheet.{% endif %}
+{%- endmacro %}
+
+{% macro upgrade(unit_id, upgrades=none, label=true) -%}
+{% set path = upgrade_path(unit_id, upgrades) %}
+{% if path and not label %}<span class="upgrade bare">{% for ref in path %}{% if not loop.first %} {{ arrow() }} {% endif %}{{ tech_name(ref) }}{% endfor %}</span>
+{% elif not label %}
+{% elif path %}<span class="upgrade"><b>Tech first</b> {% for ref in path %}{% if not loop.first %} {{ arrow() }} {% endif %}{{ tech_name(ref) }}{% endfor %}</span>
+{% elif techset_for[unit_id] is defined %}<span class="upgrade no-path"><b>Tech first</b> {{ no_path(unit_id) }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro tier_label(t) -%}
+{% set words = {'core': 'Core', 'strong': 'Strong', 'situational': 'Situational', 'niche': 'Rarely worth it', 'trap': 'Beginner trap', 'unranked': 'Not ranked'} %}
+{%- if t.order is defined %}{{ ['1st', '2nd', '3rd'][t.order - 1] }} · {% endif %}{{ words[t.tier] }}
+{%- endmacro %}
+
+{% macro works_word(v) -%}
+{{ {'confirmed': 'Confirmed in game text', 'reported': 'Reported, not in game text', 'unverified': 'Not verified'}[v] }}
+{%- endmacro %}
+
+{% macro worth_word(v) -%}
+{{ {'strong': 'Strong', 'situational': 'Situational', 'niche': 'Rarely', 'overpriced-from-scratch': 'Only if you already own the units', 'unrated': 'Not rated'}[v] }}
+{%- endmacro %}
+
+{% macro chain(v) -%}
+{% set ts = v.ts %}
+{% if ts.kind == 'chain' %}{% for node in v.path %}{% if node.kind == 'unit' %}<b class="node">{{ unit_name(node.id) }}</b>{% else %} {{ arrow() }} {{ tech_name(node.ref) }}{% if node.rank == 'same' %} <i>same rank</i>{% elif node.rank == 'one' %} <i>rank 1</i>{% endif %} {{ arrow() }} {% endif %}{% endfor %}
+{% else %}{% for ref in ts.techs %}{{ tech_name(ref) }} <i>{{ unit_name(ref.split('/')[0]) }}</i>{% if not loop.last %} + {% endif %}{% endfor %}{% if ts.partners %} + {{ units(ts.partners) }}{% endif %}{% endif %}
+{%- endmacro %}
+
+{% macro sources_line(items) -%}
+{% for e in items %}{% set s = sources[e.source] %}{% set pub = s.publisher | replace('wikigg', 'wiki.gg') | replace('mechamonarch', 'MechaMonarch') | replace('game-river', 'Steam') %}{{ pub }} {{ s.title.split(',')[0] | replace(' unit guide by Surrey', '') | replace('Mechabellum Counter List', 'counter list') }}{% if not loop.last %}; {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro status(conf, checked, sensitive=false) -%}
+<span class="conf conf-{{ conf }}">{{ conf }} confidence</span> · checked {{ checked }}{% if sensitive %} · <span class="sens">patch-sensitive</span>{% endif %}
+{%- endmacro %}
+
+{% macro review(hits) -%}
+{% if hits %}<p class="review-note"><b>Needs review:</b> {% for h in hits %}{{ h.patch }} changed {{ unit_name(h.unit) }}{% if h.tech %} ({{ h.tech }}){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}.</p>{% endif %}
+{%- endmacro %}
+
+{% macro legend() -%}
+<ul class="legend">
+  <li>{{ mark('strong') }}<b>Strong</b></li>
+  <li>{{ mark('moderate') }}<b>Moderate</b></li>
+  <li>{{ mark('weak') }}<b>Weak</b></li>
+  <li>{{ mark('situational') }}<b>Situational</b> (depends on the board)</li>
+</ul>
+{%- endmacro %}
+
+{% macro colophon() -%}
+<footer class="colophon">
+  <p><b>Sources.</b> Facts come from the Mechabellum Wiki on wiki.gg and its contributors, the MechaMonarch unit guides and counter list by Surrey, and Game River's Steam patch notes. Each entry lists the pages it draws on; the full list with links is on the Sources page of the site{% if meta.repo_url %} ({{ meta.repo_url | replace('https://', '') }}){% endif %}.</p>
+  <p><b>Confidence</b> grades the evidence: <i>high</i> means two or more independent publishers agree, checked against the live patch; <i>medium</i> means one publisher, or sources that agree only in part. It says nothing about the odds of winning a fight.</p>
+  <p>Fan-made and unofficial; not affiliated with Game River. Strategy text is original and licensed CC BY 4.0.{% if meta.next_announced %} {{ meta.next_announced }}{% endif %}</p>
+</footer>
+{%- endmacro %}

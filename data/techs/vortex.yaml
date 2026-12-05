@@ -1,0 +1,103 @@
+unit: vortex
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-vortex, checked: 2026-12-05}
+  - {source: wikigg-status-effects, checked: 2026-12-05}
+techs:
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: Adds 40 range.
+    icon: {glyph: range}
+    tier: unranked
+    confidence: low
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+  - id: mobile-power-station
+    name: Mobile Power Station
+    effect: Adds 10 Vortex range; nearby ground allies gain attack (does not stack).
+    icon: {glyph: aura}
+    tier: situational
+    take_when:
+      - The Vortex supports a front line of your own ground damage dealers within 100m.
+    skip_when:
+      - Your damage comes mainly from air units, which do not get the bonus.
+    confidence: medium
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+      - {source: wikigg-status-effects, checked: 2026-12-05}
+      - {source: steam-patch-1-11-1, checked: 2026-12-05}
+      - {source: steam-patch-2-1, checked: 2026-12-05}
+  - id: electromagnetic-cloud
+    name: Electromagnetic Cloud
+    effect: Attacks apply EMP to the target and enemies within 10m.
+    icon: {glyph: emp-cloud}
+    tier: situational
+    take_when:
+      - The Vortex plays support and the enemy depends on its techs.
+    skip_when:
+      - The enemy has photon coating up for the start of the fight.
+    confidence: medium
+  - id: electromagnetic-twin
+    name: Electromagnetic Twin
+    effect: Summons a 1-HP rank-1 Vortex mirage with reduced attack at fight start.
+    icon: {glyph: twin}
+    summons: {unit: vortex, rank: one}
+    tier: situational
+    take_when:
+      - Several Vortexes are your main anti-ground damage.
+    confidence: medium
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+      - {source: steam-patch-2-0-0-5, checked: 2026-12-05}
+  - id: accumulator-shield
+    name: Accumulator Shield
+    effect: Attacking charges and drops shield bubbles; each needs more attacks; scales with rank.
+    icon: {glyph: shield}
+    tier: situational
+    take_when:
+      - The Vortex plays front-line support.
+    confidence: medium
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+      - {source: steam-patch-2-1, checked: 2026-12-05}
+  - id: grid-integration
+    name: Grid Integration
+    effect: Gains attack for each other Vortex linked within 35m, up to three.
+    icon: {glyph: grid}
+    tier: situational
+    take_when:
+      - Several Vortexes stand close together as your main damage.
+    skip_when:
+      - You field only one or two spread-out Vortexes.
+    confidence: medium
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+  - id: emergency-armor
+    name: Emergency Armor
+    effect: First drop below half HP grants 4 s of invulnerability and untargetability.
+    icon: {glyph: armor}
+    tier: situational
+    take_when:
+      - The Vortex is a front-line tank.
+    confidence: medium
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+  - id: field-maintenance
+    name: Field Maintenance
+    effect: Adds 30% HP and regenerates HP while taking damage.
+    icon: {glyph: repair}
+    tier: situational
+    take_when:
+      - The Vortex is a front-line tank.
+    skip_when:
+      - The enemy has Ignite, which blocks healing.
+    confidence: medium
+  - id: machine-learning
+    name: Machine Learning
+    effect: Doubles experience gain.
+    icon: {glyph: xp}
+    tier: unranked
+    confidence: low
+    evidence:
+      - {source: wikigg-vortex, checked: 2026-12-05}
+      - {source: steam-patch-2-0-0-4, checked: 2026-12-05}

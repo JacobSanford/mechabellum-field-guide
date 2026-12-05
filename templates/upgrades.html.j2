@@ -1,0 +1,77 @@
+{% extends "base.html.j2" %}
+{% import "macros.html.j2" as m with context %}
+{% block title %}Upgrades{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Upgrades</h1>
+  <p>Which tech to buy first on each unit, which ones only pay off in certain fights, and which techs work together across units.</p>
+</div>
+<aside class="tax" aria-labelledby="tax-title">
+  <h2 id="tax-title">Before you buy a tech</h2>
+  <p>Before a match you choose which four techs each unit can offer. In the match, a tech you buy upgrades every unit of that type, so it pays off when you field several of them.</p>
+  <p>Each tech you buy for a unit type adds 200 supply to the price of that type's later techs, so a third tech on one unit is a large bill. Often the better buy is another unit, or a level.</p>
+  <p class="rowfoot">{{ m.evidence([{'source': 'wikigg-terminology', 'checked': '2026-12-05'}, {'source': 'wikigg-economy', 'checked': '2026-12-05'}]) }}</p>
+</aside>
+<nav class="jump" aria-label="Units on this page">
+  <ul>{% for v in techsets %}<li><a href="#up-{{ v.unit }}">{{ unit_name(v.unit) }}</a></li>{% endfor %}<li class="to-syn"><a href="#tech-synergies">Tech synergies</a></li></ul>
+</nav>
+<div class="up-grid">
+{% for v in techsets %}{% set ts = v.set %}
+<section class="up-unit" id="up-{{ v.unit }}" aria-labelledby="up-{{ v.unit }}-t">
+  <h2 id="up-{{ v.unit }}-t">{{ unit_name(v.unit) }}{% if v.charted %} <a class="to-counters" href="matchups.html#{{ v.unit }}">counters</a>{% endif %}</h2>
+  {% if v.ordered %}
+  <ol class="buy">
+    {% for t in v.ordered %}
+    <li>
+      <p class="tier">{{ m.tier_label(t) }}</p>
+      <p class="name">{{ m.tech_name(v.unit ~ '/' ~ t.id) }}</p>
+      <p class="effect">{{ t.effect }}</p>
+      {% if t.take_when %}<p class="cond"><b>Take it</b> {{ t.take_when | join(' ') }}</p>{% endif %}
+      {% if t.skip_when %}<p class="cond"><b>Skip it</b> {{ t.skip_when | join(' ') }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}
+  <p class="no-order">The sources give no default buy order for this unit.{% if v.strong or v.situational %} Pick from the techs below by the fight.{% endif %}</p>
+  {% endif %}
+  {% if v.strong %}
+  <h3>Strong picks, in no set order</h3>
+  <ul class="sit">
+    {% for t in v.strong %}<li>{{ m.tech_name(v.unit ~ '/' ~ t.id) }} <span class="cond">{{ (t.take_when or [t.effect]) | join(' ') }}</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if v.situational %}
+  <h3>Only when the fight calls for it</h3>
+  <ul class="sit">
+    {% for t in v.situational %}<li>{{ m.tech_name(v.unit ~ '/' ~ t.id) }} <span class="cond">{{ t.take_when | join(' ') }}</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if v.traps or ts.trap %}
+  <h3 class="trap-h">Beginner trap</h3>
+  <ul class="traps">
+    {% if ts.trap %}<li>{{ ts.trap }}</li>{% endif %}
+    {% for t in v.traps %}<li>{{ m.tech_name(v.unit ~ '/' ~ t.id) }} <span class="cond">{{ (t.skip_when or [t.effect]) | join(' ') }}</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if v.rest %}
+  <details class="techs"><summary>Other {{ unit_name(v.unit) }} techs</summary>
+    <ul>{% for t in v.rest %}<li>{{ m.tech_name(v.unit ~ '/' ~ t.id) }} {{ t.effect }}{% if t.advice %} <em>{{ t.advice }}</em>{% endif %}</li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+  {% set notes = ts.techs | selectattr('note', 'defined') | list %}
+  {% if notes %}<ul class="tech-notes">{% for t in notes %}<li><b>{{ t.name }}:</b> {{ t.note }}</li>{% endfor %}</ul>{% endif %}
+  <p class="rowfoot">{{ m.validated(ts.validated_through) }} {{ m.evidence(ts.evidence) }}</p>
+  {{ m.stale_badge(v.stale) }}
+</section>
+{% endfor %}
+</div>
+<section class="tech-synergies" id="tech-synergies" aria-labelledby="ts-title">
+  <div class="page-head sub-head">
+    <h2 id="ts-title">Tech synergies</h2>
+    <p>Chains are techs that make units, which then use the techs you bought for their own type. Combinations are techs on different units that strengthen each other. Each one carries two separate verdicts: whether the interaction happens in the game, and whether it is worth the supply.</p>
+  </div>
+  <div class="syn-list">
+  {% for v in tech_synergies %}{{ m.synergy(v) }}{% endfor %}
+  </div>
+</section>
+{% endblock %}

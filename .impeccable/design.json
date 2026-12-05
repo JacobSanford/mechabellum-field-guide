@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T12:00:00Z",
+  "title": "Design System: Mechabellum Field Guide",
+  "extensions": {
+    "colorMeta": {
+      "shell": {
+        "role": "neutral",
+        "displayName": "Shell Black",
+        "canonical": "#14161a",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808288",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#edeef1"
+        ],
+        "darkValue": "#0b0c0e"
+      },
+      "shell-ink": {
+        "role": "neutral",
+        "displayName": "Shell Paper",
+        "canonical": "#f2f0ea",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#43423f",
+          "#62615d",
+          "#84827d",
+          "#a6a5a0",
+          "#cac9c5",
+          "#efeeec"
+        ]
+      },
+      "shell-muted": {
+        "role": "neutral",
+        "displayName": "Shell Grey",
+        "canonical": "#a9a59b",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#44423c",
+          "#646159",
+          "#868279",
+          "#a8a59d",
+          "#cbc9c3",
+          "#f0eeea"
+        ]
+      },
+      "shell-hover": {
+        "role": "neutral",
+        "displayName": "Shell Hover",
+        "canonical": "#2c3038",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4247",
+          "#5e6169",
+          "#7e828c",
+          "#a1a5ad",
+          "#c6c9cf",
+          "#eceef3"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#f2f0ea",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#43423f",
+          "#62615d",
+          "#84827d",
+          "#a6a5a0",
+          "#cac9c5",
+          "#efeeec"
+        ],
+        "darkValue": "#15171b"
+      },
+      "row": {
+        "role": "neutral",
+        "displayName": "Row White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ],
+        "darkValue": "#1e2126"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#14161a",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808288",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#edeef1"
+        ],
+        "darkValue": "#ecebe6"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Two",
+        "canonical": "#3a3c41",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414245",
+          "#5f6166",
+          "#808288",
+          "#a3a5aa",
+          "#c7c9cd",
+          "#edeef1"
+        ],
+        "darkValue": "#c9c7c0"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#5f5d57",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#43423e",
+          "#63615c",
+          "#84827c",
+          "#a7a5a0",
+          "#cac9c5",
+          "#efeeeb"
+        ],
+        "darkValue": "#a19e96"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dedad0",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#44423d",
+          "#64615a",
+          "#868279",
+          "#a8a59d",
+          "#cbc9c3",
+          "#f0eeea"
+        ],
+        "darkValue": "#30343a"
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Heavy Rule",
+        "canonical": "#14161a",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808288",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#edeef1"
+        ],
+        "darkValue": "#ecebe6"
+      },
+      "link": {
+        "role": "neutral",
+        "displayName": "Link",
+        "canonical": "#14161a",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808288",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#edeef1"
+        ],
+        "darkValue": "#ecebe6"
+      },
+      "strong": {
+        "role": "primary",
+        "displayName": "Strong Red-Orange",
+        "canonical": "#d93a24",
+        "tonalRamp": [
+          "#1c0301",
+          "#470e06",
+          "#771d11",
+          "#aa2e1d",
+          "#df432d",
+          "#f87a65",
+          "#ffab98",
+          "#ffdbcd"
+        ],
+        "darkValue": "#e2482f"
+      },
+      "strong-ink": {
+        "role": "primary",
+        "displayName": "Strong Band Text",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "moderate": {
+        "role": "primary",
+        "displayName": "Moderate Orange",
+        "canonical": "#f08a24",
+        "tonalRamp": [
+          "#170600",
+          "#3d1a00",
+          "#683100",
+          "#964900",
+          "#c66400",
+          "#e08f4b",
+          "#f9ba88",
+          "#ffe4c2"
+        ]
+      },
+      "weak": {
+        "role": "primary",
+        "displayName": "Weak Yellow",
+        "canonical": "#e8c22e",
+        "tonalRamp": [
+          "#110a00",
+          "#312300",
+          "#543f00",
+          "#7a5d00",
+          "#a27e00",
+          "#c0a33a",
+          "#dec87f",
+          "#fdeebd"
+        ]
+      },
+      "situational-hatch": {
+        "role": "primary",
+        "displayName": "Hatch Straw",
+        "canonical": "#f4dc7a",
+        "tonalRamp": [
+          "#0f0b00",
+          "#2d2501",
+          "#4e4102",
+          "#726004",
+          "#988113",
+          "#b7a55b",
+          "#d7ca92",
+          "#f8efc9"
+        ]
+      },
+      "good": {
+        "role": "tertiary",
+        "displayName": "Checked Green",
+        "canonical": "#23683a",
+        "tonalRamp": [
+          "#040e06",
+          "#132b1a",
+          "#264c30",
+          "#3a6f49",
+          "#519363",
+          "#7fb48b",
+          "#add5b5",
+          "#dbf7e0"
+        ],
+        "darkValue": "#7cc98f"
+      },
+      "review": {
+        "role": "tertiary",
+        "displayName": "Review Blue",
+        "canonical": "#3a5f9e",
+        "tonalRamp": [
+          "#050b17",
+          "#17253d",
+          "#2c4267",
+          "#436194",
+          "#5c82c3",
+          "#85a6dc",
+          "#b0caf5",
+          "#ddf0ff"
+        ],
+        "darkValue": "#8fb0e8"
+      },
+      "review-bg": {
+        "role": "tertiary",
+        "displayName": "Review Tint",
+        "canonical": "#e3ebfa",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#23252a",
+          "#3e424a",
+          "#5c616c",
+          "#7c8390",
+          "#9fa5b0",
+          "#c5c9d2",
+          "#ebeff5"
+        ],
+        "darkValue": "#1f2a3d"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#3b3b3b",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b0b0b0",
+          "#d4d4d4",
+          "#ffffff"
+        ]
+      },
+      "print-ink": {
+        "role": "neutral",
+        "displayName": "Print Ink",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#1a1a1a",
+          "#333333",
+          "#4d4d4d",
+          "#666666",
+          "#808080",
+          "#b3b3b3",
+          "#e6e6e6"
+        ]
+      },
+      "print-grey": {
+        "role": "neutral",
+        "displayName": "Print Grey",
+        "canonical": "#4d4d4d",
+        "tonalRamp": [
+          "#1a1a1a",
+          "#333333",
+          "#4d4d4d",
+          "#666666",
+          "#808080",
+          "#999999",
+          "#cccccc",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The chosen enemy's name on Unit counters."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page heading in each sheet head."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Answer unit names; plan and threat titles in bands."
+      },
+      "band": {
+        "displayName": "Band",
+        "purpose": "Grade words inside strength bands."
+      },
+      "tab": {
+        "displayName": "Tab",
+        "purpose": "Sheet tabs, brand, jump chips."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text; tabular figures on."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Row explanations, notes, review notes."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Column heads, cell labels, picker and related headings, table heads."
+      },
+      "badge": {
+        "displayName": "Badge",
+        "purpose": "State badges and tech chips."
+      },
+      "print-title": {
+        "displayName": "Print Title",
+        "purpose": "The sheet title in the PDF title block, capitals."
+      },
+      "print-heading": {
+        "displayName": "Print Heading",
+        "purpose": "Enemy headings in the PDFs; plan and threat titles at 10.5pt."
+      },
+      "print-entry": {
+        "displayName": "Print Entry",
+        "purpose": "The answering unit in a PDF entry head; ledger answer units at 10pt."
+      },
+      "print-body": {
+        "displayName": "Print Body",
+        "purpose": "Entry prose and condition lists on paper."
+      },
+      "print-small": {
+        "displayName": "Print Small",
+        "purpose": "Summaries, review notes, chart key, paired-with lines."
+      },
+      "print-label": {
+        "displayName": "Print Label",
+        "purpose": "Field labels, grade words, ledger heads and stamp labels; black, uppercase, tracked. 7pt is the print floor."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "band-in",
+        "value": "clip-path inset(0 100% 0 0) to inset(0 0 0 0), .38s cubic-bezier(.16, 1, .3, 1), stagger .04s per row to .12s",
+        "purpose": "Bands wipe in when an enemy is chosen; reduced-motion users see no animation."
+      },
+      {
+        "name": "state-fade",
+        "value": ".15s ease-out",
+        "purpose": "Colour and background transitions on tabs, door bands and the disclosure chevron."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "header-wrap",
+        "value": "70rem"
+      },
+      {
+        "name": "single-column",
+        "value": "56rem"
+      },
+      {
+        "name": "tabs-grid",
+        "value": "30rem"
+      }
+    ],
+    "print": {
+      "status": "shipped",
+      "source": [
+        "templates/static/print.css",
+        "templates/print/",
+        "src/mfg/pdf.py"
+      ],
+      "renderer": "headless Chrome prints site/print/*.html to dist/*.pdf",
+      "pages": {
+        "unit-counters": "legal (4 pages at 8.5pt body; Letter takes 5)",
+        "threat-counters": "letter",
+        "plans": "letter"
+      },
+      "margins": "0.55in 0.5in 0.55in",
+      "marginBoxes": {
+        "top-left": "sheet title",
+        "top-right": "live patch and check date",
+        "bottom-left": "credit line",
+        "bottom-right": "Page X of Y"
+      },
+      "fonts": "Noto Sans static WOFF2, 400/600/700/800 and 400 italic, Latin subset",
+      "baseSize": "8.5pt/1.3",
+      "minSize": "7pt",
+      "gradeMarks": {
+        "strong": "solid black",
+        "moderate": "repeating-linear-gradient(135deg, #000 0 0.9pt, #fff 0.9pt 2.8pt)",
+        "weak": "1.5pt solid outline",
+        "situational": "dashed outline (also used for even relations)"
+      },
+      "sameUnit": "short diagonal hairline across the middle 40% of the cell",
+      "arrows": "inline SVG, currentColor, 6pt tall; Noto Sans has no arrow glyphs",
+      "browserPrintFallback": "The @media print block in templates/static/style.css serves a reader who prints a web page from the browser. The PDFs do not use it."
+    }
+  },
+  "components": [
+    {
+      "name": "Strength Band",
+      "kind": "custom",
+      "refersTo": "band-strong",
+      "description": "Signature: the grade block at the left of every answer row, in all four grades.",
+      "html": "<div class=\"ds-bands\"><div class=\"ds-band ds-strong\">Strong</div><div class=\"ds-band ds-moderate\">Moderate</div><div class=\"ds-band ds-weak\">Weak</div><div class=\"ds-band ds-situational\">Situational</div></div>",
+      "css": ".ds-bands{display:grid;gap:.4rem;width:9.5rem}.ds-band{display:flex;align-items:center;justify-content:center;min-height:4.5rem;padding:.75rem .5rem;font:800 1.5rem/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink,#14161a)}.ds-strong{background:var(--strong,#d93a24);color:var(--strong-ink,#fff)}.ds-moderate{background:var(--moderate,#f08a24)}.ds-weak{background:var(--weak,#e8c22e)}.ds-situational{background:repeating-linear-gradient(-45deg,var(--situational,#e8c22e) 0 .5rem,var(--situational-hatch,#f4dc7a) .5rem 1rem)}"
+    },
+    {
+      "name": "Answer Row",
+      "kind": "card",
+      "refersTo": "answer-cell",
+      "description": "One ranked answer: band, build, works-when, weaker-when, footer of badges.",
+      "html": "<div class=\"ds-answer\"><div class=\"ds-a-band\">Strong</div><div class=\"ds-a-cell\"><h3 class=\"ds-a-unit\"><a href=\"#\">Fortress</a></h3><p class=\"ds-a-why\">Anti-Air Barrage fires guided missiles that hit only air.</p></div><div class=\"ds-a-cell\"><ul><li>The Fortress has Anti-Air Barrage.</li></ul></div><div class=\"ds-a-cell\"><ul><li>Jump Drive moves Phoenixes out of cover.</li></ul></div><div class=\"ds-a-foot\"><span class=\"ds-a-badge ds-a-high\">high confidence</span><span class=\"ds-a-badge\">checked 2.1.0.3</span></div></div>",
+      "css": ".ds-answer{display:grid;grid-template-columns:9.5rem 15rem minmax(0,1fr) minmax(0,1fr);background:var(--row,#fff);color:var(--ink,#14161a);font:400 1rem/1.5 Barlow,system-ui,sans-serif}.ds-a-band{grid-row:1/10;display:flex;align-items:center;justify-content:center;background:var(--strong,#d93a24);color:var(--strong-ink,#fff);font:800 1.5rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase}.ds-a-cell{padding:.85rem 1rem}.ds-a-cell+.ds-a-cell{border-left:1px solid var(--rule,#dedad0)}.ds-a-cell ul{margin:0;padding-left:1.1rem;font-size:.95rem}.ds-a-unit{margin:0;font:700 1.75rem/1.05 \"Barlow Condensed\",sans-serif;letter-spacing:.02em;text-transform:uppercase}.ds-a-unit a{color:inherit;text-decoration:none}.ds-a-unit a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}.ds-a-unit a:focus-visible{outline:3px solid var(--ink,#14161a);outline-offset:2px}.ds-a-why{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2,#3a3c41)}.ds-a-foot{grid-column:2/-1;border-top:1px solid var(--rule,#dedad0);padding:.5rem 1rem;display:flex;gap:.5rem;font-size:.8rem;color:var(--muted,#5f5d57)}.ds-a-badge{font-size:.76rem;font-weight:600;padding:0 .45rem;border:1.5px solid var(--ink-2,#3a3c41);color:var(--ink-2,#3a3c41)}.ds-a-high{border-color:var(--good,#23683a);color:var(--good,#23683a)}"
+    },
+    {
+      "name": "Sheet Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Header tabs on the shell; the active tab takes the page ground.",
+      "html": "<nav class=\"ds-tabs\"><span class=\"ds-brand\">Mechabellum Field Guide</span><a href=\"#\">I want to\u2026</a><a href=\"#\">I'm losing to\u2026</a><a href=\"#\" aria-current=\"page\">Unit counters</a><a href=\"#\">Sources</a></nav>",
+      "css": ".ds-tabs{display:flex;align-items:stretch;gap:.25rem;min-height:4rem;padding:0 1.5rem;background:var(--shell,#14161a)}.ds-brand{display:flex;align-items:center;margin-right:2rem;font:700 1.4rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--shell-ink,#f2f0ea)}.ds-tabs a{display:flex;align-items:center;padding:0 1.1rem;font:600 1.15rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--shell-muted,#a9a59b);text-decoration:none;transition:color .15s ease-out,background-color .15s ease-out}.ds-tabs a:hover{color:var(--shell-ink,#f2f0ea)}.ds-tabs a:focus-visible{outline:3px solid var(--shell-ink,#f2f0ea);outline-offset:-5px}.ds-tabs a[aria-current=page]{background:var(--ground,#f2f0ea);color:var(--ink,#14161a)}"
+    },
+    {
+      "name": "Filter Input",
+      "kind": "input",
+      "refersTo": "filter-input",
+      "description": "The unit filter atop the picker.",
+      "html": "<input class=\"ds-input\" type=\"search\" placeholder=\"Find a unit\">",
+      "css": ".ds-input{width:13.5rem;font:400 1rem/1.5 Barlow,system-ui,sans-serif;padding:.5rem .65rem;border:2px solid var(--rule-strong,#14161a);border-radius:0;background:var(--row,#fff);color:var(--ink,#14161a)}.ds-input::placeholder{color:var(--muted,#5f5d57)}.ds-input:focus-visible{outline:3px solid var(--ink,#14161a);outline-offset:2px}"
+    },
+    {
+      "name": "Enemy Picker",
+      "kind": "nav",
+      "refersTo": "picker-item",
+      "description": "Sticky unit list; the selected unit inverts to the shell.",
+      "html": "<ul class=\"ds-picker\"><li><a href=\"#\">Marksman</a></li><li><a href=\"#\">Mustang</a></li><li><a href=\"#\" aria-current=\"true\">Phoenix</a></li><li><a href=\"#\">Steel Ball</a></li></ul>",
+      "css": ".ds-picker{list-style:none;margin:0;padding:0;width:13.5rem;font:600 1rem/1.5 Barlow,system-ui,sans-serif}.ds-picker a{display:block;padding:.32rem .7rem;color:var(--ink,#14161a);text-decoration:none;border:2px solid transparent}.ds-picker a:hover{background:var(--row,#fff)}.ds-picker a:focus-visible{outline:3px solid var(--ink,#14161a);outline-offset:2px}.ds-picker a[aria-current=true]{background:var(--shell,#14161a);color:var(--shell-ink,#f2f0ea)}"
+    },
+    {
+      "name": "State Badges",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Confidence, patch, patch-sensitive and review badges; border style encodes state.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-high\">high confidence</span><span class=\"ds-badge ds-medium\">medium confidence</span><span class=\"ds-badge ds-low\">low confidence</span><span class=\"ds-badge ds-patch\">checked 2.1.0.3</span><span class=\"ds-badge ds-sensitive\">patch-sensitive</span><span class=\"ds-badge ds-review\">needs review</span></div>",
+      "css": ".ds-badges{display:flex;flex-wrap:wrap;gap:.35rem .5rem}.ds-badge{display:inline-block;font:600 .76rem/1.5 Barlow,system-ui,sans-serif;padding:0 .45rem;border:1.5px solid var(--rule,#dedad0);color:var(--ink-2,#3a3c41);white-space:nowrap}.ds-high{border-color:var(--good,#23683a);color:var(--good,#23683a)}.ds-medium{border:3px double var(--ink-2,#3a3c41);line-height:calc(1.5em - 3px);color:var(--ink,#14161a)}.ds-low{border-style:dotted;border-color:var(--ink-2,#3a3c41);color:var(--muted,#5f5d57)}.ds-patch{border-color:var(--ink-2,#3a3c41)}.ds-sensitive{border-style:dashed}.ds-review{background:var(--review-bg,#e3ebfa);border:1.5px dashed var(--review,#3a5f9e);color:var(--review-ink,#14161a)}"
+    },
+    {
+      "name": "Review Note",
+      "kind": "custom",
+      "refersTo": "review-note",
+      "description": "Needs-review panel listing the patch changes behind a stale record.",
+      "html": "<div class=\"ds-stale\" role=\"note\"><strong>Needs review:</strong> a later patch changed a unit this depends on.<ul><li>2.1.0.3: Phoenix (Jump Drive), cooldown changed</li></ul></div>",
+      "css": ".ds-stale{background:var(--review-bg,#e3ebfa);color:var(--review-ink,#14161a);border:1.5px dashed var(--review,#3a5f9e);padding:.5rem .75rem;font:400 .88rem/1.5 Barlow,system-ui,sans-serif;max-width:40rem}.ds-stale strong{font-weight:600}.ds-stale ul{margin:.25rem 0 0;padding-left:1.1rem}"
+    },
+    {
+      "name": "Jump Chip",
+      "kind": "chip",
+      "refersTo": "jump-chip",
+      "description": "Outlined condensed-caps link chips under each home-page door.",
+      "html": "<div class=\"ds-jumps\"><a href=\"#\">Air</a><a href=\"#\">Giants</a><a href=\"#\">Swarm</a></div>",
+      "css": ".ds-jumps{display:flex;flex-wrap:wrap;gap:.4rem}.ds-jumps a{display:inline-block;padding:.2rem .6rem;border:1.5px solid var(--rule-strong,#14161a);color:var(--ink,#14161a);text-decoration:none;font:600 1.05rem/1.3 \"Barlow Condensed\",sans-serif;letter-spacing:.03em;text-transform:uppercase}.ds-jumps a:hover{background:var(--shell,#14161a);color:var(--shell-ink,#f2f0ea)}.ds-jumps a:focus-visible{outline:3px solid var(--ink,#14161a);outline-offset:2px}"
+    },
+    {
+      "name": "Door Band",
+      "kind": "card",
+      "refersTo": "door-band",
+      "description": "Home-page entry to a sheet: shell band beside a description cell.",
+      "html": "<div class=\"ds-door\"><a class=\"ds-door-band\" href=\"#\">I'm losing to\u2026</a><div class=\"ds-door-cell\">Start from what is beating you.</div></div>",
+      "css": ".ds-door{display:grid;grid-template-columns:17rem minmax(0,1fr);background:var(--row,#fff)}.ds-door-band{display:flex;align-items:center;background:var(--shell,#14161a);color:var(--shell-ink,#f2f0ea);text-decoration:none;font:800 1.9rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:1.1rem 1.25rem;transition:background-color .15s ease-out}.ds-door-band:hover{background:var(--shell-hover,#2c3038);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}.ds-door-band:focus-visible{outline:3px solid var(--shell-ink,#f2f0ea);outline-offset:-5px}.ds-door-cell{padding:.85rem 1rem;color:var(--ink-2,#3a3c41);font:400 1rem/1.5 Barlow,system-ui,sans-serif}"
+    },
+    {
+      "name": "Print Grade Marks",
+      "kind": "custom",
+      "refersTo": "print-mark-strong",
+      "description": "The four greyscale grade marks with their grade words, as in the PDF legend.",
+      "html": "<ul class=\"ds-p-legend\"><li><span class=\"ds-p-mark ds-p-strong\"></span><b>Strong</b></li><li><span class=\"ds-p-mark ds-p-moderate\"></span><b>Moderate</b></li><li><span class=\"ds-p-mark ds-p-weak\"></span><b>Weak</b></li><li><span class=\"ds-p-mark ds-p-situational\"></span><b>Situational</b></li></ul>",
+      "css": ".ds-p-legend { list-style: none; padding: 1rem; margin: 0; display: flex; flex-wrap: wrap; gap: 4pt 16pt; background: #fff; color: #000; font: 400 8.5pt/1.3 'Noto Sans', sans-serif; } .ds-p-mark { display: inline-block; width: 9pt; height: 9pt; vertical-align: -1.5pt; margin-right: 4pt; border: 1pt solid #000; background: #fff; } .ds-p-strong { background: #000; } .ds-p-moderate { background: repeating-linear-gradient(135deg, #000 0 0.9pt, #fff 0.9pt 2.8pt); } .ds-p-weak { border-width: 1.5pt; } .ds-p-situational { border: 1.25pt dashed #000; }"
+    },
+    {
+      "name": "Print Entry",
+      "kind": "card",
+      "refersTo": "print-entry-number",
+      "description": "A numbered detail entry: number box, mark, grade word, unit, why line, black field labels, grey status line.",
+      "html": "<article class=\"ds-p-entry\"><p class=\"ds-p-head\"><span class=\"ds-p-n\">1</span><span class=\"ds-p-mk\"></span><span class=\"ds-p-grade\">Strong</span><span class=\"ds-p-who\">Vulcan</span></p><p class=\"ds-p-why\">Area fire hits a whole Crawler pack at once.</p><dl><dt>Works when</dt><dd>The Crawlers come down one lane in a tight group.</dd><dt>Weaker when</dt><dd>Crawlers arrive from several sides.</dd></dl><p class=\"ds-p-status\"><b>high confidence</b> \u00b7 checked 2.1.0.3</p></article>",
+      "css": ".ds-p-entry { background: #fff; color: #000; font: 400 8.5pt/1.3 'Noto Sans', sans-serif; padding: 4pt 1rem 5pt; border-top: 0.5pt solid #4d4d4d; max-width: 3.6in; } .ds-p-entry p, .ds-p-entry dl, .ds-p-entry dd { margin: 0; } .ds-p-head { display: flex; align-items: center; margin-bottom: 2pt; } .ds-p-n { min-width: 15pt; height: 13pt; margin-right: 6pt; display: inline-flex; align-items: center; justify-content: center; border: 1pt solid #000; font-size: 8pt; font-weight: 700; padding: 0 7pt; } .ds-p-mk { width: 9pt; height: 9pt; margin-right: 4pt; background: #000; } .ds-p-grade { font-size: 7pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 6pt; } .ds-p-who { font-size: 10.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; } .ds-p-why { margin-bottom: 3pt; } .ds-p-entry dl { display: grid; grid-template-columns: 0.86in minmax(0, 1fr); gap: 1.5pt 3pt; } .ds-p-entry dt { font-size: 7pt; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding-top: 1.6pt; white-space: nowrap; } .ds-p-status { margin-top: 2pt; font-size: 7pt; color: #4d4d4d; } .ds-p-status b { font-weight: 600; color: #000; }"
+    },
+    {
+      "name": "Tech Pictogram",
+      "kind": "custom",
+      "refersTo": "ti",
+      "description": "Original 24-unit line pictograms with a shared cut-corner frame; chevron badge for elite techs, gear badge for production techs.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"tech-sprite\" aria-hidden=\"true\" style=\"position:absolute;width:0;height:0;overflow:hidden\"><symbol id=\"ti-frame\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2\"><path d=\"M2.5 2.5H17.5L21.5 6.5V21.5H2.5Z\"/></symbol><symbol id=\"ti-g-range\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 10H18M8.5 7.5L6 10L8.5 12.5M15.5 7.5L18 10L15.5 12.5\"/><path d=\"M6 17.5H18M6 15.5V17.5M10 16.5V17.5M14 16.5V17.5M18 15.5V17.5\"/></symbol><symbol id=\"ti-g-jump\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 18C7 10 14 9 17 14\"/><path d=\"M14 14.5L17 14L17.5 11\"/></symbol><symbol id=\"ti-g-transform\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 9H16M13 6L16 9L13 12\"/><path d=\"M18 15H8M11 12L8 15L11 18\"/></symbol><symbol id=\"ti-g-spread\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"8\" cy=\"8\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"16\" cy=\"8\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"8\" cy=\"16\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"16\" cy=\"16\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-burrow\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 9H19\"/><path d=\"M7.5 11C8 18 16 18 16.5 11\"/><path d=\"M14 12.5L16.5 10.5L18.5 13\"/></symbol><symbol id=\"ti-g-kinetic\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"14.5\" cy=\"12\" r=\"3.8\"/><path d=\"M5 9H9M4.5 12H8.5M5 15H9\"/></symbol><symbol id=\"ti-g-rage\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 16.5A6 6 0 0 1 18 16.5\"/><path d=\"M12 16.5L15.5 10.5\"/><circle cx=\"12\" cy=\"16.5\" r=\"1.3\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-fire\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z\"/></symbol><symbol id=\"ti-g-fire-up\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><g transform=\"translate(-3 1) scale(.92)\"><path d=\"M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z\"/></g><path d=\"M17.5 17V7M15 9.5L17.5 7L20 9.5\"/></symbol><symbol id=\"ti-g-fire-bomb\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"10\" cy=\"14\" r=\"4.2\"/><path d=\"M13 11L15.5 8.5\"/><path d=\"M16 5.5L16.8 7.2L18.5 8L16.8 8.8L16 10.5L15.2 8.8L13.5 8L15.2 7.2Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-napalm\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><g transform=\"translate(1.8 -0.6) scale(.85)\"><path d=\"M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z\"/></g><path d=\"M5 19H19\"/></symbol><symbol id=\"ti-g-oil\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5.5C12 5.5 7 11.5 7 14.3A5 5 0 0 0 17 14.3C17 11.5 12 5.5 12 5.5Z\"/><path d=\"M9.8 14.5A2.2 2.2 0 0 0 12 16.7\"/></symbol><symbol id=\"ti-g-acid\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M10 6.5C10 6.5 6 11.3 6 13.6A4 4 0 0 0 14 13.6C14 11.3 10 6.5 10 6.5Z\"/><circle cx=\"16.5\" cy=\"8.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"14.5\" r=\"1.1\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-pierce\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 10.5H13L16.5 12L13 13.5H5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M11 6C13.4 9 13.4 15 11 18\"/><path d=\"M16 6.5C18 9.5 18 14.5 16 17.5\"/></symbol><symbol id=\"ti-g-doubleshot\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 8.5H16M13 6L16 8.5L13 11\"/><path d=\"M6 15.5H16M13 13L16 15.5L13 18\"/></symbol><symbol id=\"ti-g-reload\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M17 12A5 5 0 1 1 15.5 8.5\"/><path d=\"M16 5V9H12\"/></symbol><symbol id=\"ti-g-overload\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 7L10.5 12L6 17\"/><path d=\"M11 7L15.5 12L11 17\"/><path d=\"M18 7V17\"/></symbol><symbol id=\"ti-g-charged\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 8.5H16V15.5H6Z\"/><path d=\"M16 10.5H18V13.5H16\"/><path d=\"M8 10.5H12V13.5H8Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-explosive\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5L13.5 9.5L18 8L15 12L18 16L13.5 14.5L12 19L10.5 14.5L6 16L9 12L6 8L10.5 9.5Z\"/></symbol><symbol id=\"ti-g-lob\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 18C6.5 10 12.5 7.5 16 11\"/><circle cx=\"16.5\" cy=\"14.5\" r=\"2.4\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-cull\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M9.5 9.5L14.5 14.5M14.5 9.5L9.5 14.5\"/></symbol><symbol id=\"ti-g-drill\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5.5 8.5H11L18 12L11 15.5H5.5Z\"/><path d=\"M8 8.5L9.5 15.5M11 8.5L12.5 15\"/></symbol><symbol id=\"ti-g-shockwave\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"7\" cy=\"12\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><path d=\"M10 8.5A5 5 0 0 1 10 15.5\"/><path d=\"M13.5 6A8.5 8.5 0 0 1 13.5 18\"/></symbol><symbol id=\"ti-g-solid-shot\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"14\" cy=\"12\" r=\"4\" style=\"fill:currentColor;stroke:none\"/><path d=\"M5 12H8.5M6 9H9M6 15H9\"/></symbol><symbol id=\"ti-g-punch\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 12H12\"/><path d=\"M12 8V16L18 12Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-counter\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M17 9H8M10.5 6.5L8 9L10.5 11.5\"/><path d=\"M7 15H16M13.5 12.5L16 15L13.5 17.5\"/></symbol><symbol id=\"ti-g-missile\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5L15 9V15.5H9V9Z\"/><path d=\"M9 15.5L7 18.5M15 15.5L17 18.5M12 15.5V19\"/></symbol><symbol id=\"ti-g-missile-heavy\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5L15.5 9V15.5H8.5V9Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M8.5 15.5L6.5 18.5M15.5 15.5L17.5 18.5\"/></symbol><symbol id=\"ti-g-volley\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 18L13 11M12 11H13V12\"/><path d=\"M10 18.5L17 11.5M16 11.5H17V12.5\"/><path d=\"M5.5 13.5L12.5 6.5M11.5 6.5H12.5V7.5\"/></symbol><symbol id=\"ti-g-artillery\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 18.5H19\"/><path d=\"M7.5 18.5V14.5H14V18.5\"/><path d=\"M11 14.5L17.5 7.5\"/></symbol><symbol id=\"ti-g-intercept\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M7.8 16.2L16.2 7.8\"/></symbol><symbol id=\"ti-g-anti-air\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 19V10M9 13L12 10L15 13\"/><path d=\"M6 8C9 4.6 15 4.6 18 8\"/></symbol><symbol id=\"ti-g-air\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5V19\"/><path d=\"M5.5 13L12 9.5L18.5 13\"/><path d=\"M9.5 18.5L12 17L14.5 18.5\"/></symbol><symbol id=\"ti-g-ground\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 18H19\"/><path d=\"M7.5 15L12 9L16.5 15\"/></symbol><symbol id=\"ti-g-reticle\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"M12 5V8.5M12 15.5V19M5 12H8.5M15.5 12H19\"/></symbol><symbol id=\"ti-g-sweep\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5V19\"/><path d=\"M8 7.5V16.5M16 7.5V16.5\"/></symbol><symbol id=\"ti-g-beam-split\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 12H11\"/><path d=\"M11 12L18 6.5M11 12H18M11 12L18 17.5\"/></symbol><symbol id=\"ti-g-disintegrate\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 6A6 6 0 0 1 18 12\"/><path d=\"M12 18A6 6 0 0 1 6 12\"/><path d=\"M15.5 16.5H17.5V18.5H15.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M6.5 5.5H8.5V7.5H6.5Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-emp\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M13.5 5L8 13H12L10.5 19L16 11H12Z\"/></symbol><symbol id=\"ti-g-emp-cloud\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M8 16H16.5A3 3 0 0 0 16 10A4.2 4.2 0 0 0 8 10.5A2.8 2.8 0 0 0 8 16Z\"/><path d=\"M12.5 13L11 17.5L13.5 16.5L12.5 20\" /></symbol><symbol id=\"ti-g-control\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 19V12\"/><circle cx=\"12\" cy=\"11\" r=\"1.4\" style=\"fill:currentColor;stroke:none\"/><path d=\"M8.6 8.4A4.8 4.8 0 0 1 15.4 8.4\"/><path d=\"M6.2 6A8.2 8.2 0 0 1 17.8 6\"/></symbol><symbol id=\"ti-g-degenerate\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M12 8.5V15.5M9.5 13L12 15.5L14.5 13\"/></symbol><symbol id=\"ti-g-armor\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M7 7.5L12 5.5L17 7.5V12.5C17 15.5 14.6 17.4 12 18.5C9.4 17.4 7 15.5 7 12.5Z\"/><path d=\"M9.5 10.5L12 9.5L14.5 10.5\"/></symbol><symbol id=\"ti-g-shield\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5.5L17.5 8.7V15.3L12 18.5L6.5 15.3V8.7Z\"/></symbol><symbol id=\"ti-g-barrier\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 17.5A7 7 0 0 1 19 17.5\"/><path d=\"M4 17.5H20\"/><circle cx=\"12\" cy=\"15.5\" r=\"1.4\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-photon\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"2.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/></symbol><symbol id=\"ti-g-absorb\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 9.5V14.5M9.5 12H14.5\"/><path d=\"M5.5 5.5L8.5 8.5M18.5 5.5L15.5 8.5M5.5 18.5L8.5 15.5M18.5 18.5L15.5 15.5\"/></symbol><symbol id=\"ti-g-repair\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 6.5V17.5M6.5 12H17.5\"/></symbol><symbol id=\"ti-g-recycle\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M7 10.5A5.5 5.5 0 0 1 16.5 8\"/><path d=\"M17 13.5A5.5 5.5 0 0 1 7.5 16\"/><path d=\"M16.5 5V8H13.5M7.5 19V16H10.5\"/></symbol><symbol id=\"ti-g-share\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"8\" cy=\"8\" r=\"2\"/><circle cx=\"16\" cy=\"8\" r=\"2\"/><circle cx=\"12\" cy=\"16\" r=\"2\"/><path d=\"M10 8H14M9 9.8L11 14.2M15 9.8L13 14.2\"/></symbol><symbol id=\"ti-g-target-lock\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 9V6H9M15 6H18V9M18 15V18H15M9 18H6V15\"/><circle cx=\"12\" cy=\"12\" r=\"1.8\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-aura\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6.5\"/><path d=\"M12 15V9M9.5 11.5L12 9L14.5 11.5\"/></symbol><symbol id=\"ti-g-grid\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 6H18V18H6Z\"/><path d=\"M12 6V18M6 12H18\"/></symbol><symbol id=\"ti-g-xp\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M7 12L12 7L17 12\"/><path d=\"M7 17.5L12 12.5L17 17.5\"/></symbol><symbol id=\"ti-g-cloak\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 12C7.5 8 16.5 8 19 12C16.5 16 7.5 16 5 12Z\"/><path d=\"M7 18L17 6\"/></symbol><symbol id=\"ti-g-summon\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5.5 9.5H13.5V17.5H5.5Z\"/><path d=\"M16 5.5V11.5M13 8.5H19\"/></symbol><symbol id=\"ti-g-replicate\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5.5 10H13V17.5H5.5Z\"/><path d=\"M10 6.5H17.5V14H13\"/></symbol><symbol id=\"ti-g-split\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"8.5\" cy=\"12\" r=\"3\"/><path d=\"M12 12H14\"/><circle cx=\"17\" cy=\"7.5\" r=\"1.5\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"17\" cy=\"12\" r=\"1.5\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"17\" cy=\"16.5\" r=\"1.5\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-twin\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M9 6L13 10L9 14L5 10Z\"/><path d=\"M15 10L19 14L15 18L11 14Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-b-elite\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4\"><path d=\"M4 19.5L6.5 17L9 19.5\"/><path d=\"M4 16L6.5 13.5L9 16\"/></symbol><symbol id=\"ti-b-production\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4\"><circle cx=\"7\" cy=\"17\" r=\"2.2\"/><path d=\"M7 13.6V14.6M7 19.4V20.4M3.6 17H4.6M9.4 17H10.4\"/></symbol></svg>&lt;div class=&#34;ds-row&#34;&gt;<svg class=\"ti\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ti-frame\"/><use href=\"#ti-g-range\"/></svg> Range Enhancement <svg class=\"ti\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ti-frame\"/><use href=\"#ti-g-reticle\" x=\"4\" y=\"0\" width=\"19\" height=\"19\"/><use href=\"#ti-b-elite\"/></svg> Elite Marksman <svg class=\"ti\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ti-frame\"/><use href=\"#ti-g-summon\" x=\"4\" y=\"0\" width=\"19\" height=\"19\"/><use href=\"#ti-b-production\"/></svg> Fang Production&lt;/div&gt;",
+      "css": ".ds-row{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem;font:400 .9rem/1.3 Barlow,sans-serif;color:var(--ink,#14161a)}.ti{width:1.25rem;height:1.25rem;vertical-align:-.3rem}.arrow{width:.75rem;height:.5rem}.tech{display:inline-flex;align-items:center;gap:.3rem;border:1.5px solid var(--ink,#14161a);padding:.1rem .4rem}"
+    },
+    {
+      "name": "Upgrade Line",
+      "kind": "custom",
+      "refersTo": "upgrade",
+      "description": "Tech first label and up to three tech chips joined by arrows, under every recommended unit.",
+      "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"tech-sprite\" aria-hidden=\"true\" style=\"position:absolute;width:0;height:0;overflow:hidden\"><symbol id=\"ti-frame\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2\"><path d=\"M2.5 2.5H17.5L21.5 6.5V21.5H2.5Z\"/></symbol><symbol id=\"ti-g-range\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 10H18M8.5 7.5L6 10L8.5 12.5M15.5 7.5L18 10L15.5 12.5\"/><path d=\"M6 17.5H18M6 15.5V17.5M10 16.5V17.5M14 16.5V17.5M18 15.5V17.5\"/></symbol><symbol id=\"ti-g-jump\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 18C7 10 14 9 17 14\"/><path d=\"M14 14.5L17 14L17.5 11\"/></symbol><symbol id=\"ti-g-transform\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 9H16M13 6L16 9L13 12\"/><path d=\"M18 15H8M11 12L8 15L11 18\"/></symbol><symbol id=\"ti-g-spread\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"8\" cy=\"8\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"16\" cy=\"8\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"8\" cy=\"16\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"16\" cy=\"16\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-burrow\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 9H19\"/><path d=\"M7.5 11C8 18 16 18 16.5 11\"/><path d=\"M14 12.5L16.5 10.5L18.5 13\"/></symbol><symbol id=\"ti-g-kinetic\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"14.5\" cy=\"12\" r=\"3.8\"/><path d=\"M5 9H9M4.5 12H8.5M5 15H9\"/></symbol><symbol id=\"ti-g-rage\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 16.5A6 6 0 0 1 18 16.5\"/><path d=\"M12 16.5L15.5 10.5\"/><circle cx=\"12\" cy=\"16.5\" r=\"1.3\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-fire\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z\"/></symbol><symbol id=\"ti-g-fire-up\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><g transform=\"translate(-3 1) scale(.92)\"><path d=\"M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z\"/></g><path d=\"M17.5 17V7M15 9.5L17.5 7L20 9.5\"/></symbol><symbol id=\"ti-g-fire-bomb\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"10\" cy=\"14\" r=\"4.2\"/><path d=\"M13 11L15.5 8.5\"/><path d=\"M16 5.5L16.8 7.2L18.5 8L16.8 8.8L16 10.5L15.2 8.8L13.5 8L15.2 7.2Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-napalm\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><g transform=\"translate(1.8 -0.6) scale(.85)\"><path d=\"M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z\"/></g><path d=\"M5 19H19\"/></symbol><symbol id=\"ti-g-oil\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5.5C12 5.5 7 11.5 7 14.3A5 5 0 0 0 17 14.3C17 11.5 12 5.5 12 5.5Z\"/><path d=\"M9.8 14.5A2.2 2.2 0 0 0 12 16.7\"/></symbol><symbol id=\"ti-g-acid\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M10 6.5C10 6.5 6 11.3 6 13.6A4 4 0 0 0 14 13.6C14 11.3 10 6.5 10 6.5Z\"/><circle cx=\"16.5\" cy=\"8.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"14.5\" r=\"1.1\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-pierce\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 10.5H13L16.5 12L13 13.5H5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M11 6C13.4 9 13.4 15 11 18\"/><path d=\"M16 6.5C18 9.5 18 14.5 16 17.5\"/></symbol><symbol id=\"ti-g-doubleshot\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 8.5H16M13 6L16 8.5L13 11\"/><path d=\"M6 15.5H16M13 13L16 15.5L13 18\"/></symbol><symbol id=\"ti-g-reload\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M17 12A5 5 0 1 1 15.5 8.5\"/><path d=\"M16 5V9H12\"/></symbol><symbol id=\"ti-g-overload\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 7L10.5 12L6 17\"/><path d=\"M11 7L15.5 12L11 17\"/><path d=\"M18 7V17\"/></symbol><symbol id=\"ti-g-charged\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 8.5H16V15.5H6Z\"/><path d=\"M16 10.5H18V13.5H16\"/><path d=\"M8 10.5H12V13.5H8Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-explosive\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5L13.5 9.5L18 8L15 12L18 16L13.5 14.5L12 19L10.5 14.5L6 16L9 12L6 8L10.5 9.5Z\"/></symbol><symbol id=\"ti-g-lob\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 18C6.5 10 12.5 7.5 16 11\"/><circle cx=\"16.5\" cy=\"14.5\" r=\"2.4\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-cull\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M9.5 9.5L14.5 14.5M14.5 9.5L9.5 14.5\"/></symbol><symbol id=\"ti-g-drill\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5.5 8.5H11L18 12L11 15.5H5.5Z\"/><path d=\"M8 8.5L9.5 15.5M11 8.5L12.5 15\"/></symbol><symbol id=\"ti-g-shockwave\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"7\" cy=\"12\" r=\"1.6\" style=\"fill:currentColor;stroke:none\"/><path d=\"M10 8.5A5 5 0 0 1 10 15.5\"/><path d=\"M13.5 6A8.5 8.5 0 0 1 13.5 18\"/></symbol><symbol id=\"ti-g-solid-shot\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"14\" cy=\"12\" r=\"4\" style=\"fill:currentColor;stroke:none\"/><path d=\"M5 12H8.5M6 9H9M6 15H9\"/></symbol><symbol id=\"ti-g-punch\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 12H12\"/><path d=\"M12 8V16L18 12Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-counter\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M17 9H8M10.5 6.5L8 9L10.5 11.5\"/><path d=\"M7 15H16M13.5 12.5L16 15L13.5 17.5\"/></symbol><symbol id=\"ti-g-missile\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5L15 9V15.5H9V9Z\"/><path d=\"M9 15.5L7 18.5M15 15.5L17 18.5M12 15.5V19\"/></symbol><symbol id=\"ti-g-missile-heavy\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5L15.5 9V15.5H8.5V9Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M8.5 15.5L6.5 18.5M15.5 15.5L17.5 18.5\"/></symbol><symbol id=\"ti-g-volley\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 18L13 11M12 11H13V12\"/><path d=\"M10 18.5L17 11.5M16 11.5H17V12.5\"/><path d=\"M5.5 13.5L12.5 6.5M11.5 6.5H12.5V7.5\"/></symbol><symbol id=\"ti-g-artillery\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 18.5H19\"/><path d=\"M7.5 18.5V14.5H14V18.5\"/><path d=\"M11 14.5L17.5 7.5\"/></symbol><symbol id=\"ti-g-intercept\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M7.8 16.2L16.2 7.8\"/></symbol><symbol id=\"ti-g-anti-air\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 19V10M9 13L12 10L15 13\"/><path d=\"M6 8C9 4.6 15 4.6 18 8\"/></symbol><symbol id=\"ti-g-air\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5V19\"/><path d=\"M5.5 13L12 9.5L18.5 13\"/><path d=\"M9.5 18.5L12 17L14.5 18.5\"/></symbol><symbol id=\"ti-g-ground\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 18H19\"/><path d=\"M7.5 15L12 9L16.5 15\"/></symbol><symbol id=\"ti-g-reticle\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"M12 5V8.5M12 15.5V19M5 12H8.5M15.5 12H19\"/></symbol><symbol id=\"ti-g-sweep\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5V19\"/><path d=\"M8 7.5V16.5M16 7.5V16.5\"/></symbol><symbol id=\"ti-g-beam-split\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 12H11\"/><path d=\"M11 12L18 6.5M11 12H18M11 12L18 17.5\"/></symbol><symbol id=\"ti-g-disintegrate\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 6A6 6 0 0 1 18 12\"/><path d=\"M12 18A6 6 0 0 1 6 12\"/><path d=\"M15.5 16.5H17.5V18.5H15.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M6.5 5.5H8.5V7.5H6.5Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-emp\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M13.5 5L8 13H12L10.5 19L16 11H12Z\"/></symbol><symbol id=\"ti-g-emp-cloud\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M8 16H16.5A3 3 0 0 0 16 10A4.2 4.2 0 0 0 8 10.5A2.8 2.8 0 0 0 8 16Z\"/><path d=\"M12.5 13L11 17.5L13.5 16.5L12.5 20\" /></symbol><symbol id=\"ti-g-control\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 19V12\"/><circle cx=\"12\" cy=\"11\" r=\"1.4\" style=\"fill:currentColor;stroke:none\"/><path d=\"M8.6 8.4A4.8 4.8 0 0 1 15.4 8.4\"/><path d=\"M6.2 6A8.2 8.2 0 0 1 17.8 6\"/></symbol><symbol id=\"ti-g-degenerate\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M12 8.5V15.5M9.5 13L12 15.5L14.5 13\"/></symbol><symbol id=\"ti-g-armor\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M7 7.5L12 5.5L17 7.5V12.5C17 15.5 14.6 17.4 12 18.5C9.4 17.4 7 15.5 7 12.5Z\"/><path d=\"M9.5 10.5L12 9.5L14.5 10.5\"/></symbol><symbol id=\"ti-g-shield\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 5.5L17.5 8.7V15.3L12 18.5L6.5 15.3V8.7Z\"/></symbol><symbol id=\"ti-g-barrier\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 17.5A7 7 0 0 1 19 17.5\"/><path d=\"M4 17.5H20\"/><circle cx=\"12\" cy=\"15.5\" r=\"1.4\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-photon\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"2.6\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/></symbol><symbol id=\"ti-g-absorb\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 9.5V14.5M9.5 12H14.5\"/><path d=\"M5.5 5.5L8.5 8.5M18.5 5.5L15.5 8.5M5.5 18.5L8.5 15.5M18.5 18.5L15.5 15.5\"/></symbol><symbol id=\"ti-g-repair\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M12 6.5V17.5M6.5 12H17.5\"/></symbol><symbol id=\"ti-g-recycle\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M7 10.5A5.5 5.5 0 0 1 16.5 8\"/><path d=\"M17 13.5A5.5 5.5 0 0 1 7.5 16\"/><path d=\"M16.5 5V8H13.5M7.5 19V16H10.5\"/></symbol><symbol id=\"ti-g-share\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"8\" cy=\"8\" r=\"2\"/><circle cx=\"16\" cy=\"8\" r=\"2\"/><circle cx=\"12\" cy=\"16\" r=\"2\"/><path d=\"M10 8H14M9 9.8L11 14.2M15 9.8L13 14.2\"/></symbol><symbol id=\"ti-g-target-lock\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 9V6H9M15 6H18V9M18 15V18H15M9 18H6V15\"/><circle cx=\"12\" cy=\"12\" r=\"1.8\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-aura\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"12\" cy=\"12\" r=\"6.5\"/><path d=\"M12 15V9M9.5 11.5L12 9L14.5 11.5\"/></symbol><symbol id=\"ti-g-grid\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M6 6H18V18H6Z\"/><path d=\"M12 6V18M6 12H18\"/></symbol><symbol id=\"ti-g-xp\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M7 12L12 7L17 12\"/><path d=\"M7 17.5L12 12.5L17 17.5\"/></symbol><symbol id=\"ti-g-cloak\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5 12C7.5 8 16.5 8 19 12C16.5 16 7.5 16 5 12Z\"/><path d=\"M7 18L17 6\"/></symbol><symbol id=\"ti-g-summon\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5.5 9.5H13.5V17.5H5.5Z\"/><path d=\"M16 5.5V11.5M13 8.5H19\"/></symbol><symbol id=\"ti-g-replicate\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M5.5 10H13V17.5H5.5Z\"/><path d=\"M10 6.5H17.5V14H13\"/></symbol><symbol id=\"ti-g-split\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><circle cx=\"8.5\" cy=\"12\" r=\"3\"/><path d=\"M12 12H14\"/><circle cx=\"17\" cy=\"7.5\" r=\"1.5\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"17\" cy=\"12\" r=\"1.5\" style=\"fill:currentColor;stroke:none\"/><circle cx=\"17\" cy=\"16.5\" r=\"1.5\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-g-twin\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M9 6L13 10L9 14L5 10Z\"/><path d=\"M15 10L19 14L15 18L11 14Z\" style=\"fill:currentColor;stroke:none\"/></symbol><symbol id=\"ti-b-elite\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4\"><path d=\"M4 19.5L6.5 17L9 19.5\"/><path d=\"M4 16L6.5 13.5L9 16\"/></symbol><symbol id=\"ti-b-production\" viewBox=\"0 0 24 24\" style=\"fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4\"><circle cx=\"7\" cy=\"17\" r=\"2.2\"/><path d=\"M7 13.6V14.6M7 19.4V20.4M3.6 17H4.6M9.4 17H10.4\"/></symbol></svg>&lt;div class=&#34;ds-row&#34;&gt;&lt;span style=&#34;font:600 .74rem/1 &#39;Barlow Condensed&#39;,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5f5d57&#34;&gt;Tech first&lt;/span&gt;&lt;span class=&#34;tech&#34;&gt;<svg class=\"ti\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ti-frame\"/><use href=\"#ti-g-range\"/></svg>Range Enhancement&lt;/span&gt;&lt;svg class=&#34;arrow&#34; viewBox=&#34;0 0 12 8&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;M0 4H10M7 1L10 4L7 7&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34;/&gt;&lt;/svg&gt;&lt;span class=&#34;tech&#34;&gt;<svg class=\"ti\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ti-frame\"/><use href=\"#ti-g-absorb\"/></svg>Energy Absorption&lt;/span&gt;&lt;/div&gt;",
+      "css": ".ds-row{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem;font:400 .9rem/1.3 Barlow,sans-serif;color:var(--ink,#14161a)}.ti{width:1.25rem;height:1.25rem;vertical-align:-.3rem}.arrow{width:.75rem;height:.5rem}.tech{display:inline-flex;align-items:center;gap:.3rem;border:1.5px solid var(--ink,#14161a);padding:.1rem .4rem}"
+    },
+    {
+      "name": "Works / Worth Badges",
+      "kind": "custom",
+      "refersTo": "verdict",
+      "description": "Two separate verdicts on every tech synergy: does it happen in the game, and does it pay for its supply.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-b\" style=\"border-color:#23683a;color:#23683a\">Works: Confirmed in game text</span><span class=\"ds-b\" style=\"border-color:#3a3c41\">Works: Reported, not in game text</span><span class=\"ds-b\" style=\"background:#14161a;color:#fff\">Worth it: Strong</span><span class=\"ds-b\">Worth it: Situational</span></div>",
+      "css": ".ds-row{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem;font:400 .9rem/1.3 Barlow,sans-serif;color:var(--ink,#14161a)}.ti{width:1.25rem;height:1.25rem;vertical-align:-.3rem}.arrow{width:.75rem;height:.5rem}.tech{display:inline-flex;align-items:center;gap:.3rem;border:1.5px solid var(--ink,#14161a);padding:.1rem .4rem}.ds-b{font:600 .76rem/1.2 Barlow,sans-serif;border:1.5px solid #14161a;padding:.15rem .4rem}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Matchup Chart",
+    "overview": "**Creative North Star: \"The Matchup Chart\"**\n\nThe guide reads like a row on a fighting-game community tier list: every answer sits beside a solid block of colour that states its strength before a word is read. A near-black shell frames a warm paper ground, and white answer rows stack on that ground with a narrow gap between them. The player scans the left edge of the chart for the hottest band, reads the unit in condensed capitals, then reads its conditions in the columns to the right.\n\nThe system is dense and flat. Square corners, hairline dividers, heavy black rules under headings, and one fixed column armature carry every sheet: strength, build, works when, weaker when. Colour carries meaning on one channel only, the grade ramp; everything else is ink, paper, and a dashed blue tint for review state. Type does the rest: Barlow Condensed in capitals for anything a player scans (sheet tabs, unit names, bands, column heads), Barlow for anything a player reads.\n\nThe dark scheme follows `prefers-color-scheme`, darkens shell, ground and rows, and keeps the grade ramp at the same hues. The printed sheets have their own system on white paper, set out in the Print section.",
+    "keyCharacteristics": [
+      "One fixed column grid on every sheet, led by a band column (9.5rem, widened to 15rem on the plan and threat sheets).",
+      "One grade ramp sitewide: strong red-orange, moderate orange, weak yellow, situational yellow hatched at 45 degrees.",
+      "Ink and paper for every state outside grade; review state in dashed blue.",
+      "Condensed capitals for scan targets; regular-width text for reading.",
+      "Square corners, no shadows, depth from tone and rules.",
+      "Tabular figures everywhere, so patch numbers and counts align."
+    ],
+    "rules": [
+      {
+        "name": "The One Ramp Rule",
+        "body": "Red-orange, orange and yellow appear only as grade. Links, focus rings, the text caret, form accents, selection, confidence and hover use ink or shell. A new surface that needs emphasis takes ink weight or a shell block.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hatch Is a Relation Rule",
+        "body": "Situational is drawn as the weak yellow hatched with straw. It is a relation between units, and its pattern keeps it legible as a separate category in greyscale print.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dashed Blue Rule",
+        "body": "Review state is always a blue tint with a dashed blue border. Dashes belong to review and to the patch-sensitive badge.",
+        "section": "colors"
+      },
+      {
+        "name": "The Border Style Rule",
+        "body": "Confidence and currency read from border style alone: solid green for high confidence, 3px double ink for medium, dotted ink for low or unvalidated, solid ink for the checked patch, dashed for patch-sensitive, dashed blue on a blue tint for needs review.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scan in Capitals Rule",
+        "body": "Anything a player hunts for at a glance (sheet, unit, grade, column) is Barlow Condensed in capitals. Sentences stay in Barlow sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Grade Is Colour Rule",
+        "body": "Strength is carried by the band ramp. Every answer unit uses the same title size whatever its grade.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "`font-variant-numeric: tabular-nums` is set on the root so patch numbers, dates and counts align.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Chart Rule",
+        "body": "Surfaces separate by tone and rule weight. Hover changes colour or underline weight; nothing lifts.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Grey Rule",
+        "body": "A printed element is ink, grey or paper. Secondary text (facts lines, summaries, status lines, the colophon, the running head) and every hairline take Print Grey; anything a reader acts on takes Print Ink.",
+        "section": "print"
+      },
+      {
+        "name": "The 7pt Floor Rule",
+        "body": "No printed text is set under 7pt.",
+        "section": "print"
+      },
+      {
+        "name": "The Black Labels Rule",
+        "body": "Field labels are Print Ink, uppercase and tracked, in a fixed 0.86in label column. Grey belongs to secondary prose; a label tells the reader where to look, so it stays black.",
+        "section": "print"
+      },
+      {
+        "name": "The Word Beside the Mark Rule",
+        "body": "Every grade mark is printed with its grade word beside it: in the entry head, in the legend, and in the chart's screen-reader text. A mark alone is never the only carrier of grade.",
+        "section": "print"
+      },
+      {
+        "name": "The Same-Unit Slash Rule",
+        "body": "A chart cell where a unit meets itself carries a short diagonal hairline across its middle 40%, and stays otherwise blank. A blank cell with no slash means no curated answer yet.",
+        "section": "print"
+      }
+    ],
+    "dos": [
+      "**Do** put every graded answer in a band from the ramp, and use the hatch for situational.",
+      "**Do** keep the four-column armature on any new sheet: band, build, two condition columns.",
+      "**Do** mark review state with the Review Tint and a 1.5px dashed Review Blue border.",
+      "**Do** set unit names, tabs, bands and column heads in Barlow Condensed capitals, and sentences in Barlow.",
+      "**Do** keep corners square and separate surfaces with tone, the 0.4rem row gap and rule weight.",
+      "**Do** keep the band wipe as the single authored motion, behind `prefers-reduced-motion: no-preference`.",
+      "**Do** print the grade word beside every grade mark.",
+      "**Do** keep a heading with its first entry, and an entry whole on one page and column.",
+      "**Do** choose the paper size that saves a page: Legal for the unit counters, Letter for the rest."
+    ],
+    "donts": [
+      "**Don't** use red-orange, orange or yellow for focus, selection, confidence, hover or decoration.",
+      "**Don't** encode grade with type size, weight or position; the band colour carries it.",
+      "**Don't** add shadows, rounded corners or gradients beyond the situational hatch.",
+      "**Don't** use game artwork, icons or screenshots; the repository carries none and THIRD_PARTY.md forbids adding them.",
+      "**Don't** hide an answer's conditions behind a toggle; works-when and weaker-when stay visible in the row.",
+      "**Don't** set printed text under 7pt.",
+      "**Don't** add tints, grade colours or a second grey to the sheets.",
+      "**Don't** use font glyphs for arrows; draw them as inline SVG."
+    ]
+  }
+}

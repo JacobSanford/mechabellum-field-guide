@@ -1,0 +1,82 @@
+unit: sledgehammer
+trap: Teching a long-range carry Sledgehammer (Range, EMP Shot, Mechanical Rage), which is easy to shut down.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: mm-sledgehammer, checked: 2026-12-05}
+  - {source: wikigg-sledgehammer, checked: 2026-12-05}
+techs:
+  - id: field-maintenance
+    name: Field Maintenance
+    effect: Adds 30% HP and regenerates HP while taking damage.
+    icon: {glyph: repair}
+    order: 1
+    tier: strong
+    take_when:
+      - The Sledgehammers' job is to tank, in mirrors, or against Stormcallers.
+    skip_when:
+      - The enemy has Ignite, which blocks healing.
+    confidence: low
+  - id: damage-sharing
+    name: Damage Sharing
+    effect: Links adjacent Sledgehammers; adds 120% HP and splits damage taken evenly.
+    icon: {glyph: share}
+    tier: situational
+    take_when:
+      - A one-round finishing push with Field Maintenance against an enemy without Melting Points, Scorpions or Steel Balls.
+    skip_when:
+      - The enemy has Melting Points, Steel Balls or other sustained beam damage.
+    confidence: high
+  - id: mechanical-rage
+    name: Mechanical Rage
+    effect: Adds 6 movement speed and attacks a second faster.
+    icon: {glyph: rage}
+    tier: situational
+    take_when:
+      - Aggressive Sledgehammer play, or against Stormcallers.
+    skip_when:
+      - Early, when the Sledgehammers are only screening.
+    confidence: low
+    evidence:
+      - {source: wikigg-sledgehammer, checked: 2026-12-05}
+      - {source: mm-sledgehammer, checked: 2026-12-05}
+      - {source: steam-patch-2-0-0-5, checked: 2026-12-05}
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: Adds 40 range.
+    icon: {glyph: range}
+    tier: niche
+    skip_when:
+      - The Sledgehammers are there to tank.
+    confidence: medium
+    evidence:
+      - {source: mm-sledgehammer, checked: 2026-12-05}
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits apply EMP, disabling the target's techs and slowing it.
+    icon: {glyph: emp}
+    tier: niche
+    take_when:
+      - The enemy leans on a specific tech such as Rocket Punch Fortress or Steel Ball Mechanical Division.
+    confidence: medium
+  - id: armor-piercing-bullets
+    name: Armor-Piercing Bullets
+    effect: Adds 250% attack but attacks 30% slower.
+    icon: {glyph: pierce}
+    tier: situational
+    take_when:
+      - Fast aggressive Sledgehammer play against medium or large targets.
+    skip_when:
+      - The enemy has plenty of Crawlers or Fangs for the Sledgehammers to clear.
+    confidence: medium
+    evidence:
+      - {source: wikigg-sledgehammer, checked: 2026-12-05}
+      - {source: mm-sledgehammer, checked: 2026-12-05}
+      - {source: steam-patch-2-1, checked: 2026-12-05}
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: Adds 35% HP and blocks flat damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: situational
+    take_when:
+      - The enemy relies on Mustangs or Vulcans.
+    confidence: medium

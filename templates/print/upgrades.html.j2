@@ -1,0 +1,45 @@
+{% extends "print/base.html.j2" %}
+{% import "print/macros.html.j2" as p with context %}
+{% block title %}Upgrades{% endblock %}
+{% block heading %}Upgrades{% endblock %}
+{% block how %}Find the unit. Buy first lists the techs to buy, in order, once you field several of that unit; Only when lists techs that pay off in particular fights. A tech upgrades every unit of the type, and each tech you buy for a unit type adds 200 supply to the price of its later techs, so a third tech on one unit is a large bill. The tech synergies after the units list techs that work together across units; the Upgrades page of the site has every condition.{% endblock %}
+{% block colophon %}{% endblock %}
+{% block content %}
+<section class="up-entries">
+  {% for v in techsets %}{% set ts = v.set %}
+  <article class="up-unit" id="up-{{ v.unit }}">
+    <h2>{{ unit_name(v.unit) }}</h2>
+    <dl>
+      <dt>Buy first</dt>
+      <dd>{% if v.ordered %}{% for t in v.ordered[:3] %}{% if not loop.first %} {{ p.arrow() }} {% endif %}<b>{{ p.tech_name(v.unit ~ '/' ~ t.id) }}</b>{% endfor %}{% else %}<span class="cond">No default order in the sources.{% if v.strong or v.situational %} Buy by the techs below.{% endif %}</span>{% endif %}</dd>
+      {% if v.strong %}<dt>Strong</dt>
+      <dd><ul>{% for t in v.strong %}<li><b>{{ p.tech_name(v.unit ~ '/' ~ t.id) }}</b> <span class="cond">{{ (t.take_when or [t.effect])[0] }}</span></li>{% endfor %}</ul></dd>{% endif %}
+      {% if v.situational %}<dt>Only when</dt>
+      <dd><ul>{% for t in v.situational %}<li><b>{{ p.tech_name(v.unit ~ '/' ~ t.id) }}</b> <span class="cond">{{ t.take_when[0] }}</span></li>{% endfor %}</ul></dd>{% endif %}
+      {% if ts.trap or v.traps %}<dt>Trap</dt>
+      <dd>{% if ts.trap %}{{ ts.trap }}{% endif %}{% for t in v.traps %} <b>{{ p.tech_name(v.unit ~ '/' ~ t.id) }}</b>{% if t.skip_when %} <span class="cond">{{ t.skip_when[0] }}</span>{% endif %}{% endfor %}</dd>{% endif %}
+    </dl>
+  </article>
+  {% endfor %}
+  <div class="syn-head" id="tech-synergies">
+  <h2 class="section">Tech synergies</h2>
+  <p class="section-how">A chain is a tech that makes units, which then use the techs you bought for their own type. A combination is two techs on different units that strengthen each other. <b>Works</b> says whether the interaction happens in the game; <b>Worth it</b> says whether it pays for its supply.</p>
+  </div>
+  {% for v in tech_synergies %}{% set ts = v.ts %}
+  <article class="syn" id="ts-{{ ts.id }}">
+    <h3>{{ ts.title }}</h3>
+    <p class="chain">{{ p.chain(v) }}</p>
+    {% if ts.carries %}<p class="carries">Stacks with {% for ref in ts.carries %}{{ p.tech_name(ref) }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    <p class="verdicts"><span><b>Works</b> {{ p.works_word(ts.works) }}</span><span><b>Worth it</b> {{ p.worth_word(ts.worth) }}</span></p>
+    <p class="why">{{ ts.why }}</p>
+    <dl>
+      {% if ts.take_when %}<dt>Take it</dt><dd>{{ ts.take_when[0] }}</dd>{% endif %}
+      {% if ts.skip_when %}<dt>Skip it</dt><dd>{{ ts.skip_when[0] }}</dd>{% endif %}
+    </dl>
+    {{ p.review(v.stale) }}
+    <p class="status">{{ p.status(ts.confidence, ts.validated_through) }} · {{ p.sources_line(ts.evidence) }}</p>
+  </article>
+  {% endfor %}
+</section>
+{{ p.colophon() }}
+{% endblock %}

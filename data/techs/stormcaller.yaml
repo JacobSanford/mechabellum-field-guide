@@ -1,0 +1,73 @@
+unit: stormcaller
+trap: Stacking several techs on Stormcallers, whose rockets can still be shot down; MechaMonarch takes zero or one.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-stormcaller, checked: 2026-12-05}
+  - {source: mm-stormcaller, checked: 2026-12-05}
+techs:
+  - id: incendiary-bomb
+    name: Incendiary Bomb
+    effect: Hits leave burning ground that hurts allies too; -15 range.
+    icon: {glyph: fire-bomb}
+    tier: situational
+    take_when:
+      - Late game, when the enemy has no missile interception.
+    skip_when:
+      - Your own units fight inside the target area.
+      - The enemy can intercept missiles; the costly tech gets shot down.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    tier: niche
+    skip_when:
+      - Your rockets are being intercepted; it commits you to further techs on a counterable unit.
+    confidence: medium
+    evidence:
+      - {source: mm-stormcaller, checked: 2026-12-05}
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval and adds speed; -30 range.
+    advice: Helps get rockets through missile interception.
+    icon: {glyph: overload}
+    tier: situational
+    take_when:
+      - The enemy intercepts missiles with Mustangs or other anti-missile tech.
+    skip_when:
+      - The enemy has no missile interception.
+    confidence: high
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Larger splash at the cost of half its attack.
+    advice: A cheap first tech that wipes Fang groups.
+    icon: {glyph: explosive}
+    order: 1
+    tier: core
+    take_when:
+      - The enemy fields grouped chaff such as Fangs.
+    skip_when:
+      - You need damage against single tough targets.
+    confidence: medium
+  - id: electromagnetic-explosion
+    name: Electromagnetic Explosion
+    effect: Hits disable the target's techs and slow it by 40%.
+    icon: {glyph: emp}
+    tier: situational
+    take_when:
+      - A teched enemy formation must lose its techs.
+    skip_when:
+      - The enemy can intercept the rockets carrying it.
+    confidence: medium
+  - id: heavy-missile
+    name: Heavy Missile
+    effect: +80% attack and tougher missiles, with a slower attack interval.
+    icon: {glyph: missile-heavy}
+    tier: situational
+    take_when:
+      - The enemy shoots down your rockets.
+    skip_when:
+      - The targets are light units; the slower firing wastes shots.
+    confidence: medium
+    evidence:
+      - {source: wikigg-stormcaller, checked: 2026-12-05}

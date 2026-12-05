@@ -8,9 +8,10 @@ import subprocess
 from pathlib import Path
 
 SHEETS = {
-    "intents.html": "mechabellum-intents.pdf",
-    "threats.html": "mechabellum-threat-counters.pdf",
-    "matchups.html": "mechabellum-unit-counters.pdf",
+    "print/intents.html": "mechabellum-intents.pdf",
+    "print/threats.html": "mechabellum-threat-counters.pdf",
+    "print/unit-counters.html": "mechabellum-unit-counters.pdf",
+    "print/upgrades.html": "mechabellum-upgrades.pdf",
 }
 CANDIDATES = ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser")
 

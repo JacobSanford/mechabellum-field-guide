@@ -1,0 +1,33 @@
+{% import "print/macros.html.j2" as p with context %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% block title %}{% endblock %} · {{ meta.project }}</title>
+<link rel="stylesheet" href="../static/print.css">
+<style>
+@page {
+  @top-left { content: "{{ meta.project }} · {{ self.title() }}"; }
+  @top-right { content: "Live patch {{ meta.live_patch }} · checked {{ meta.data_date }}"; }
+  @bottom-left { content: "Unofficial fan guide, not affiliated with Game River. Built on the Mechabellum Wiki (wiki.gg), MechaMonarch by Surrey, and Game River's patch notes."; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); }
+}
+</style>
+{% block pagesize %}{% endblock %}
+</head>
+<body class="sheet-{{ page.split('/')[-1].split('.')[0] }}">
+{{ sprite }}
+<header class="titleblock">
+  <h1>{% block heading %}{% endblock %}</h1>
+  <p class="how">{% block how %}{% endblock %}</p>
+  <dl class="stamp">
+    <div><dt>Live patch</dt><dd>{{ meta.live_patch }}</dd></div>
+    <div><dt>Balance baseline</dt><dd>{{ meta.balance_baseline }}</dd></div>
+    <div><dt>Data checked</dt><dd>{{ meta.data_date }}</dd></div>
+    {% if stale_count %}<div class="review"><dt>Need review</dt><dd>{{ stale_count }}</dd></div>{% endif %}
+  </dl>
+</header>
+{% block content %}{% endblock %}
+{% block colophon %}{{ p.colophon() }}{% endblock %}
+</body>
+</html>

@@ -155,3 +155,186 @@
   type: expert-guide
   publisher: mechamonarch
   licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-war-factory
+  title: War Factory, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/War_Factory
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: steam-guide-mechanics-faq
+  title: 'FAQ: Mechanics and Interactions (Steam Community guide by Fadeway, updated 2025-03-19)'
+  url: https://steamcommunity.com/sharedfiles/filedetails/?id=3039513351
+  type: player-report
+  publisher: steam-community
+  licence: Facts used, prose summarised in original words.
+- id: steam-thread-spawning-rules
+  title: Weird Spawning Rules, Mechabellum General Discussions (Steam)
+  url: https://steamcommunity.com/app/669330/discussions/0/571543307930452605/
+  type: player-report
+  publisher: steam-community
+  licence: Facts used, prose summarised in original words.
+- id: wikigg-arclight
+  title: Arclight, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Arclight
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-arclight
+  title: Arclight unit guide, MechaMonarch
+  url: https://mechamonarch.com/unit/arclight/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-fire-badger
+  title: Fire Badger, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Fire_Badger
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-fire-badger
+  title: Fire Badger unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/fire-badger/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-abyss
+  title: Abyss, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Abyss
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-wraith
+  title: Wraith, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Wraith
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-overlord
+  title: Overlord, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Overlord
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-vortex
+  title: Vortex, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Vortex
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-sledgehammer
+  title: Sledgehammer, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Sledgehammer
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-economy
+  title: Economy, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Economy
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-terminology
+  title: Category:Terminology, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Category:Terminology
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-status-effects
+  title: Status effects, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Status_effects
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: wikigg-photon-coating
+  title: Photon coating, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Photon_coating
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-wraith
+  title: Wraith guide, MechaMonarch
+  url: https://mechamonarch.com/unit/wraith/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: All rights reserved; facts and advice summarised in original words. Page predates Land Cruiser
+    and shows old tech stats.
+- id: mm-overlord
+  title: Overlord guide, MechaMonarch
+  url: https://mechamonarch.com/unit/overlord/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: All rights reserved; facts and advice summarised in original words. Page shows pre-2025 tech
+    values.
+- id: mm-war-factory
+  title: War Factory guide, MechaMonarch
+  url: https://mechamonarch.com/unit/war-factory/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: All rights reserved; facts and advice summarised in original words. Page predates update 1.7.0
+    (lists Efficient Maintenance and upkeep).
+- id: mm-sledgehammer
+  title: Sledgehammer guide, MechaMonarch
+  url: https://mechamonarch.com/unit/sledgehammer/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: All rights reserved; facts and advice summarised in original words. Page shows old tech stats.
+- id: steam-patch-1-11-0-1
+  title: Mechabellum Update 1.11.0.1 (17 June 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/679626980701767624
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-1-11-0-2
+  title: Mechabellum Update 1.11.0.2 (2 July 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/695390848783748612
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-1-11-1
+  title: Mechabellum Update 1.11.1 (9 July 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/695390848783751318
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-1-11-1-2
+  title: Mechabellum Update 1.11.1.2 (6 August 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/693142853115707639
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-2-0-0-3
+  title: Mechabellum Update 2.0.0.3 (30 September 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/701029225804595262
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-2-0-0-4
+  title: Mechabellum Update 2.0.0.4 (14 October 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/701029860219293073
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-2-0-0-5
+  title: Mechabellum Update 2.0.0.5 (23 October 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/707786527706453004
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-2-1
+  title: Mechabellum Update 2.1 (13 November 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/667256037088166537
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-1-10-2-0c
+  title: Mechabellum Update 1.10.2.0c (1 June 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/701017810682251523
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.
+- id: steam-patch-1-10-2
+  title: Mechabellum Update 1.10.2 (14 May 2026), official patch notes
+  url: https://steamcommunity.com/app/669330/announcements/detail/696512943113634209
+  type: official
+  publisher: game-river
+  licence: Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed.

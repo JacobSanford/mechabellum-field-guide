@@ -7,6 +7,8 @@
   failure_mode: The opponent pivots into giants or heavies that area damage does little to.
   notes:
     - Wraith's multi-target shots cannot be blocked by other units, so it clears Crawlers reliably.
+  upgrades:
+    vulcan: [vulcan/incendiary-bomb, vulcan/best-partner]
   confidence: high
   validated_through: "2.1.0.3"
   evidence:

@@ -15,27 +15,6 @@ strengths:
 weaknesses:
   - Area damage and fast multi-shot units erase grouped Fangs.
   - Low HP per body.
-techs:
-  - id: ignite
-    name: Ignite
-    effect: Hits may set the target on fire, draining HP and blocking healing for a short time.
-    advice: Worth it when a giant stands in front of the Fangs.
-  - id: range-enhancement
-    name: Range Enhancement
-    effect: +40 range.
-  - id: mechanical-rage
-    name: Mechanical Rage
-    effect: More move speed and a shorter attack interval.
-  - id: portable-shield
-    name: Portable Shield
-    effect: Each Fang gets a shield equal to its HP that blocks at least one hit.
-    advice: Best against slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer.
-  - id: armor-piercing-bullets
-    name: Armor-Piercing Bullets
-    effect: +50% attack.
-  - id: grenade-launcher
-    name: Grenade Launcher
-    effect: Switches to splash grenades with a little more range, and the Fangs lose air targeting.
 evidence:
   - {source: wikigg-fang, checked: 2026-12-05}
   - {source: mm-fang, checked: 2026-12-05}

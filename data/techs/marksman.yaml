@@ -1,0 +1,92 @@
+unit: marksman
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-marksman, checked: 2026-12-05}
+  - {source: mm-marksman, checked: 2026-12-05}
+techs:
+  - id: doubleshot
+    name: Doubleshot
+    effect: Two bullets per attack; reload 15% slower.
+    icon: {glyph: doubleshot}
+    tier: situational
+    take_when:
+      - Your Marksmen must kill high-HP targets and the chaff in front is already handled.
+    skip_when:
+      - Several Marksmen tend to fire at the same target and overkill it.
+    confidence: low
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - The enemy has long-range units such as Stormcaller or Phoenix.
+    skip_when:
+      - The Marksmen run Assault Mode as a front line.
+    confidence: high
+  - id: quick-reload
+    name: Quick Reload
+    effect: Halves the attack interval but cuts attack by 60%.
+    icon: {glyph: reload}
+    order: 3
+    tier: strong
+    take_when:
+      - Your Marksmen waste shots overkilling small and medium units.
+    skip_when:
+      - The targets that matter are a few high-HP units.
+    confidence: high
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it by 40%.
+    icon: {glyph: emp}
+    tier: strong
+    take_when:
+      - The enemy relies on techs such as respawning Phoenixes or range upgrades on giants.
+    skip_when:
+      - Another core unit already brings EMP.
+    confidence: high
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: +5 range and +17% attack per rank.
+    icon: {glyph: reticle, badge: elite}
+    order: 2
+    tier: core
+    take_when:
+      - Your Marksmen are already levelled or will level over the game.
+    skip_when:
+      - The Marksmen are rank 1 and the game is short.
+    confidence: medium
+  - id: shooting-squad
+    name: Shooting Squad
+    effect: Summons four Fangs of the same rank at the start of each fight.
+    icon: {glyph: summon}
+    summons: {unit: fang, rank: same}
+    tier: situational
+    take_when:
+      - You already have many Marksmen on the board and need chaff without spending deployments.
+      - You got an early Subsidized Marksman card.
+    skip_when:
+      - You have only a few Marksmen.
+    confidence: high
+  - id: assault-mode
+    name: Assault Mode
+    effect: +500% HP, +60% attack, faster, splash damage, but 70 less range.
+    icon: {glyph: transform}
+    tier: situational
+    take_when:
+      - You want to play Marksmen aggressively as a front line from a weak opening.
+    skip_when:
+      - The Marksmen are back-line snipers.
+      - The enemy has Fortresses.
+    confidence: high
+  - id: aerial-specialization
+    name: Aerial Specialization
+    effect: +90% attack and +30 range against air units.
+    icon: {glyph: air}
+    tier: situational
+    take_when:
+      - The enemy fields Wraiths, Overlords or other air units.
+    skip_when:
+      - The enemy has no air units.
+    confidence: high

@@ -4,11 +4,13 @@ Beginner cheat sheets for [Mechabellum](https://store.steampowered.com/app/66933
 generated from one sourced, patch-aware dataset. Each counter entry records the conditions it
 depends on, how strong the evidence is, and the patch it was last checked against.
 
-The build produces three sheets, as web pages and as printable PDFs:
+The build produces four sheets, as web pages and as printable PDFs:
 
 - **I want to…**: start from a plan, such as swarming or killing giants.
 - **I'm losing to…**: start from what is beating you, such as air or long-range missiles.
 - **Unit counters**: look up one enemy unit and see what works against it, and when.
+- **Upgrades**: which tech to buy first on each unit, which techs pay off only in certain
+  fights, and which techs work together across units.
 
 ## Credit
 
@@ -53,9 +55,11 @@ data/
   sources.yaml          every cited page, with publisher and reuse terms
   roster.yaml           all units and their supply cost
   patches/<ver>.yaml    one file per update, with the units and techs it changed
-  units/<unit>.yaml     targeting, range, roles, techs
+  units/<unit>.yaml     targeting, range, roles of the charted units
+  techs/<unit>.yaml     every tech of a unit: effect, pictogram, tier, buy order, conditions
   matchups/<unit>.yaml  conditional counter claims, filed by the answering unit
   synergies.yaml        unit pairings
+  tech-synergies.yaml   tech chains and combinations across units, rated Works and Worth it
   intents.yaml          "I want to…" plans
   threat-classes.yaml   "I'm losing to…" threat types
 schema/                 JSON Schemas for every file above

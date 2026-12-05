@@ -1,0 +1,79 @@
+unit: arclight
+trap: Teching Arclights for chaff clear; their techs add less to it than other chaff clearers' techs do.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-arclight, checked: 2026-12-05}
+  - {source: mm-arclight, checked: 2026-12-05}
+techs:
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it by 40%.
+    icon: {glyph: emp}
+    tier: situational
+    take_when:
+      - Enemies rely on Armor Enhancement or Field Maintenance.
+      - Crawler acid or Mechanical Division Steel Balls threaten the line.
+    skip_when:
+      - Another unit in the army can carry EMP more cheaply.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - Usually the first Arclight tech.
+    confidence: high
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +50% HP and blocks 60 damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: situational
+    take_when:
+      - Tempo play against low-damage, rapid-fire units.
+      - Flanking, or holding a push to pin down small enemy units.
+    skip_when:
+      - The enemy answers with high-damage single shots.
+    confidence: high
+  - id: charged-shot
+    name: Charged Shot
+    effect: +300% attack with a 35% longer attack interval.
+    icon: {glyph: charged}
+    tier: situational
+    take_when:
+      - Medium targets such as Sledgehammers and Steel Balls.
+    skip_when:
+      - The Arclight's job is clearing swarms of small units.
+    confidence: high
+  - id: anti-aircraft-ammunition
+    name: Anti-Aircraft Ammunition
+    effect: Lets the Arclight attack air units.
+    icon: {glyph: anti-air}
+    tier: niche
+    skip_when:
+      - Mustangs or another anti-air unit can answer the air more cheaply.
+      - The enemy fields shielded Wasps that would tie up high-rank Arclights.
+    confidence: medium
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: +5 range and +17% attack per rank.
+    icon: {glyph: reticle, badge: elite}
+    tier: situational
+    take_when:
+      - Late game, on high-rank Arclights built for damage.
+    skip_when:
+      - Low-rank Arclights.
+    confidence: high
+  - id: shockwave
+    name: Shockwave
+    effect: Hits release a 30 m shockwave for 75 damage; -5 range.
+    icon: {glyph: shockwave}
+    tier: situational
+    take_when:
+      - You need extra area chaff clear.
+    skip_when:
+      - Late game; its fixed damage does not grow with rank.
+    confidence: medium
+    evidence:
+      - {source: wikigg-arclight, checked: 2026-12-05}

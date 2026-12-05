@@ -1,0 +1,89 @@
+unit: phoenix
+trap: Building or teching Phoenixes too fast, which leaves them exposed to Anti-Air Fortresses.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-phoenix, checked: 2026-12-05}
+  - {source: mm-phoenix, checked: 2026-12-05}
+techs:
+  - id: quantum-reassembly
+    name: Quantum Reassembly
+    effect: Once per fight, a destroyed Phoenix rebuilds beside a surviving one after 12 s.
+    icon: {glyph: recycle}
+    tier: situational
+    take_when:
+      - Several Phoenixes are fielded and the enemy uses burst spells or abilities.
+    skip_when:
+      - In 1v1 when you are not already winning; MechaMonarch calls it win-more.
+    confidence: low
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    tier: strong
+    take_when:
+      - You play Phoenix as a long-range sniper.
+    skip_when:
+      - Early rounds, when the money is better spent developing the board.
+      - Alongside Launcher Overload into Fortress Anti-Air Barrage.
+    confidence: medium
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval at 25 less range.
+    icon: {glyph: overload}
+    tier: situational
+    take_when:
+      - You defend or push and the Phoenix can survive at shorter range.
+    skip_when:
+      - The enemy has Fortress Anti-Air Barrage; with Range too it leaves Phoenixes exposed.
+    confidence: high
+  - id: energy-shield
+    name: Energy Shield
+    effect: Shield equal to its HP that blocks at least one hit.
+    icon: {glyph: shield}
+    tier: situational
+    take_when:
+      - The enemy uses burst spells or abilities that one-shot Phoenixes.
+    skip_when:
+      - Other techs serve your Phoenix plan; MechaMonarch's author uses it less over time.
+    confidence: low
+  - id: jump-drive
+    name: Jump Drive
+    effect: More speed, and free repositioning in every deployment phase.
+    icon: {glyph: jump}
+    tier: strong
+    take_when:
+      - You open with Phoenixes or buy them in round 1.
+      - The enemy formation has holes to exploit.
+    skip_when:
+      - Your play style does not use repositioning.
+    confidence: medium
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it by 40%.
+    icon: {glyph: emp}
+    tier: situational
+    take_when:
+      - An enemy unit becomes a problem because of its techs.
+    skip_when:
+      - Enemy units carry no key techs.
+    confidence: high
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: +5 range and +20% attack per rank.
+    icon: {glyph: reticle, badge: elite}
+    tier: situational
+    take_when:
+      - Your Phoenixes are high rank and play the long-range sniper role.
+    skip_when:
+      - Low-rank Phoenixes, or a short-range burst build.
+    confidence: medium
+  - id: charged-shot
+    name: Charged Shot
+    effect: +200% attack at 25 less range.
+    icon: {glyph: charged}
+    tier: situational
+    take_when:
+      - Your frontline is strong enough to protect a shorter-range Phoenix.
+    skip_when:
+      - A weak frontline leaves the shorter-range Phoenix exposed.
+    confidence: high

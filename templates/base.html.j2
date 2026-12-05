@@ -5,39 +5,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{% endblock %} · {{ meta.project }}</title>
+<meta name="theme-color" content="#14161a">
+<link rel="preload" href="static/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body class="page-{{ page.split('.')[0] }}">
+{{ sprite }}
+<a class="skip" href="#content">Skip to content</a>
 <header class="site">
-  <div class="brand">
-    <a href="index.html" class="title">{{ meta.project }}</a>
-    <span class="tag">Beginner cheat sheets for Mechabellum</span>
-  </div>
-  <nav>
+  <a href="index.html" class="brand">{{ meta.project }}</a>
+  <nav class="tabs" aria-label="Sheets">
     <a href="intents.html"{% if page == 'intents.html' %} aria-current="page"{% endif %}>I want to…</a>
     <a href="threats.html"{% if page == 'threats.html' %} aria-current="page"{% endif %}>I'm losing to…</a>
     <a href="matchups.html"{% if page == 'matchups.html' %} aria-current="page"{% endif %}>Unit counters</a>
+    <a href="upgrades.html"{% if page == 'upgrades.html' %} aria-current="page"{% endif %}>Upgrades</a>
     <a href="sources.html"{% if page == 'sources.html' %} aria-current="page"{% endif %}>Sources</a>
   </nav>
-  <p class="patchline">
-    Live patch <strong>{{ meta.live_patch }}</strong> · balance baseline <strong>{{ meta.balance_baseline }}</strong> ({{ baseline.released }}) · data checked {{ meta.data_date }}
-    {% if stale_count %}<span class="badge stale-count">{{ stale_count }} record(s) need patch review</span>{% endif %}
+  <p class="stamp">
+    Unofficial fan guide · live patch <b>{{ meta.live_patch }}</b> · checked <b>{{ meta.data_date }}</b>
+    {% if stale_count %}<span class="stale-count">{{ stale_count }} need patch review</span>{% endif %}
   </p>
 </header>
-<main>
+<main id="content">
 {% block content %}{% endblock %}
 </main>
 <footer class="site">
   <p>
     This guide is built on the work of the Mechabellum community: the contributors to the
-    Mechabellum Wiki on wiki.gg, the unit guides on MechaMonarch, and Game River's patch notes.
-    Every entry links to the pages it draws on; see <a href="sources.html">Sources</a> for the full list.
+    Mechabellum Wiki on wiki.gg, the unit guides on MechaMonarch by Surrey, and Game River's patch notes.
+    Every entry links to the pages it draws on; <a href="sources.html">Sources</a> lists them all.
   </p>
   <p>
     Fan-made and unofficial; not affiliated with Game River. Strategy text is original and licensed
     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
     {% if meta.repo_url %}<a href="{{ meta.repo_url }}">Source and corrections</a>.{% endif %}
-    Live patch {{ meta.live_patch }} · data {{ meta.data_date }}.
+    Live patch {{ meta.live_patch }} · balance baseline {{ meta.balance_baseline }} ({{ baseline.released }}) · data {{ meta.data_date }}.
   </p>
 </footer>
 {% block scripts %}{% endblock %}

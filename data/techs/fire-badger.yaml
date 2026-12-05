@@ -1,0 +1,76 @@
+unit: fire-badger
+trap: Building Scorching Charge Badgers into Scorpions, Hackers or Void Eye Electromagnetic Armor, which turn the blast against your own army.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-fire-badger, checked: 2026-12-05}
+  - {source: mm-fire-badger, checked: 2026-12-05}
+techs:
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - Carry Badgers; teched first or second with Scorching Fire.
+      - Badgers cannot reach front chaff such as Fangs and Mustangs.
+    confidence: medium
+  - id: napalm
+    name: Napalm
+    effect: Hits set a 12 m area burning; -30% HP.
+    icon: {glyph: napalm}
+    tier: situational
+    take_when:
+      - Leveled Crawler swarms, especially subterranean blitz Crawlers.
+    skip_when:
+      - Your Badgers cannot afford to lose HP.
+    confidence: low
+  - id: ignite
+    name: Ignite
+    effect: Hits may set the target burning, blocking healing for 2 s.
+    icon: {glyph: fire}
+    tier: trap
+    skip_when:
+      - Almost always; MechaMonarch says never to tech it.
+    confidence: low
+  - id: field-maintenance
+    name: Field Maintenance
+    effect: +30% HP and fast self-repair while taking damage.
+    icon: {glyph: repair}
+    tier: strong
+    take_when:
+      - Badgers serve as a frontline tank for the army.
+    confidence: low
+  - id: scorching-fire
+    name: Scorching Fire
+    effect: +85% attack.
+    icon: {glyph: fire-up}
+    order: 2
+    tier: core
+    take_when:
+      - Carry Badgers; teched first or second with Range.
+      - Medium units such as Sledgehammers and Steel Balls, or enemy Armor Enhancement.
+    confidence: medium
+  - id: scorching-charge
+    name: Scorching Charge
+    effect: +80% HP; below half HP it charges and explodes, burning the ground.
+    icon: {glyph: fire-up}
+    tier: situational
+    take_when:
+      - Boom build, teched first, with Badgers on or close to the line.
+    skip_when:
+      - The enemy has Scorpions, Hackers or Void Eyes with Electromagnetic Armor.
+      - Your own chaff stands where the blast would kill it.
+    confidence: medium
+    evidence:
+      - {source: wikigg-fire-badger, checked: 2026-12-05}
+  - id: counter-fire
+    name: Counter-Fire
+    effect: +50% HP; taking damage grants +70 range for 20 s.
+    icon: {glyph: counter}
+    tier: situational
+    take_when:
+      - Carry Badgers need extra range once the fight starts.
+    confidence: medium
+    evidence:
+      - {source: wikigg-fire-badger, checked: 2026-12-05}

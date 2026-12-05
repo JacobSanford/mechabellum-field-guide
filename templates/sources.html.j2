@@ -1,8 +1,12 @@
 {% extends "base.html.j2" %}
 {% import "macros.html.j2" as m with context %}
-{% block title %}Sources{% endblock %}
+{% block title %}Sources</div>
+{% endblock %}
 {% block content %}
-<h1>Sources and credit</h1>
+<div class="page-head">
+  <h1>Sources and credit</h1>
+</div>
+<div class="prose">
 <p class="lede">This guide exists because players took the time to document Mechabellum. The facts come from these pages; the strategy text here is written fresh and links back to them. Please visit and support the originals.</p>
 <h2>Community and expert sources</h2>
 <ul class="credits">
@@ -10,6 +14,8 @@
   <li><a href="https://mechamonarch.com/">MechaMonarch</a>: unit guides by Surrey, a high-MMR player, and the counter list. Used for matchup reasoning, paraphrased.</li>
   <li><a href="https://steamcommunity.com/app/669330/announcements/">Game River's Steam announcements</a>: patch versions, dates and balance changes.</li>
 </ul>
+</div>
+<div class="prose wide">
 <h2>Every page cited</h2>
 <table class="sources">
   <thead><tr><th scope="col">Page</th><th scope="col">Type</th><th scope="col">Reuse terms</th></tr></thead>
@@ -22,4 +28,5 @@
 <h2>Patches recorded</h2>
 <ul>{% for p in ds.patches | reverse %}<li><strong>{{ p.version }}</strong> ({{ p.released }}, {{ p.kind }}){% if p.summary %}: {{ p.summary }}{% endif %}</li>{% endfor %}</ul>
 <p><a href="source-data.json">Download the full dataset (JSON)</a></p>
+</div>
 {% endblock %}

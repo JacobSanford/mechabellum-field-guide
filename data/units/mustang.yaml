@@ -15,27 +15,6 @@ strengths:
 weaknesses:
   - Low damage per shot struggles against armour and big HP pools.
   - Area damage, armour techs and fire pin it down.
-techs:
-  - id: missile-interceptor
-    name: Missile Interceptor
-    effect: Shoots down enemy missiles within 150 m; efficiency drops with long continuous use.
-    advice: Roughly one Mustang squad per Stormcaller squad. Niche, and the squad spends its shots on missiles.
-  - id: range-enhancement
-    name: Range Enhancement
-    effect: +40 range.
-    advice: Needed in almost every game.
-  - id: high-explosive-ammo
-    name: High-Explosive Ammo
-    effect: Adds splash at the cost of attack.
-  - id: aerial-specialization
-    name: Aerial Specialization
-    effect: Large attack and range bonus against air.
-  - id: armor-piercing-bullets
-    name: Armor-Piercing Bullets
-    effect: +50% attack.
-  - id: culling-rounds
-    name: Culling Rounds
-    effect: Instantly destroys low-HP targets, at reduced attack.
 evidence:
   - {source: wikigg-mustang, checked: 2026-12-05}
   - {source: mm-mustang, checked: 2026-12-05}

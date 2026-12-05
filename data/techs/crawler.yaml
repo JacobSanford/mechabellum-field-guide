@@ -1,0 +1,78 @@
+unit: crawler
+trap: Buying Replicate before the first free-unit round, which hands the opponent a cheap hard counter.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-crawler, checked: 2026-12-05}
+  - {source: mm-crawler, checked: 2026-12-05}
+techs:
+  - id: mechanical-rage
+    name: Mechanical Rage
+    effect: +5 move speed and 0.2 s shorter attack interval.
+    icon: {glyph: rage}
+    order: 3
+    tier: situational
+    take_when:
+      - You already run Replicate and Impact Drill on carry Crawlers.
+    skip_when:
+      - The Crawlers are only chaff.
+    confidence: medium
+  - id: replicate
+    name: Replicate
+    effect: Enemies destroyed by Crawlers become extra Crawlers.
+    advice: Very strong, but buying it before the opponent's free-unit round invites a hard counter.
+    icon: {glyph: replicate}
+    summons: {unit: crawler, rank: unstated}
+    order: 1
+    tier: core
+    take_when:
+      - The enemy leaves isolated units your Crawlers can kill.
+      - You fight Crawler-versus-Crawler battles.
+    skip_when:
+      - Before the first free-unit round.
+    confidence: high
+  - id: subterranean-blitz
+    name: Subterranean Blitz
+    effect: +3 speed; burrows with no enemy within 50 m, taking 35% less damage.
+    icon: {glyph: burrow}
+    tier: situational
+    take_when:
+      - The enemy clears chaff with fire, Mustangs or Fangs.
+    skip_when:
+      - The Crawlers are teched as damage carries.
+    confidence: high
+  - id: acidic-explosion
+    name: Acidic Explosion
+    effect: Dead Crawlers leave acid that drains HP and makes targets take 250% damage.
+    advice: Good against giants, but the timing is hard to get right.
+    icon: {glyph: acid}
+    tier: situational
+    take_when:
+      - The enemy relies on giants such as Fortress or War Factory.
+    skip_when:
+      - The enemy has Photon Coating or a Fortress barrier ready.
+    confidence: high
+  - id: impact-drill
+    name: Impact Drill
+    effect: +125% attack.
+    advice: Wins Crawler-versus-Crawler fights.
+    icon: {glyph: drill}
+    order: 2
+    tier: strong
+    take_when:
+      - Crawler-versus-Crawler fights.
+      - The enemy has no good answer to Crawlers.
+    skip_when:
+      - The Crawlers are only there to absorb fire.
+    confidence: high
+  - id: loose-formation
+    name: Loose Formation
+    effect: Crawlers lose 40% HP and spread out, which blunts area damage.
+    icon: {glyph: spread}
+    tier: situational
+    take_when:
+      - Later rounds, when the enemy relies on area damage to clear Crawlers.
+    skip_when:
+      - The enemy clears Crawlers with single-target fire such as Fangs or Mustangs.
+    confidence: medium
+    evidence:
+      - {source: wikigg-crawler, checked: 2026-12-05}

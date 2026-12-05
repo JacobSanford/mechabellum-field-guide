@@ -15,23 +15,6 @@ strengths:
 weaknesses:
   - Slow to switch targets, so it struggles against chaff.
   - Cannot attack air; Barrier and shields resist hacking.
-techs:
-  - id: multi-control
-    name: Multi Control
-    effect: Five weaker control beams at shorter range.
-  - id: barrier
-    name: Barrier
-    effect: Shield dome that protects nearby allies.
-  - id: range-enhancement
-    name: Range Enhancement
-    effect: +40 range.
-  - id: enhanced-control
-    name: Enhanced Control
-    effect: Hacked units return to full HP.
-  - id: electromagnetic-interference
-    name: Electromagnetic Interference
-    effect: Hits disable the target's techs and slow it.
-    advice: Strips Marksman Assault Mode before the hack lands.
 evidence:
   - {source: wikigg-hacker, checked: 2026-12-05}
   - {source: mm-hacker, checked: 2026-12-05}

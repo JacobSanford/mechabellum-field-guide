@@ -1,0 +1,71 @@
+unit: mustang
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-mustang, checked: 2026-12-05}
+  - {source: mm-mustang, checked: 2026-12-05}
+techs:
+  - id: missile-interceptor
+    name: Missile Interceptor
+    effect: Shoots down enemy missiles within 150 m, but stops firing at units.
+    advice: Roughly one Mustang squad per Stormcaller squad. Niche, and the squad spends its shots on missiles.
+    icon: {glyph: intercept}
+    tier: niche
+    take_when:
+      - Enemy Stormcallers or other missile units shape the fight; roughly one Mustang squad per Stormcaller squad.
+    skip_when:
+      - The enemy fields few missiles; the squad wastes its fire.
+      - Battlefield powers are the threat; they cannot be intercepted.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    advice: Needed in almost every game.
+    icon: {glyph: range}
+    order: 1
+    tier: core
+    take_when:
+      - Almost every game with Mustangs; it keeps the fragile squads alive and levelling.
+    confidence: high
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Adds 7 m splash at the cost of 35% attack.
+    icon: {glyph: explosive}
+    tier: situational
+    take_when:
+      - The enemy leans into Crawlers or other chaff.
+    skip_when:
+      - Your Mustangs need raw damage against tougher targets.
+      - Against Fangs and Wasps, buy Range first.
+    confidence: high
+  - id: aerial-specialization
+    name: Aerial Specialization
+    effect: +90% attack and +30 range against air units.
+    icon: {glyph: air}
+    tier: situational
+    take_when:
+      - The enemy has three or more Overlords or Wasp squads, or has teched its air.
+    skip_when:
+      - Early, before the enemy commits to air.
+    confidence: high
+  - id: armor-piercing-bullets
+    name: Armor-Piercing Bullets
+    effect: +50% attack.
+    icon: {glyph: pierce}
+    tier: strong
+    take_when:
+      - Late game, after Range, when Mustangs need more general damage.
+    skip_when:
+      - Before Range Enhancement.
+      - Your Mustangs already stack other large attack buffs; bonuses add, so value drops.
+    confidence: high
+  - id: culling-rounds
+    name: Culling Rounds
+    effect: Instantly kills targets below an HP threshold; -35% attack.
+    icon: {glyph: cull}
+    tier: unranked
+    skip_when:
+      - The enemy relies on high-HP units or Armor Enhancement.
+      - Your Mustangs already have High-Explosive Ammo; the pair is useless against most targets.
+    confidence: medium
+    evidence:
+      - {source: wikigg-mustang, checked: 2026-12-05}

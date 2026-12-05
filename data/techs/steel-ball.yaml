@@ -1,0 +1,80 @@
+unit: steel-ball
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-steel-ball, checked: 2026-12-05}
+  - {source: mm-steel-ball, checked: 2026-12-05}
+techs:
+  - id: energy-absorption
+    name: Energy Absorption
+    effect: +40% HP, and damage dealt heals the unit.
+    advice: Best against giants and barriers.
+    icon: {glyph: absorb}
+    tier: core
+    take_when:
+      - You push with Steel Balls and they can connect to a target.
+      - Against giants and barriers.
+    skip_when:
+      - The enemy has EMP.
+    confidence: high
+  - id: damage-sharing
+    name: Damage Sharing
+    effect: Adjacent Steel Balls link up, gain 120% HP and split damage taken.
+    icon: {glyph: share}
+    tier: niche
+    take_when:
+      - As a last-round surprise paired with Energy Absorption.
+    confidence: medium
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    tier: core
+    take_when:
+      - You build Steel Balls to answer enemy giants.
+      - Against Hackers or Whirlwind and Final Blitz Rhinos.
+    confidence: high
+  - id: mechanical-division
+    name: Mechanical Division
+    effect: Each destroyed Steel Ball releases five rank-1 Crawlers.
+    icon: {glyph: split}
+    summons: {unit: crawler, rank: one}
+    tier: strong
+    take_when:
+      - You have a Steel Ball Production Line, a producing War Factory or a Subsidized Steel Ball card.
+      - The enemy has poor Crawler clear.
+    skip_when:
+      - The enemy has strong chaff clear such as a Vulcan with Scorching Fire.
+    confidence: high
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +35% HP and blocks 60 damage per hit, more per rank.
+    advice: Good against Mustangs.
+    icon: {glyph: armor}
+    tier: situational
+    take_when:
+      - The enemy uses Mustangs or other low-damage attackers such as Fire Badgers or Vulcans.
+    skip_when:
+      - The threats are high-damage single hits.
+    confidence: high
+  - id: fortified-target-lock
+    name: Fortified Target Lock
+    effect: When switching targets, prefers the highest-HP enemy in range.
+    icon: {glyph: target-lock}
+    tier: niche
+    take_when:
+      - With the High Range Steel Ball card.
+    skip_when:
+      - In most games; MechaMonarch reports it rarely works out.
+    confidence: medium
+  - id: kinetic-charge
+    name: Kinetic Charge
+    effect: +1 range for every 7 m moved, up to +100.
+    icon: {glyph: kinetic}
+    tier: situational
+    take_when:
+      - Your Steel Balls cover a lot of ground before engaging, as in aggressive pushes.
+    skip_when:
+      - The Steel Balls hold position.
+    confidence: medium
+    evidence:
+      - {source: wikigg-steel-ball, checked: 2026-12-05}

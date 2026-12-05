@@ -2,26 +2,27 @@
 {% import "macros.html.j2" as m with context %}
 {% block title %}I'm losing to…{% endblock %}
 {% block content %}
-<h1>I'm losing to…</h1>
-<p class="lede">Work out what property of the enemy army is beating you, then look at the kinds of answer. The units listed are starting points; the conditions decide which one fits your board.</p>
-<table class="threats">
-  <thead><tr><th scope="col">Threat</th><th scope="col">First answers to consider</th><th scope="col">You also need</th><th scope="col">Typical way it fails</th></tr></thead>
-  {% for row in threats %}{% set t = row.threat %}
-  <tbody class="threat">
-  <tr id="{{ t.id }}">
-    <th scope="row">{{ t.title }}<span class="looks">{{ t.looks_like }}</span></th>
-    <td>{{ m.unit_list(t.candidates) }}</td>
-    <td>{{ t.complement }}</td>
-    <td>{{ t.failure_mode }}</td>
-  </tr>
-  {% if t.notes or row.stale %}
-  <tr class="notes"><td colspan="4">
-    {% if t.notes %}<ul>{% for n in t.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+<div class="page-head">
+  <h1>I'm losing to…</h1>
+  <p>Find what the enemy army is doing to you. The units listed are starting points; the conditions decide which one fits your board.</p>
+</div>
+{{ m.cols(['Threat', 'First answers', 'You also need', 'Typical way it fails']) }}
+{% for row in threats %}{% set t = row.threat %}
+<article class="chart-row" id="{{ t.id }}">
+  <div class="band"><h2>{{ t.title }}</h2><span class="looks">{{ t.looks_like }}</span></div>
+  <div class="cell">
+    <p class="cell-label">First answers</p>
+    <ul class="answers">{% for id in t.candidates %}<li><span class="units">{{ m.unit(id) }}</span>{{ m.upgrade(id, t.upgrades) }}</li>{% endfor %}</ul>
+  </div>
+  <div class="cell"><p class="cell-label">You also need</p><p>{{ t.complement }}</p></div>
+  <div class="cell"><p class="cell-label">Typical way it fails</p><p>{{ t.failure_mode }}</p></div>
+  {% set syn = synergies_for(t.candidates) %}
+  {% if syn %}<div class="notes syn-notes"><p class="cell-label">Tech synergies</p><ul>{% for v in syn %}<li><a href="upgrades.html#ts-{{ v.ts.id }}">{{ v.ts.title }}</a> {{ m.works_label(v.ts.works) }} {{ m.worth_label(v.ts.worth) }}</li>{% endfor %}</ul></div>{% endif %}
+  {% if t.notes %}<div class="notes"><ul>{% for n in t.notes %}<li>{{ n }}</li>{% endfor %}</ul></div>{% endif %}
+  <div class="rowfoot">
+    {{ m.confidence(t.confidence) }} {{ m.validated(t.validated_through) }} {{ m.evidence(t.evidence) }}
     {{ m.stale_badge(row.stale) }}
-  </td></tr>
-  {% endif %}
-  <tr class="meta-row"><td colspan="4"><p class="meta">{{ m.confidence(t.confidence) }} {{ m.validated(t.validated_through) }} {{ m.evidence(t.evidence) }}</p></td></tr>
-  </tbody>
-  {% endfor %}
-</table>
+  </div>
+</article>
+{% endfor %}
 {% endblock %}

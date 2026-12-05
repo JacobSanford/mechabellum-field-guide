@@ -15,6 +15,19 @@ needs a source.
 5. Set `validated_through` to the live patch you checked against.
 6. Run `just check` and `just build`, then look at the result in `site/`.
 
+## Adding a tech priority
+
+1. Open `data/techs/<unit>.yaml`. Every unit the guide recommends needs one; `just check`
+   lists the missing ones.
+2. Set `tier` (core, strong, situational, niche, trap or unranked) from an expert guide or the
+   wiki's strategy text. A `situational` tech needs `take_when`.
+3. Set `order` (1 to 3) only when a source gives a buy order. With no order, the sheets show
+   the core techs, and with neither they tell the player to buy by the conditions.
+4. To change the first techs for one plan or threat, add an `upgrades` map to that record in
+   `data/intents.yaml` or `data/threat-classes.yaml`.
+5. A tech synergy goes in `data/tech-synergies.yaml` with two verdicts: `works` (does the
+   interaction happen in the game) and `worth` (does it pay for its supply).
+
 ## Recording a patch
 
 Follow "When a patch lands" in the README. A patch file records what changed. People review and

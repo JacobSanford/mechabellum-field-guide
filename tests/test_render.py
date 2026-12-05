@@ -1,7 +1,7 @@
 import json
 
 from mfg.load import load
-from mfg.render import PAGES, render
+from mfg.render import PAGES, PRINT_PAGES, render
 
 
 def test_render_writes_every_page(data, tmp_path):
@@ -31,3 +31,56 @@ def test_footer_credits_sources(data, tmp_path):
     for page in PAGES:
         html = (tmp_path / "site" / page).read_text(encoding="utf-8")
         assert "wiki.gg" in html and "MechaMonarch" in html
+
+
+def test_print_sheets_number_every_claim(data, tmp_path):
+    ds = load(data)
+    render(ds, tmp_path / "site")
+    for page in PRINT_PAGES:
+        assert (tmp_path / "site" / page).exists()
+    html = (tmp_path / "site" / "print" / "unit-counters.html").read_text(encoding="utf-8")
+    assert html.count('class="entry answer"') == len(ds.matchups)
+    for n in range(1, len(ds.matchups) + 1):
+        assert f'id="n{n}"' in html
+        assert f'<span class="num">{n}</span>' in html
+
+
+def _page(tmp_path, page):
+    return (tmp_path / "site" / page).read_text(encoding="utf-8")
+
+
+def test_heavy_single_target_buys_melting_point_range_first(data, tmp_path):
+    render(load(data), tmp_path / "site")
+    for page in ("intents.html", "print/intents.html"):
+        html = _page(tmp_path, page)
+        plan = html[html.index("heavy-single-target") :]
+        mp = plan.index("Range Enhancement")
+        assert mp < plan.index("Energy Absorption")
+
+
+def test_every_answer_has_an_upgrade_line(data, tmp_path):
+    ds = load(data)
+    render(ds, tmp_path / "site")
+    html = _page(tmp_path, "threats.html")
+    answers = sum(len(t["candidates"]) for t in ds.threats)
+    assert html.count('class="upgrade') >= answers
+
+
+def test_every_tech_synergy_renders(data, tmp_path):
+    ds = load(data)
+    render(ds, tmp_path / "site")
+    for page in ("upgrades.html", "print/upgrades.html"):
+        html = _page(tmp_path, page)
+        for ts in ds.tech_synergies:
+            assert ts["title"] in html, (page, ts["id"])
+
+
+def test_sprite_has_every_glyph_in_use(data, tmp_path):
+    ds = load(data)
+    render(ds, tmp_path / "site")
+    html = _page(tmp_path, "upgrades.html")
+    for techset in ds.techsets:
+        for t in techset["techs"]:
+            assert f'id="ti-g-{t["icon"]["glyph"]}"' in html
+            if "badge" in t["icon"]:
+                assert f'id="ti-b-{t["icon"]["badge"]}"' in html

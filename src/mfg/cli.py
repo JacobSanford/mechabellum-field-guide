@@ -52,7 +52,7 @@ def cmd_pdf(args) -> int:
 
 
 def cmd_stale(args) -> int:
-    from .staleness import stale_report
+    from .staleness import record_id, stale_report
 
     ds = _load_valid(args.data)
     report = stale_report(ds)
@@ -61,7 +61,7 @@ def cmd_stale(args) -> int:
         return 0
     for kind, record, hits in report:
         checked = record.get("validated_through") or record.get("checked_patch")
-        print(f"{kind} {record['id']} (validated through {checked})")
+        print(f"{kind} {record_id(record)} (validated through {checked})")
         for h in hits:
             tech = f" [{h.tech}]" if h.tech else ""
             print(f"    {h.patch}: {h.unit}{tech}: {h.summary}")

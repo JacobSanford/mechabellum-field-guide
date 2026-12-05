@@ -1,0 +1,27 @@
+{% extends "print/base.html.j2" %}
+{% import "print/macros.html.j2" as p with context %}
+{% block title %}I'm losing to…{% endblock %}
+{% block heading %}I'm losing to…{% endblock %}
+{% block how %}Find what the enemy army is doing to you, then read across. The units listed are starting points; the conditions decide which one fits your board. The techs after a unit are the ones to buy first on it. The twelve units charted on the Unit counters sheet have full entries there; the others are listed here only.{% endblock %}
+{% block content %}
+<table class="ledger threats">
+  <thead><tr><th scope="col">Threat</th><th scope="col">First answers and their first techs</th><th scope="col">You also need</th><th scope="col">Typical way it fails</th></tr></thead>
+  {% for row in threats %}{% set t = row.threat %}
+  <tbody>
+    <tr class="main">
+      <th scope="row"><span class="t">{{ t.title }}</span><span class="looks">{{ t.looks_like }}</span></th>
+      <td class="answers">{% for id in t.candidates %}<p class="ans"><b>{{ unit_name(id) }}</b> {{ p.upgrade(id, t.upgrades, label=false) }}</p>{% endfor %}</td>
+      <td>{{ t.complement }}</td>
+      <td>{{ t.failure_mode }}</td>
+    </tr>
+    <tr class="sub"><td></td><td colspan="3">
+      {% set syn = synergies_for(t.candidates) %}
+      {% if syn %}<p class="syn-line"><b>Tech synergies</b> {% for v in syn %}{{ v.ts.title }} (works: {{ v.ts.works }}; worth it: {{ p.worth_word(v.ts.worth) | lower }}){% if not loop.last %}; {% endif %}{% endfor %}. Details on the Upgrades sheet.</p>{% endif %}
+      {% if t.notes %}<ul class="notes">{% for n in t.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+      {{ p.review(row.stale) }}
+      <p class="status">{{ p.status(t.confidence, t.validated_through) }} · {{ p.sources_line(t.evidence) }}</p>
+    </td></tr>
+  </tbody>
+  {% endfor %}
+</table>
+{% endblock %}

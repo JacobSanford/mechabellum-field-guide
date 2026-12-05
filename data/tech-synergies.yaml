@@ -1,0 +1,296 @@
+# Tech chains and cross-unit tech combinations, checked 2026-12-05. See docs/evidence-policy.md.
+# works: is the interaction stated in game text (wiki tech cards, official notes)?
+#   confirmed = stated there; reported = stated only by players or implied by guides; unverified.
+# worth: does it pay for its supply, from the strategy text of the cited guides.
+# For maintainers: the research notes behind these records, including the claims of the
+# two research reports that did not survive checking, are in docs/research/tech-research-2026-12.md.
+
+- id: vulcan-best-partner
+  kind: chain
+  title: Best Partner adds a Marksman to every Vulcan
+  steps: [vulcan/best-partner]
+  why: >-
+    Each Vulcan summons one Marksman of its own rank when the fight starts. The Marksman kills the
+    medium and large targets that stall the Vulcan, without using a deployment slot. Game River raised
+    its price in 1.11.0.2 because Vulcan with Marksman had become one of the most popular combinations
+    and the tech too strong.
+  works: confirmed
+  worth: strong
+  take_when:
+    - You field several Vulcans and need damage against big targets behind them.
+    - The enemy pushes with Wraiths and your Marksmen can hit air.
+  skip_when:
+    - You have only one low-rank Vulcan.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: mm-vulcan, checked: 2026-12-05}
+    - {source: steam-patch-1-11-0-2, checked: 2026-12-05}
+
+- id: vulcan-marksman-fang
+  kind: chain
+  title: Vulcan to Marksman to Fang
+  steps: [vulcan/best-partner, marksman/shooting-squad]
+  carries: [fang/portable-shield]
+  why: >-
+    With Shooting Squad, each Marksman summons four Fangs of its rank, and players report that the
+    Marksman from Best Partner does so too. Fang techs such as Portable Shield then apply to those Fangs.
+    The value comes from multiplying techs across units you already own; buying three tech families to
+    build the chain costs more than it returns.
+  works: reported
+  worth: overpriced-from-scratch
+  take_when:
+    - You already field many Vulcans or Marksmen of good rank.
+    - You need extra chaff and have no deployment slots left.
+  skip_when:
+    - You would buy Best Partner, Shooting Squad and a Fang tech from nothing.
+    - You have only one or two Marksmen.
+  confidence: low
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: wikigg-marksman, checked: 2026-12-05}
+    - {source: mm-marksman, checked: 2026-12-05}
+    - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+    - {source: steam-guide-mechanics-faq, checked: 2026-12-05}
+
+- id: fortress-fang-production
+  kind: chain
+  title: Fortress Fang Production feeds your Fang techs
+  steps: [fortress/fang-production]
+  carries: [fang/portable-shield, fang/ignite]
+  why: >-
+    Fang Production makes squads of Fangs three times per fight. Surrey's Fortress and Fang builds pair
+    it with Fang techs, the shield above all, so the produced Fangs screen the Fortress. Neither the wiki
+    nor the guides give the rank of the produced Fangs; players report rank 1.
+  works: reported
+  worth: situational
+  take_when:
+    - Fangs are already part of your army and you own Fang techs.
+    - The enemy has Melting Points, Scorpions or other giant killers aimed at your Fortress.
+  skip_when:
+    - You would buy Fortress and Fang techs only to make the chain; more Fangs may cost less.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-fortress, checked: 2026-12-05}
+    - {source: mm-fortress, checked: 2026-12-05}
+    - {source: mm-fang, checked: 2026-12-05}
+    - {source: steam-guide-mechanics-faq, checked: 2026-12-05}
+
+- id: steel-ball-mechanical-division
+  kind: chain
+  title: Steel Balls leave Crawlers behind
+  steps: [steel-ball/mechanical-division]
+  carries: [crawler/replicate]
+  why: >-
+    Each Steel Ball that dies leaves five rank-1 Crawlers. They arrive after the enemy's first chaff
+    clear is spent and pull fire off your surviving units. Crawler techs you own are reported to apply
+    to them.
+  works: confirmed
+  worth: situational
+  take_when:
+    - You field several Steel Balls, or produce them from a War Factory.
+    - The enemy lacks splash damage to clear late Crawlers.
+  skip_when:
+    - The enemy has Vulcans, Fire Badgers or other area damage waiting for the Crawlers.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-steel-ball, checked: 2026-12-05}
+    - {source: mm-steel-ball, checked: 2026-12-05}
+
+- id: melting-point-crawler-production
+  kind: chain
+  title: Melting Point Crawler Production
+  steps: [melting-point/crawler-production]
+  carries: [crawler/replicate]
+  why: >-
+    Crawler Production releases packs of Crawlers during the fight to draw fire away from the beam.
+    Surrey treats it as late-game protection when you own several Melting Points. Whether your Crawler
+    techs apply to these Crawlers is reported by players only.
+  works: reported
+  worth: situational
+  take_when:
+    - Late game, with several Melting Points that enemy damage keeps reaching.
+  skip_when:
+    - You have one Melting Point; Range and Energy Absorption do more for it.
+  confidence: low
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}
+    - {source: steam-guide-mechanics-faq, checked: 2026-12-05}
+
+- id: abyss-dark-companion
+  kind: chain
+  title: Dark Companion adds a Wraith to every Abyss
+  steps: [abyss/dark-companion]
+  why: >-
+    Each Abyss summons one Wraith of its own rank when the fight starts. The Wraith clears the small
+    units the Abyss handles badly; the wiki calls Abyss the obvious Wraith partner for this reason.
+  works: confirmed
+  worth: strong
+  take_when:
+    - The Abyss is your main damage and you lack chaff clear.
+  skip_when:
+    - The enemy has anti-air that kills the summoned Wraith quickly.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-abyss, checked: 2026-12-05}
+    - {source: wikigg-wraith, checked: 2026-12-05}
+    - {source: steam-patch-1-11-1-2, checked: 2026-12-05}
+
+- id: overlord-mothership-wasps
+  kind: chain
+  title: Overlord Mothership releases Wasps
+  steps: [overlord/mothership]
+  why: >-
+    Each Overlord releases five Wasps every 32 seconds, three times, as bodies that draw single-target
+    fire. The wiki gives no rank for them; a player reports rank 1, and no page says whether Wasp techs
+    apply.
+  works: confirmed
+  worth: situational
+  take_when:
+    - Melting Points, Phoenixes or Marksmen threaten your Overlords.
+  skip_when:
+    - The enemy already has Mustangs or other anti-air that clears Wasps.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-overlord, checked: 2026-12-05}
+    - {source: mm-overlord, checked: 2026-12-05}
+    - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+
+- id: war-factory-steel-ball-crawlers
+  kind: chain
+  title: War Factory Steel Balls with Mechanical Division
+  steps: [war-factory/steel-ball-production, steel-ball/mechanical-division]
+  why: >-
+    The factory adds a Steel Ball every 9.7 seconds, up to ten. With Mechanical Division each one that
+    dies leaves five rank-1 Crawlers, a steady stream of tanks and chaff. MechaMonarch recommends the
+    pairing; no game text states that factory-made Balls drop Crawlers.
+  works: reported
+  worth: situational
+  take_when:
+    - You already own Mechanical Division and a War Factory.
+  skip_when:
+    - You would buy the factory production and the Steel Ball tech from nothing.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-war-factory, checked: 2026-12-05}
+    - {source: wikigg-steel-ball, checked: 2026-12-05}
+    - {source: mm-war-factory, checked: 2026-12-05}
+    - {source: mm-steel-ball, checked: 2026-12-05}
+
+- id: war-factory-production
+  kind: chain
+  title: War Factory production lines
+  steps: [war-factory/sledgehammer-production]
+  partners: [phoenix, steel-ball]
+  why: >-
+    A War Factory can produce Sledgehammers, Steel Balls or Phoenixes during the fight, and the produced
+    units use the techs you own for their type. MechaMonarch and players report that they spawn at the
+    factory's rank. Game River cut production in 1.11.0.1 because production factories were too strong.
+  works: confirmed
+  worth: situational
+  take_when:
+    - You are already committed to War Factories and want bodies or anti-air that keep coming.
+  skip_when:
+    - You would build a production factory from scratch; the economy you give up gets punished.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-war-factory, checked: 2026-12-05}
+    - {source: mm-war-factory, checked: 2026-12-05}
+    - {source: steam-patch-1-11-0-1, checked: 2026-12-05}
+    - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+
+- id: sticky-oil-fire
+  kind: combo
+  title: Sticky Oil and fire
+  techs: [vulcan/sticky-oil-bomb, vulcan/incendiary-bomb]
+  partners: [fire-badger]
+  why: >-
+    Oil slows enemies, and any fire attack or burning ground turns connected oil into burning ground.
+    Vulcan and Fire Badger attacks count as fire, so a Vulcan lights its own oil; Incendiary Bomb adds
+    more fire at range.
+  works: confirmed
+  worth: unrated
+  take_when:
+    - Enemy ground units have to cross the oiled ground to reach you.
+  skip_when:
+    - Your own chaff must cross the same ground; the fire burns it too.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-status-effects, checked: 2026-12-05}
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: wikigg-fire-badger, checked: 2026-12-05}
+
+- id: wraith-degeneration-amplifier
+  kind: combo
+  title: Degeneration Beam makes the whole army hit harder
+  techs: [wraith/degeneration-beam]
+  why: >-
+    Enemies within 120 m of the Wraith move slower, deal 20% less damage and take 30% more damage from
+    every attack, so all your units hit them harder. Photon coating makes units immune.
+  works: confirmed
+  worth: strong
+  take_when:
+    - Both armies fight at close range near the middle.
+    - Several of your damage dealers can reach units inside the aura.
+  skip_when:
+    - The enemy has photon coating, such as Overlord Photon Emission.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-wraith, checked: 2026-12-05}
+    - {source: wikigg-status-effects, checked: 2026-12-05}
+    - {source: mm-wraith, checked: 2026-12-05}
+
+- id: overlord-photon-shield
+  kind: combo
+  title: Photon Emission protects the units around an Overlord
+  techs: [overlord/photon-emission]
+  why: >-
+    At the start of the fight, allies within 100 m, air and ground, get photon coating for 20 seconds:
+    30% less damage taken and immunity to EMP, Ignite, Acid and Degeneration Beam. The Overlord itself is
+    not covered, and the coating lands after a short delay.
+  works: confirmed
+  worth: situational
+  take_when:
+    - Your army depends on techs the enemy would switch off with EMP.
+    - The enemy uses Degeneration Beam, Acid or Ignite.
+  skip_when:
+    - The enemy has no EMP, Ignite, Acid or Degeneration.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-overlord, checked: 2026-12-05}
+    - {source: wikigg-photon-coating, checked: 2026-12-05}
+    - {source: mm-overlord, checked: 2026-12-05}
+    - {source: steam-patch-1-10-2, checked: 2026-12-05}
+
+- id: vortex-power-station
+  kind: combo
+  title: Mobile Power Station boosts nearby ground units
+  techs: [vortex/mobile-power-station]
+  why: >-
+    Ground allies within 100 m of the Vortex deal 30% more damage; several Vortexes do not stack the
+    bonus. The wiki tech card still shows 20%, the value before patch 1.11.1.
+  works: confirmed
+  worth: unrated
+  take_when:
+    - Your main ground damage stands within 100 m of a Vortex that survives.
+  skip_when:
+    - Your damage comes from air units, which get no bonus.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vortex, checked: 2026-12-05}
+    - {source: wikigg-status-effects, checked: 2026-12-05}
+    - {source: steam-patch-1-11-1, checked: 2026-12-05}

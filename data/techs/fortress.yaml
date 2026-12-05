@@ -1,0 +1,110 @@
+unit: fortress
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-fortress, checked: 2026-12-05}
+  - {source: mm-fortress, checked: 2026-12-05}
+techs:
+  - id: barrier
+    name: Barrier
+    effect: Shield dome protects allies inside; shield HP grows with rank.
+    icon: {glyph: barrier}
+    tier: strong
+    take_when:
+      - Fragile light units such as Fangs, Mustangs or Hounds stand under the Fortress.
+      - The enemy uses fire, acid or battlefield abilities.
+    skip_when:
+      - Nothing fragile stands near the Fortress and the enemy has no area damage.
+    confidence: high
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    icon: {glyph: range}
+    tier: situational
+    take_when:
+      - The Fortress runs Launcher Overload.
+      - Enemy Melting Points threaten it from range.
+    skip_when:
+      - The Fortress is your front-line tank or barrier carrier.
+    confidence: low
+  - id: anti-air-barrage
+    name: Anti-Air Barrage
+    effect: Every 10 s fires 16 missiles that hit air units only.
+    advice: The most important Fortress tech against Phoenix or Wasp armies.
+    icon: {glyph: anti-air}
+    tier: situational
+    take_when:
+      - The enemy has several air units or air techs, such as Phoenix or Wasp armies.
+    skip_when:
+      - The enemy has no meaningful air.
+    confidence: high
+  - id: fang-production
+    name: Fang Production
+    effect: Produces eight Fangs every 36 s, three times per fight.
+    icon: {glyph: summon, badge: production}
+    summons: {unit: fang, rank: unstated}
+    tier: strong
+    take_when:
+      - Late game, to shield the Fortress from Melting Points, Scorpions or other heavy single-target damage.
+    skip_when:
+      - The enemy has strong chaff clear such as fire or Mustangs.
+    confidence: high
+    evidence:
+      - {source: wikigg-fortress, checked: 2026-12-05}
+      - {source: mm-fortress, checked: 2026-12-05}
+      - {source: steam-thread-spawning-rules, checked: 2026-12-05}
+      - {source: steam-guide-mechanics-faq, checked: 2026-12-05}
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval; -20 range.
+    icon: {glyph: overload}
+    tier: strong
+    take_when:
+      - The Fortress fights on the front line and must clear chaff and medium units.
+    skip_when:
+      - The Fortress needs every metre of range to stay safe.
+    confidence: high
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: +5 range and +25% attack per rank.
+    icon: {glyph: reticle, badge: elite}
+    tier: situational
+    take_when:
+      - You have a high-rank Fortress you can keep alive.
+    skip_when:
+      - Your Fortresses are low rank.
+    confidence: medium
+  - id: doubleshot
+    name: Doubleshot
+    effect: Two shells per attack; reload 12% slower.
+    icon: {glyph: doubleshot}
+    tier: niche
+    skip_when:
+      - The Fortress also has to clear chaff.
+    confidence: low
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +50% HP and blocks 60 damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: niche
+    take_when:
+      - Early, to push Fortresses into chaff and force an enemy Melting Point.
+    confidence: medium
+  - id: rocket-punch
+    name: Rocket Punch
+    effect: At 85% and 55% HP, launches a long-range punch with area damage.
+    icon: {glyph: punch}
+    tier: situational
+    take_when:
+      - The enemy relies on Replicate Crawlers.
+      - The enemy commits to air and you need to clear its ground units.
+    skip_when:
+      - You need reliable damage; MechaMonarch reports the punch sometimes fails to fire.
+    confidence: medium
+  - id: solid-shot
+    name: Solid Shot
+    effect: +60 range, attacks 0.7 s slower, slightly smaller splash.
+    icon: {glyph: solid-shot}
+    tier: unranked
+    confidence: medium
+    evidence:
+      - {source: wikigg-fortress, checked: 2026-12-05}

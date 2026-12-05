@@ -1,0 +1,82 @@
+unit: vulcan
+trap: Buying Range Enhancement before anything on the board can handle the giants and barriers it will lock onto.
+validated_through: "2.1.0.3"
+evidence:
+  - {source: wikigg-vulcan, checked: 2026-12-05}
+  - {source: mm-vulcan, checked: 2026-12-05}
+techs:
+  - id: ignite
+    name: Ignite
+    effect: Attacks set the target on fire, draining HP and blocking healing.
+    icon: {glyph: fire}
+    tier: niche
+    take_when:
+      - The enemy relies on a War Factory.
+    skip_when:
+      - The Vulcan is only there to clear light units.
+    confidence: medium
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    advice: Risky; a long-range Vulcan can lock onto barriers and giants and spend the fight firing at them.
+    icon: {glyph: range}
+    tier: situational
+    take_when:
+      - A ranged Melting Point or other giant killer already handles enemy giants and barriers.
+    skip_when:
+      - The enemy fields barriers or giants that a long-range Vulcan would lock onto first.
+    confidence: low
+  - id: incendiary-bomb
+    name: Incendiary Bomb
+    effect: Every 16 s, fire bombs ignite the ground under enemies 40-180 m away.
+    advice: Use it against Mustangs and other units that stay out of flame range.
+    icon: {glyph: fire-bomb}
+    tier: strong
+    take_when:
+      - The enemy has committed heavily to ground chaff or Mustangs.
+    skip_when:
+      - The enemy army is mostly air.
+    confidence: medium
+  - id: scorching-fire
+    name: Scorching Fire
+    effect: +85% attack.
+    icon: {glyph: fire-up}
+    tier: situational
+    take_when:
+      - The enemy fields medium units such as Sledgehammers or Steel Balls.
+      - Enemy Crawlers are levelled or armoured.
+    skip_when:
+      - The Vulcan only faces unlevelled light units it already clears.
+    confidence: medium
+  - id: best-partner
+    name: Best Partner
+    effect: Summons one Marksman of the same rank at the start of each fight.
+    icon: {glyph: summon}
+    summons: {unit: marksman, rank: same}
+    tier: strong
+    take_when:
+      - You field several Vulcans and want anti-heavy damage behind them.
+      - The enemy pushes with Wraiths and your Marksmen have Aerial Specialization.
+    skip_when:
+      - You have only one low-rank Vulcan.
+    confidence: high
+  - id: sticky-oil-bomb
+    name: Sticky Oil Bomb
+    effect: Every 16 s, slowing oil bombs up to 180 m; fire ignites them.
+    icon: {glyph: oil}
+    tier: niche
+    take_when:
+      - Incendiary Bomb or other fire is already on the board to ignite the oil.
+    skip_when:
+      - You have no fire source to light the oil.
+    confidence: medium
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +50% HP and blocks 60 damage per hit, more per rank.
+    icon: {glyph: armor}
+    tier: situational
+    take_when:
+      - In long games where the Vulcans are your front line and take many small hits.
+    skip_when:
+      - The enemy army is only light units.
+    confidence: medium
