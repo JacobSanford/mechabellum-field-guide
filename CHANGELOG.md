@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.1.0.3-r3 (2026-12-05)
+
+- A recommended unit's name opens its Upgrades entry; enemy units still open their counters.
+- Tech names outside the Upgrades page link to it and show what the tech does on hover.
+- Home lists four ways in, with an Upgrades door and a key for tiers, Works and Worth it.
+- Search on the Upgrades page; "/" focuses the search box on Upgrades and Unit counters.
+- Unit counters says so when a unit has no counter entry, and points to "I'm losing to…".
+- Works badges read "Confirmed by the game" and "Reported by players and guides".
+
 ## v2.1.0.3-r2 (2026-12-05)
 
 - Upgrades sheet: buy order, strong picks, conditional techs and beginner traps for 20 units,
