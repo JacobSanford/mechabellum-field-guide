@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.1.0.3-r4 (2026-12-05)
+
+- Screen readers hear search results and the chosen enemy on Unit counters and Upgrades.
+- Arrows carry hidden words for screen readers: "then", "with" and "makes".
+- Enemy headings read as two words; Upgrades headings hold only the unit name, with a
+  "What beats …" link beside them.
+- Tech chips link to the unit's Upgrades entry.
+- Dark-mode Strong band text meets 4.5:1 contrast; the Sources table scrolls on its own at
+  320px; small controls are at least 24px tall.
+
 ## v2.1.0.3-r3 (2026-12-05)
 
 - A recommended unit's name opens its Upgrades entry; enemy units still open their counters.
