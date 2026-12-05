@@ -1,0 +1,53 @@
+id: wasp
+name: Wasp
+weight: light
+movement: air
+targets: {ground: true, air: true}
+squad_size: 12
+range: 50
+summary: >-
+  Fast light aircraft in squads of twelve. Good for early harassment and as air chaff that
+  ground-only units cannot touch.
+roles: [air, harassment, air-chaff]
+strengths:
+  - Ground-only units such as Hacker and Vulcan cannot shoot it.
+  - Absorbs shots meant for Phoenix and other valuable units.
+weaknesses:
+  - Mustang fire and Fortress Anti-Air Barrage shred it.
+  - Short range.
+techs:
+  - id: energy-shield
+    name: Energy Shield
+    effect: Shield equal to its HP that blocks at least one hit.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: jump-drive
+    name: Jump Drive
+    effect: More speed, and free repositioning in every deployment phase.
+    advice: Usually the first tech.
+  - id: ground-specialization
+    name: Ground Specialization
+    effect: +200% attack against ground units.
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: More range and attack per rank.
+  - id: ignite
+    name: Ignite
+    effect: Hits may set the target on fire.
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it.
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Adds splash at the cost of attack.
+  - id: armor-piercing-bullets
+    name: Armor-Piercing Bullets
+    effect: +50% attack.
+  - id: aerial-specialization
+    name: Aerial Specialization
+    effect: Large attack and range bonus against air.
+evidence:
+  - {source: wikigg-wasp, checked: 2026-12-05}
+  - {source: mm-wasp, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

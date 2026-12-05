@@ -1,0 +1,61 @@
+- id: vulcan-vs-crawler
+  subject: vulcan
+  object: crawler
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: Area fire hits a whole Crawler pack at once, and each Crawler has little HP.
+  favorable_when:
+    - The Crawlers come down one lane in a tight group.
+    - A Fang or other bait in front of the Vulcan pulls the Crawlers into its fire.
+  weaker_when:
+    - Crawlers arrive from several sides or are held back and sent in late.
+    - A tanky unit in front of the Crawlers draws the Vulcan's fire first.
+  avoid: Feeding more light chaff into the Vulcan's firing lane.
+  techs:
+    object: [crawler/subterranean-blitz, crawler/loose-formation]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: mm-crawler, checked: 2026-12-05}
+- id: vulcan-vs-fang
+  subject: vulcan
+  object: fang
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: Fangs stand in tight groups with low HP per body, which is what area fire punishes.
+  favorable_when:
+    - The Fangs are grouped in front of their own army.
+  weaker_when:
+    - The Fangs sit beyond the Vulcan's reach and other units screen the approach.
+  techs:
+    object: [fang/portable-shield]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: mm-vulcan, checked: 2026-12-05}
+    - {source: mm-fang, checked: 2026-12-05}
+- id: vulcan-vs-mustang
+  subject: vulcan
+  object: mustang
+  relation: favorable
+  grade: moderate
+  durability: patch-sensitive
+  why: Mustangs are light bodies; once fire reaches them they melt.
+  favorable_when:
+    - The Vulcan has Incendiary Bomb to reach Mustangs that kite outside flame range.
+  weaker_when:
+    - Mustangs with Range Enhancement stay spread out and keep their distance.
+  techs:
+    subject: [vulcan/incendiary-bomb]
+    object: [mustang/range-enhancement]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: mm-vulcan, checked: 2026-12-05}
+    - {source: mm-mustang, checked: 2026-12-05}

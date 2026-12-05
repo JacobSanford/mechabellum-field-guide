@@ -1,0 +1,19 @@
+- id: phoenix-vs-vulcan
+  subject: phoenix
+  object: vulcan
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: A Vulcan cannot target air, so Phoenixes shoot it freely.
+  favorable_when:
+    - The Vulcan's side lacks anti-air near it.
+  weaker_when:
+    - The Vulcan has Best Partner, whose Marksman shoots air.
+  techs:
+    object: [vulcan/best-partner]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: mm-phoenix, checked: 2026-12-05}

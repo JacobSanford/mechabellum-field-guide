@@ -1,0 +1,44 @@
+id: melting-point
+name: Melting Point
+weight: giant
+movement: ground
+targets: {ground: true, air: true}
+squad_size: 1
+range: 115
+summary: >-
+  Giant beam that ramps up the longer it stays on one target. Built to kill other giants, and
+  weak whenever something keeps breaking its lock.
+roles: [anti-giant, single-target, ramping-beam]
+strengths:
+  - Ramping beam melts high-HP units such as Fortress and Vulcan.
+  - Hits air as well as ground.
+weaknesses:
+  - Many small bodies or hacked units keep resetting the beam.
+  - Giants it would beat can win if they lock on first, especially in the mirror and against Overlord.
+techs:
+  - id: energy-absorption
+    name: Energy Absorption
+    effect: More HP, and damage dealt heals the Melting Point.
+    advice: Best against Fortress; EMP shuts it down.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+    advice: Usually the first tech, so the beam connects from the back line.
+  - id: energy-diffraction
+    name: Energy Diffraction
+    effect: Splits into five weaker rays at shorter range.
+    advice: Fine against medium units and Crawler masses; poor against giants and EMP.
+  - id: electromagnetic-barrage
+    name: Electromagnetic Barrage
+    effect: Fires a volley of EMP shots that damage shields, slow units and disable their techs.
+  - id: crawler-production
+    name: Crawler Production
+    effect: Produces packs of Crawlers several times per fight.
+    advice: Late-game protection for the beam.
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +50% HP and blocks a fixed amount of damage per hit.
+evidence:
+  - {source: wikigg-melting-point, checked: 2026-12-05}
+  - {source: mm-melting-point, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

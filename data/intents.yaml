@@ -1,0 +1,86 @@
+- id: swarm
+  title: I want to swarm and overwhelm targeting
+  core: [crawler, fang]
+  partners: [steel-ball]
+  summary: >-
+    Flood the board with cheap bodies so slow single-target units waste their shots. Crawler is
+    the fast option; Fang is slower but ranged, hits air, and can take a shield.
+  works_when:
+    - The enemy relies on slow, heavy single-target damage such as Marksman, Melting Point or Steel Ball.
+    - Crawlers arrive from several angles or late in the fight.
+    - A tough unit in front draws area fire away from the swarm.
+  breaks_when:
+    - The enemy has area damage such as Vulcan, Arclight, Fire Badger or Wraith.
+    - Stormcaller splash catches grouped Fangs.
+  tech_directions: [crawler/replicate, crawler/subterranean-blitz, fang/portable-shield]
+  patch_note: >-
+    Update 2.1 cut Subterranean Blitz damage reduction from 40% to 35% and made Replicate
+    cheaper (250 to 200).
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: mm-crawler, checked: 2026-12-05}
+    - {source: mm-fang, checked: 2026-12-05}
+- id: heavy-single-target
+  title: I want heavy single-target damage
+  core: [melting-point]
+  partners: [vulcan, crawler]
+  summary: >-
+    Melting Point is the clearest example: a beam that ramps the longer it stays on one big
+    target. Everything about playing it is protecting that lock.
+  works_when:
+    - Your chaff clear removes the small units in front of the enemy giant.
+    - Range Enhancement lets the beam connect from the back line.
+  breaks_when:
+    - Crawlers, hacked units or Steel Balls keep breaking the beam.
+    - The enemy giant locks onto your Melting Point first.
+    - EMP removes Energy Absorption and range.
+  tech_directions:
+    - melting-point/range-enhancement
+    - melting-point/energy-absorption
+    - melting-point/electromagnetic-barrage
+    - melting-point/crawler-production
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}
+- id: punish-swarm
+  title: I want to punish a swarm
+  core: [vulcan]
+  partners: [marksman, phoenix, melting-point]
+  summary: >-
+    Vulcan is the clearest giant-sized answer to grouped light units. Pair it with something
+    that kills big targets, because the Vulcan does not.
+  works_when:
+    - The enemy feeds chaff into one lane.
+    - A single-target partner handles the Fortress, Melting Point or other giant the enemy switches to.
+  breaks_when:
+    - The enemy pivots into giants or air, which the Vulcan cannot answer.
+    - Chaff arrives from several directions.
+  tech_directions: [vulcan/best-partner, vulcan/incendiary-bomb, vulcan/scorching-fire]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: mm-vulcan, checked: 2026-12-05}
+- id: air-pressure
+  title: I want mobile air pressure
+  core: [phoenix]
+  partners: [wasp]
+  summary: >-
+    Phoenix gives two long-range attackers per purchase and, with Jump Drive, moves to a new
+    spot every round. It works where the enemy has gaps in anti-air.
+  works_when:
+    - The enemy army is mostly ground-only units such as Vulcan or Hacker.
+    - Wasps in front absorb anti-air fire.
+  breaks_when:
+    - Marksman, Mustang or Fang answer early.
+    - A Fortress with Anti-Air Barrage appears, especially against three or more Phoenixes.
+  tech_directions: [phoenix/jump-drive, phoenix/charged-shot]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: mm-phoenix, checked: 2026-12-05}

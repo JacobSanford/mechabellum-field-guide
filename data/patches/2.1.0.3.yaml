@@ -1,0 +1,8 @@
+version: "2.1.0.3"
+title: Update 2.1.0.3
+released: 2026-12-03
+kind: maintenance
+source: steam-news
+steam_gid: "1851095567572064"
+summary: Network routing, corrupted-file detection and bug fixes. No balance changes.
+changes: []

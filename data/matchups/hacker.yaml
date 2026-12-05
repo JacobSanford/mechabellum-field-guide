@@ -1,0 +1,35 @@
+- id: hacker-vs-melting-point
+  subject: hacker
+  object: melting-point
+  relation: contextual
+  grade: moderate
+  durability: durable
+  why: Hacked units around the Melting Point keep it switching targets, which resets its beam.
+  favorable_when:
+    - There are enemy units near the Melting Point to hack.
+    - Your own heavy damage (for example a Fortress) uses the time the Hacker buys.
+  weaker_when:
+    - The enemy kills hacked units quickly with fast chaff clear.
+    - A Barrier protects the units around the Melting Point.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: mm-melting-point, checked: 2026-12-05}
+    - {source: mm-hacker, checked: 2026-12-05}
+- id: hacker-vs-steel-ball
+  subject: hacker
+  object: steel-ball
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: A hacked Steel Ball is a tough, ramping unit turned against its own side.
+  favorable_when:
+    - The Hacker is at least the same level as the Steel Balls.
+  weaker_when:
+    - The enemy screens the Steel Balls with chaff, which the Hacker handles poorly.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-hacker, checked: 2026-12-05}
+    - {source: wikigg-steel-ball, checked: 2026-12-05}
+    - {source: mm-hacker, checked: 2026-12-05}

@@ -1,0 +1,157 @@
+# Every source cited by the dataset. publisher groups sources for the two-publisher rule.
+- id: steam-news
+  title: Mechabellum announcements on Steam (Game River)
+  url: https://steamcommunity.com/app/669330/announcements/
+  type: official
+  publisher: game-river
+  licence: Official patch notes; cited for version, date and change facts only.
+- id: mm-counters
+  title: Mechabellum Counter List, MechaMonarch
+  url: https://mechamonarch.com/guide/mechabellum-counters/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-crawler
+  title: Crawler, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Crawler
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-crawler
+  title: Crawler unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/crawler/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-fang
+  title: Fang, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Fang
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-fang
+  title: Fang unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/fang/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-vulcan
+  title: Vulcan, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Vulcan
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-vulcan
+  title: Vulcan unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/vulcan/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-melting-point
+  title: Melting Point, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Melting_Point
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-melting-point
+  title: Melting Point unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/melting-point/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-phoenix
+  title: Phoenix, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Phoenix
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-phoenix
+  title: Phoenix unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/phoenix/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-mustang
+  title: Mustang, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Mustang
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-mustang
+  title: Mustang unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/mustang/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-stormcaller
+  title: Stormcaller, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Stormcaller
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-stormcaller
+  title: Stormcaller unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/stormcaller/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-hacker
+  title: Hacker, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Hacker
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-hacker
+  title: Hacker unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/hacker/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-fortress
+  title: Fortress, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Fortress
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-fortress
+  title: Fortress unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/fortress/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-wasp
+  title: Wasp, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Wasp
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-wasp
+  title: Wasp unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/wasp/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-steel-ball
+  title: Steel Ball, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Steel_Ball
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-steel-ball
+  title: Steel Ball unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/steel-ball/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.
+- id: wikigg-marksman
+  title: Marksman, Mechabellum Wiki (wiki.gg)
+  url: https://mechabellum.wiki.gg/wiki/Marksman
+  type: community-wiki
+  publisher: wikigg
+  licence: CC BY-SA 4.0; facts used, prose summarised in original words.
+- id: mm-marksman
+  title: Marksman unit guide by Surrey, MechaMonarch
+  url: https://mechamonarch.com/unit/marksman/
+  type: expert-guide
+  publisher: mechamonarch
+  licence: No licence stated; cited and paraphrased, never copied.

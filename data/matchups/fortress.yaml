@@ -1,0 +1,41 @@
+- id: fortress-vs-phoenix
+  subject: fortress
+  object: phoenix
+  relation: favorable
+  grade: strong
+  durability: patch-sensitive
+  why: Anti-Air Barrage fires guided missiles that pass over ground units and hit only air.
+  favorable_when:
+    - The Fortress has Anti-Air Barrage.
+    - The enemy has three or more Phoenixes, or teched them early.
+  weaker_when:
+    - Without Anti-Air Barrage a Fortress cannot attack air at all.
+    - Jump Drive Phoenixes move to the side of the board the barrage does not cover.
+  techs:
+    subject: [fortress/anti-air-barrage]
+    object: [phoenix/jump-drive]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: wikigg-fortress, checked: 2026-12-05}
+    - {source: mm-phoenix, checked: 2026-12-05}
+- id: fortress-vs-wasp
+  subject: fortress
+  object: wasp
+  relation: favorable
+  grade: strong
+  durability: patch-sensitive
+  why: Anti-Air Barrage splash tears through Wasp squads, which have low HP per body.
+  favorable_when:
+    - The Fortress has Anti-Air Barrage.
+  weaker_when:
+    - Without Anti-Air Barrage the Fortress cannot hit Wasps at all.
+  techs:
+    subject: [fortress/anti-air-barrage]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-wasp, checked: 2026-12-05}
+    - {source: wikigg-fortress, checked: 2026-12-05}
+    - {source: mm-fortress, checked: 2026-12-05}

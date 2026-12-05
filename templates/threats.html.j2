@@ -1,0 +1,27 @@
+{% extends "base.html.j2" %}
+{% import "macros.html.j2" as m with context %}
+{% block title %}I'm losing to…{% endblock %}
+{% block content %}
+<h1>I'm losing to…</h1>
+<p class="lede">Work out what property of the enemy army is beating you, then look at the kinds of answer. The units listed are starting points; the conditions decide which one fits your board.</p>
+<table class="threats">
+  <thead><tr><th scope="col">Threat</th><th scope="col">First answers to consider</th><th scope="col">You also need</th><th scope="col">Typical way it fails</th></tr></thead>
+  {% for row in threats %}{% set t = row.threat %}
+  <tbody class="threat">
+  <tr id="{{ t.id }}">
+    <th scope="row">{{ t.title }}<span class="looks">{{ t.looks_like }}</span></th>
+    <td>{{ m.unit_list(t.candidates) }}</td>
+    <td>{{ t.complement }}</td>
+    <td>{{ t.failure_mode }}</td>
+  </tr>
+  {% if t.notes or row.stale %}
+  <tr class="notes"><td colspan="4">
+    {% if t.notes %}<ul>{% for n in t.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+    {{ m.stale_badge(row.stale) }}
+  </td></tr>
+  {% endif %}
+  <tr class="meta-row"><td colspan="4"><p class="meta">{{ m.confidence(t.confidence) }} {{ m.validated(t.validated_through) }} {{ m.evidence(t.evidence) }}</p></td></tr>
+  </tbody>
+  {% endfor %}
+</table>
+{% endblock %}

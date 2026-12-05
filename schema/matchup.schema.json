@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "matchup.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "subject", "object", "relation", "grade", "durability", "why",
+                 "confidence", "validated_through", "evidence"],
+    "properties": {
+      "id": {"$ref": "defs.schema.json#/$defs/slug"},
+      "subject": {"$ref": "defs.schema.json#/$defs/slug"},
+      "object": {"$ref": "defs.schema.json#/$defs/slug"},
+      "relation": {"enum": ["favorable", "unfavorable", "even", "contextual"]},
+      "grade": {"enum": ["strong", "moderate", "weak"]},
+      "durability": {"enum": ["durable", "patch-sensitive"]},
+      "why": {"$ref": "defs.schema.json#/$defs/text"},
+      "favorable_when": {"$ref": "defs.schema.json#/$defs/texts"},
+      "weaker_when": {"$ref": "defs.schema.json#/$defs/texts"},
+      "unconditional": {"type": "boolean"},
+      "avoid": {"$ref": "defs.schema.json#/$defs/text"},
+      "techs": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "subject": {"type": "array", "items": {"$ref": "defs.schema.json#/$defs/techRef"}},
+          "object": {"type": "array", "items": {"$ref": "defs.schema.json#/$defs/techRef"}}
+        }
+      },
+      "cost_note": {"$ref": "defs.schema.json#/$defs/text"},
+      "confidence": {"$ref": "defs.schema.json#/$defs/confidence"},
+      "validated_through": {"$ref": "defs.schema.json#/$defs/version"},
+      "evidence": {"$ref": "defs.schema.json#/$defs/evidence"}
+    }
+  }
+}

@@ -1,0 +1,19 @@
+- id: fang-vs-phoenix
+  subject: fang
+  object: phoenix
+  relation: favorable
+  grade: moderate
+  durability: patch-sensitive
+  why: Fangs are cheap anti-air, and eighteen bodies take many Phoenix shots to clear.
+  favorable_when:
+    - Early rounds, before Phoenixes have levels and damage techs.
+  weaker_when:
+    - The Fangs took Grenade Launcher, which removes air targeting.
+  techs:
+    subject: [fang/grenade-launcher]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-fang, checked: 2026-12-05}
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: mm-phoenix, checked: 2026-12-05}

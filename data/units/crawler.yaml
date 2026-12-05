@@ -1,0 +1,43 @@
+id: crawler
+name: Crawler
+weight: light
+movement: ground
+targets: {ground: true, air: false}
+squad_size: 24
+range: 0
+summary: >-
+  Fast melee swarm with the most bodies of any unit. Its main job is soaking shots and pulling
+  enemy targeting away from your important units.
+roles: [chaff, distraction, melee]
+strengths:
+  - Very high speed lets it arrive late or from the back and still reach the fight.
+  - Many cheap bodies waste the shots of slow single-target units.
+weaknesses:
+  - Area damage and multi-target weapons clear it quickly.
+  - Cannot attack air units.
+techs:
+  - id: mechanical-rage
+    name: Mechanical Rage
+    effect: More move speed and a shorter attack interval.
+  - id: replicate
+    name: Replicate
+    effect: Enemies destroyed by Crawlers become extra Crawlers.
+    advice: Very strong, but buying it before the opponent's free-unit round invites a hard counter.
+  - id: subterranean-blitz
+    name: Subterranean Blitz
+    effect: Burrows when no enemy is within 50 m and takes 35% less damage while burrowed, then surfaces beside an enemy.
+  - id: acidic-explosion
+    name: Acidic Explosion
+    effect: Destroyed Crawlers leave an acid pool that drains HP and makes units inside take extra damage.
+    advice: Good against giants, but the timing is hard to get right.
+  - id: impact-drill
+    name: Impact Drill
+    effect: +125% attack.
+    advice: Wins Crawler-versus-Crawler fights.
+  - id: loose-formation
+    name: Loose Formation
+    effect: Crawlers lose 40% HP and spread out, which blunts area damage.
+evidence:
+  - {source: wikigg-crawler, checked: 2026-12-05}
+  - {source: mm-crawler, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

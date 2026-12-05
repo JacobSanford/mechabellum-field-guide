@@ -1,0 +1,8 @@
+project: Mechabellum Field Guide
+data_date: 2026-12-05
+live_patch: "2.1.0.3"
+balance_baseline: "2.1"
+next_announced: >-
+  Update 2.2 (Season 10) was announced on 2026-12-03 for the public test server the
+  following week. It is not live; nothing here reflects it.
+repo_url: https://github.com/JacobSanford/mechabellum-field-guide

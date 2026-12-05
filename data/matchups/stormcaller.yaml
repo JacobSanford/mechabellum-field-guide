@@ -1,0 +1,20 @@
+- id: stormcaller-vs-fang
+  subject: stormcaller
+  object: fang
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: Splash rockets from long range wipe grouped Fangs before they can fire back.
+  favorable_when:
+    - The Fangs stand grouped in front of a slow army.
+    - The Stormcallers have High-Explosive Ammo.
+  weaker_when:
+    - Missile interception covers the Fangs.
+  techs:
+    subject: [stormcaller/high-explosive-ammo]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-stormcaller, checked: 2026-12-05}
+    - {source: wikigg-fang, checked: 2026-12-05}
+    - {source: mm-stormcaller, checked: 2026-12-05}

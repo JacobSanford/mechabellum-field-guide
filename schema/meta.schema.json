@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meta.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project", "data_date", "live_patch", "balance_baseline"],
+  "properties": {
+    "project": {"type": "string"},
+    "data_date": {"$ref": "defs.schema.json#/$defs/date"},
+    "live_patch": {"$ref": "defs.schema.json#/$defs/version"},
+    "balance_baseline": {"$ref": "defs.schema.json#/$defs/version"},
+    "next_announced": {"type": "string"},
+    "repo_url": {"type": "string", "format": "uri"}
+  }
+}

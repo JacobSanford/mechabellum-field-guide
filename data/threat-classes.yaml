@@ -1,0 +1,73 @@
+- id: dense-light-swarm
+  title: Dense light swarm
+  looks_like: Many cheap bodies, such as Crawlers or Fangs, flooding one lane.
+  examples: [crawler, fang]
+  candidates: [vulcan, arclight, fire-badger, wraith, stormcaller]
+  complement: Something that damages heavy units, for when the enemy switches to giants.
+  failure_mode: The opponent pivots into giants or heavies that area damage barely scratches.
+  notes:
+    - Wraith's multi-target shots cannot be blocked by other units, so it clears Crawlers reliably.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: mm-crawler, checked: 2026-12-05}
+- id: giant-hp-sinks
+  title: One or a few giant HP sinks
+  looks_like: A Fortress, Vulcan or similar giant absorbing everything you throw at it.
+  examples: [fortress, vulcan]
+  candidates: [melting-point, steel-ball]
+  complement: Chaff clear, so your beams connect with the giant.
+  failure_mode: Your anti-giant unit gets distracted by chaff, or the giant locks onto it first.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}
+    - {source: mm-steel-ball, checked: 2026-12-05}
+- id: air-mass
+  title: Air mass
+  looks_like: Phoenixes or Wasps striking from range or jumping to an open flank.
+  examples: [phoenix, wasp]
+  candidates: [mustang, fang, marksman, fortress]
+  complement: A ground front line that holds while your anti-air works.
+  failure_mode: Jump Drive aircraft move to the side of the board your anti-air does not cover.
+  notes:
+    - A Fortress hits air only with the Anti-Air Barrage tech.
+    - Fang loses air targeting if it takes Grenade Launcher.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: wikigg-wasp, checked: 2026-12-05}
+    - {source: mm-phoenix, checked: 2026-12-05}
+- id: long-range-missiles
+  title: Long-range missile artillery
+  looks_like: Stormcaller salvos landing on your army from far behind the enemy line.
+  examples: [stormcaller]
+  candidates: [mustang, crawler, sledgehammer, war-factory]
+  complement: Chaff or a front line that soaks the salvos.
+  failure_mode: >-
+    Interception loses efficiency over a long round, and Launcher Overload or Heavy Missile
+    push rockets through.
+  notes:
+    - Roughly one Missile Interceptor Mustang squad per Stormcaller squad.
+    - Against a very large Stormcaller investment, War Factory interception is an option.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: mm-mustang, checked: 2026-12-05}
+    - {source: mm-stormcaller, checked: 2026-12-05}
+    - {source: wikigg-stormcaller, checked: 2026-12-05}
+- id: single-target-beams
+  title: High-value single-target beams
+  looks_like: Melting Point or Steel Ball beams ramping up on your best units.
+  examples: [melting-point, steel-ball]
+  candidates: [crawler, hacker, fang]
+  complement: Enough damage to punish the beam unit while it is distracted.
+  failure_mode: Your chaff is cleared too quickly, often by a Vulcan the enemy pairs with the beam.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}

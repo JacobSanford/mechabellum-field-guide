@@ -1,0 +1,51 @@
+{% extends "base.html.j2" %}
+{% import "macros.html.j2" as m with context %}
+{% block title %}Unit counters{% endblock %}
+{% block content %}
+<h1>Unit counters</h1>
+<p class="lede">Find the enemy unit. Each answer lists when it works, when it gets weaker, and the techs that change it.</p>
+<div class="filter screen-only">
+  <label for="unit-filter">Find a unit</label>
+  <input id="unit-filter" type="search" placeholder="e.g. Vulcan" autocomplete="off">
+</div>
+<nav class="jump screen-only">{% for e in enemies %}<a href="#{{ e.unit.id }}">{{ e.unit.name }}</a>{% endfor %}</nav>
+{% for e in enemies %}{% set u = e.unit %}
+<section class="enemy" id="{{ u.id }}" data-name="{{ u.name | lower }}">
+  <h2>Enemy: {{ u.name }}</h2>
+  <p class="facts">
+    <span>{{ u.weight }} {{ u.movement }} unit</span>
+    <span>{{ u.squad_size }} per squad</span>
+    <span>range {{ u.range if u.range else 'melee' }}</span>
+    <span>hits {% if u.targets.ground and u.targets.air %}ground and air{% elif u.targets.air %}air only{% else %}ground only{% endif %}</span>
+  </p>
+  <p class="summary">{{ u.summary }}</p>
+  {{ m.stale_badge(e.stale) }}
+  {% if e.answers %}
+  {% for row in e.answers %}{% set c = row.claim %}
+  <article class="answer rel-{{ c.relation }}">
+    <h3>{{ m.unit(row.answer) }} <span class="grade">{{ 'situational' if c.relation == 'contextual' else c.grade }}</span></h3>
+    <p class="why">{{ c.why }}</p>
+    <dl class="grid">
+      {% if c.favorable_when %}<dt>Works when</dt><dd><ul>{% for w in c.favorable_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>{% endif %}
+      {% if c.weaker_when %}<dt>Weaker when</dt><dd><ul>{% for w in c.weaker_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>{% endif %}
+      {% if c.avoid %}<dt>Avoid</dt><dd>{{ c.avoid }}</dd>{% endif %}
+      {% if c.cost_note %}<dt>Cost</dt><dd>{{ c.cost_note }}</dd>{% endif %}
+      {% if c.techs %}<dt>Techs</dt><dd>{{ m.techs(c.techs.subject | default([]) + c.techs.object | default([])) }}</dd>{% endif %}
+    </dl>
+    {{ m.stale_badge(row.stale) }}
+    <p class="meta">{{ m.confidence(c.confidence) }} {{ m.validated(c.validated_through) }}{% if c.durability == 'patch-sensitive' %} <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>{% endif %} {{ m.evidence(c.evidence) }}</p>
+  </article>
+  {% endfor %}
+  {% else %}
+  <p class="empty">No curated answers yet.</p>
+  {% endif %}
+  {% if e.beats %}<p class="beats"><strong>{{ u.name }} is strong against:</strong> {{ m.unit_list(e.beats | map(attribute='object') | list) }}</p>{% endif %}
+  {% if e.synergies %}<p class="beats"><strong>Often paired with:</strong>
+    {% for s in e.synergies %}{{ m.unit_list(s.units | reject('equalto', u.id) | list) }} ({{ s.why }}){% if not loop.last %}; {% endif %}{% endfor %}</p>{% endif %}
+  <details class="techs screen-only"><summary>{{ u.name }} techs</summary>
+    <ul>{% for t in u.techs %}<li><strong>{{ t.name }}:</strong> {{ t.effect }}{% if t.advice %} <em>{{ t.advice }}</em>{% endif %}</li>{% endfor %}</ul>
+  </details>
+</section>
+{% endfor %}
+{% endblock %}
+{% block scripts %}<script src="static/filter.js"></script>{% endblock %}

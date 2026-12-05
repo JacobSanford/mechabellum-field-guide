@@ -1,0 +1,23 @@
+{% extends "base.html.j2" %}
+{% import "macros.html.j2" as m with context %}
+{% block title %}I want to…{% endblock %}
+{% block content %}
+<h1>I want to…</h1>
+<p class="lede">Pick a plan. Each one lists the units that carry it, the partners that cover its gaps, and the situations that make it fail.</p>
+{% for row in intents %}{% set i = row.intent %}
+<article class="entry intent" id="{{ i.id }}">
+  <h2>{{ i.title }}</h2>
+  <p class="summary">{{ i.summary }}</p>
+  <dl class="grid">
+    <dt>Core units</dt><dd>{{ m.unit_list(i.core) }}</dd>
+    {% if i.partners %}<dt>Partners</dt><dd>{{ m.unit_list(i.partners) }}</dd>{% endif %}
+    <dt>Works when</dt><dd><ul>{% for w in i.works_when %}<li>{{ w }}</li>{% endfor %}</ul></dd>
+    <dt>Breaks when</dt><dd><ul>{% for b in i.breaks_when %}<li>{{ b }}</li>{% endfor %}</ul></dd>
+    {% if i.tech_directions %}<dt>Tech directions</dt><dd>{{ m.techs(i.tech_directions) }}</dd>{% endif %}
+  </dl>
+  {% if i.patch_note %}<p class="patch-note"><strong>Patch note:</strong> {{ i.patch_note }}</p>{% endif %}
+  {{ m.stale_badge(row.stale) }}
+  <p class="meta">{{ m.confidence(i.confidence) }} {{ m.validated(i.validated_through) }} {{ m.evidence(i.evidence) }}</p>
+</article>
+{% endfor %}
+{% endblock %}

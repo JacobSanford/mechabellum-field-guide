@@ -1,0 +1,35 @@
+{% macro unit(id) -%}
+{%- if id in units -%}<a class="unit" href="matchups.html#{{ id }}">{{ unit_name(id) }}</a>
+{%- else -%}<span class="unit">{{ unit_name(id) }}</span>{%- endif -%}
+{%- endmacro %}
+
+{% macro unit_list(ids) -%}
+{% for id in ids %}{{ unit(id) }}{% if not loop.last %}, {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro techs(refs) -%}
+{% for ref in refs %}{% set t = tech(ref) %}<span class="tech">{{ unit_name(ref.split('/')[0]) }}: {{ t.name if t else ref }}</span>{% if not loop.last %} {% endif %}{% endfor %}
+{%- endmacro %}
+
+{% macro confidence(level) -%}
+<span class="badge conf conf-{{ level }}" title="Evidence quality: {{ level }}">{{ level }} confidence</span>
+{%- endmacro %}
+
+{% macro validated(version) -%}
+<span class="badge patch" title="Checked against this live patch">checked {{ version }}</span>
+{%- endmacro %}
+
+{% macro stale_badge(hits) -%}
+{% if hits %}
+<div class="stale" role="note">
+  <strong>Needs review:</strong> a later patch changed a unit this depends on.
+  <ul>{% for h in hits %}<li>{{ h.patch }}: {{ unit_name(h.unit) }}{% if h.tech %} ({{ h.tech }}){% endif %}, {{ h.summary }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+{%- endmacro %}
+
+{% macro evidence(items) -%}
+<span class="evidence">Sources:
+{% for e in items %}{% set s = sources[e.source] %}{% set pub = s.publisher | replace('wikigg', 'wiki.gg') | replace('mechamonarch', 'MechaMonarch') | replace('game-river', 'Steam') %}<a href="{{ s.url }}" title="{{ s.title }} (checked {{ e.checked }})">{{ pub }}: {{ s.title.split(',')[0] | replace(' unit guide by Surrey', '') | replace('Mechabellum Counter List', 'counter list') }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+</span>
+{%- endmacro %}

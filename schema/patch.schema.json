@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "patch.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "released", "kind", "source", "changes"],
+  "properties": {
+    "version": {"$ref": "defs.schema.json#/$defs/version"},
+    "title": {"type": "string"},
+    "released": {"$ref": "defs.schema.json#/$defs/date"},
+    "kind": {"enum": ["balance", "maintenance"]},
+    "source": {"$ref": "defs.schema.json#/$defs/slug"},
+    "steam_gid": {"type": "string", "pattern": "^[0-9]+$"},
+    "summary": {"type": "string"},
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["unit", "summary"],
+        "properties": {
+          "unit": {"$ref": "defs.schema.json#/$defs/slug"},
+          "tech": {"$ref": "defs.schema.json#/$defs/slug"},
+          "summary": {"$ref": "defs.schema.json#/$defs/text"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+id: phoenix
+name: Phoenix
+weight: medium
+movement: air
+targets: {ground: true, air: true}
+squad_size: 2
+range: 120
+summary: >-
+  Long-range strike aircraft, two per purchase, that snipes single targets and can be moved
+  every round with Jump Drive.
+roles: [air, single-target, harassment]
+strengths:
+  - Ground-only units such as Vulcan cannot shoot back.
+  - Jump Drive lets it reposition to the side of the board with the least anti-air.
+weaknesses:
+  - Cheap anti-air (Fang, Mustang, Marksman) answers it early.
+  - Fortress with Anti-Air Barrage reaches it through the units in front.
+techs:
+  - id: quantum-reassembly
+    name: Quantum Reassembly
+    effect: Once per fight, a destroyed Phoenix is rebuilt beside a surviving one.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval and cuts range.
+  - id: energy-shield
+    name: Energy Shield
+    effect: Shield equal to its HP that blocks at least one hit.
+  - id: jump-drive
+    name: Jump Drive
+    effect: More speed, and free repositioning in every deployment phase.
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it.
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: More range and attack per rank.
+  - id: charged-shot
+    name: Charged Shot
+    effect: +200% attack at shorter range.
+evidence:
+  - {source: wikigg-phoenix, checked: 2026-12-05}
+  - {source: mm-phoenix, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

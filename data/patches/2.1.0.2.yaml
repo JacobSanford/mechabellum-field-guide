@@ -1,0 +1,10 @@
+version: "2.1.0.2"
+title: Update 2.1.0.2
+released: 2026-11-25
+kind: maintenance
+source: steam-news
+steam_gid: "1850460852979747"
+summary: >-
+  Bug fixes, including Sandworm targeting while burrowed and burrowed Crawlers versus Arclight
+  Shockwave. No balance changes.
+changes: []

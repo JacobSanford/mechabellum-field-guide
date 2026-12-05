@@ -1,0 +1,20 @@
+- id: marksman-vs-phoenix
+  subject: marksman
+  object: phoenix
+  relation: favorable
+  grade: moderate
+  durability: durable
+  why: A Marksman outranges a Phoenix and hits air, so it lands heavy shots first.
+  favorable_when:
+    - The board is slow and the fight is decided at long range.
+  weaker_when:
+    - Phoenixes use Jump Drive to reach the Marksman from an uncovered angle.
+    - Small units in front absorb the Marksman's shots.
+  techs:
+    object: [phoenix/jump-drive]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-marksman, checked: 2026-12-05}
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: mm-marksman, checked: 2026-12-05}

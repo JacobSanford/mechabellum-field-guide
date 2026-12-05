@@ -1,0 +1,38 @@
+id: hacker
+name: Hacker
+weight: medium
+movement: ground
+targets: {ground: true, air: false}
+squad_size: 1
+range: 110
+summary: >-
+  Long-range control unit that takes over enemy ground units. Hacked units distract and damage
+  their former army.
+roles: [control, disruption]
+strengths:
+  - Strong against medium and heavy ground units such as Steel Ball, Sledgehammer and Rhino.
+  - Hacked units next to a beam unit make it keep switching targets.
+weaknesses:
+  - Slow to switch targets, so it struggles against chaff.
+  - Cannot attack air; Barrier and shields resist hacking.
+techs:
+  - id: multi-control
+    name: Multi Control
+    effect: Five weaker control beams at shorter range.
+  - id: barrier
+    name: Barrier
+    effect: Shield dome that protects nearby allies.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: enhanced-control
+    name: Enhanced Control
+    effect: Hacked units return to full HP.
+  - id: electromagnetic-interference
+    name: Electromagnetic Interference
+    effect: Hits disable the target's techs and slow it.
+    advice: Strips Marksman Assault Mode before the hack lands.
+evidence:
+  - {source: wikigg-hacker, checked: 2026-12-05}
+  - {source: mm-hacker, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

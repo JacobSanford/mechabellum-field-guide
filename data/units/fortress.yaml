@@ -1,0 +1,53 @@
+id: fortress
+name: Fortress
+weight: giant
+movement: ground
+targets: {ground: true, air: false}
+squad_size: 1
+range: 100
+summary: >-
+  Very tough giant guard robot. Its techs add shields, chaff production and the strongest
+  anti-air barrage in the game.
+roles: [frontline, tank, anti-air-tech]
+strengths:
+  - Huge HP pool holds the front line.
+  - Anti-Air Barrage reaches air units through the ground units in front of them.
+weaknesses:
+  - Melting Point beams it down.
+  - Cannot attack air at all without Anti-Air Barrage.
+techs:
+  - id: barrier
+    name: Barrier
+    effect: Shield dome that protects nearby allies.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: anti-air-barrage
+    name: Anti-Air Barrage
+    effect: Every 10 s fires a volley of guided missiles that hit air units only.
+    advice: The most important Fortress tech against Phoenix or Wasp armies.
+  - id: fang-production
+    name: Fang Production
+    effect: Produces Fang squads several times per fight.
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval at a small range cost.
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: More range and attack per rank.
+  - id: doubleshot
+    name: Doubleshot
+    effect: Two shells per attack, with slower reload.
+  - id: armor-enhancement
+    name: Armor Enhancement
+    effect: +50% HP and blocks a fixed amount of damage per hit.
+  - id: rocket-punch
+    name: Rocket Punch
+    effect: At 85% and 55% HP, launches a long-range punch with area damage.
+  - id: solid-shot
+    name: Solid Shot
+    effect: Much more range, slower attacks and less splash.
+evidence:
+  - {source: wikigg-fortress, checked: 2026-12-05}
+  - {source: mm-fortress, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

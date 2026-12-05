@@ -1,0 +1,22 @@
+- id: steel-ball-vs-melting-point
+  subject: steel-ball
+  object: melting-point
+  relation: favorable
+  grade: strong
+  durability: patch-sensitive
+  why: Four tough Steel Balls absorb the beam while their own ramping beams build on the Melting Point.
+  favorable_when:
+    - The Steel Balls reach the Melting Point.
+    - Energy Absorption and Range Enhancement let them heal faster than the beam damages them.
+  weaker_when:
+    - There is too little chaff clear in front for the Steel Balls to connect.
+    - EMP from Electromagnetic Barrage strips their techs.
+  techs:
+    subject: [steel-ball/energy-absorption, steel-ball/range-enhancement]
+    object: [melting-point/electromagnetic-barrage]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-steel-ball, checked: 2026-12-05}
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}

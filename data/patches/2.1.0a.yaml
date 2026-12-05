@@ -1,0 +1,8 @@
+version: "2.1.0a"
+title: Update 2.1.0a
+released: 2026-11-14
+kind: maintenance
+source: steam-news
+steam_gid: "1849458702682855"
+summary: Star Expedition difficulty tuning, network routing and bug fixes. No unit or tech balance changes.
+changes: []

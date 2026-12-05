@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "unit.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "weight", "movement", "targets", "squad_size", "range", "summary",
+               "roles", "techs", "evidence", "checked_patch"],
+  "properties": {
+    "id": {"$ref": "defs.schema.json#/$defs/slug"},
+    "name": {"type": "string"},
+    "weight": {"enum": ["light", "medium", "giant"]},
+    "movement": {"enum": ["ground", "air"]},
+    "targets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ground", "air"],
+      "properties": {"ground": {"type": "boolean"}, "air": {"type": "boolean"}}
+    },
+    "squad_size": {"type": "integer", "minimum": 1},
+    "range": {"type": "integer", "minimum": 0},
+    "summary": {"$ref": "defs.schema.json#/$defs/text"},
+    "roles": {"type": "array", "minItems": 1, "items": {"$ref": "defs.schema.json#/$defs/slug"}},
+    "strengths": {"$ref": "defs.schema.json#/$defs/texts"},
+    "weaknesses": {"$ref": "defs.schema.json#/$defs/texts"},
+    "techs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "effect"],
+        "properties": {
+          "id": {"$ref": "defs.schema.json#/$defs/slug"},
+          "name": {"type": "string"},
+          "effect": {"$ref": "defs.schema.json#/$defs/text"},
+          "advice": {"$ref": "defs.schema.json#/$defs/text"}
+        }
+      }
+    },
+    "evidence": {"$ref": "defs.schema.json#/$defs/evidence"},
+    "checked_patch": {"$ref": "defs.schema.json#/$defs/version"}
+  }
+}

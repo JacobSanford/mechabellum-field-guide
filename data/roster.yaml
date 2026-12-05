@@ -1,0 +1,104 @@
+# Unit roster from the Units navigation box on mechabellum.wiki.gg, checked 2026-12-05.
+# cost is the supply cost to deploy one squad.
+- id: arclight
+  name: Arclight
+  cost: 100
+- id: crawler
+  name: Crawler
+  cost: 100
+- id: fang
+  name: Fang
+  cost: 100
+- id: hound
+  name: Hound
+  cost: 100
+- id: marksman
+  name: Marksman
+  cost: 100
+- id: void-eye
+  name: Void Eye
+  cost: 100
+- id: vortex
+  name: Vortex
+  cost: 100
+- id: fire-badger
+  name: Fire Badger
+  cost: 200
+- id: hacker
+  name: Hacker
+  cost: 200
+- id: mustang
+  name: Mustang
+  cost: 200
+- id: phantom-ray
+  name: Phantom Ray
+  cost: 200
+- id: phoenix
+  name: Phoenix
+  cost: 200
+- id: rhino
+  name: Rhino
+  cost: 200
+- id: sabertooth
+  name: Sabertooth
+  cost: 200
+- id: sledgehammer
+  name: Sledgehammer
+  cost: 200
+- id: steel-ball
+  name: Steel Ball
+  cost: 200
+- id: stormcaller
+  name: Stormcaller
+  cost: 200
+- id: tarantula
+  name: Tarantula
+  cost: 200
+- id: wasp
+  name: Wasp
+  cost: 200
+- id: centurion
+  name: Centurion
+  cost: 300
+- id: farseer
+  name: Farseer
+  cost: 300
+- id: scorpion
+  name: Scorpion
+  cost: 300
+- id: typhoon
+  name: Typhoon
+  cost: 300
+- id: wraith
+  name: Wraith
+  cost: 300
+- id: fortress
+  name: Fortress
+  cost: 400
+- id: melting-point
+  name: Melting Point
+  cost: 400
+- id: raiden
+  name: Raiden
+  cost: 400
+- id: sandworm
+  name: Sandworm
+  cost: 400
+- id: vulcan
+  name: Vulcan
+  cost: 400
+- id: overlord
+  name: Overlord
+  cost: 500
+- id: abyss
+  name: Abyss
+  cost: 800
+- id: death-knell
+  name: Death Knell
+  cost: 800
+- id: mountain
+  name: Mountain
+  cost: 800
+- id: war-factory
+  name: War Factory
+  cost: 800

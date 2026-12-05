@@ -1,0 +1,56 @@
+- id: crawler-vs-melting-point
+  subject: crawler
+  object: melting-point
+  relation: favorable
+  grade: moderate
+  durability: durable
+  why: Each Crawler the beam kills forces it to retarget and restart its ramp.
+  favorable_when:
+    - Crawlers reach the Melting Point before your opponent's chaff clear catches them.
+  weaker_when:
+    - A Vulcan or other area damage clears the Crawlers on the way in.
+    - The Melting Point has Crawler Production or Energy Diffraction.
+  techs:
+    object: [melting-point/crawler-production, melting-point/energy-diffraction]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-crawler, checked: 2026-12-05}
+- id: crawler-vs-marksman
+  subject: crawler
+  object: marksman
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: A Marksman spends a slow, heavy shot on each Crawler, and there are far more Crawlers than shots.
+  favorable_when:
+    - The Crawlers reach the back line where the Marksman stands.
+  weaker_when:
+    - The enemy also has area chaff clear such as a Vulcan.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: wikigg-marksman, checked: 2026-12-05}
+    - {source: mm-crawler, checked: 2026-12-05}
+- id: crawler-vs-stormcaller
+  subject: crawler
+  object: stormcaller
+  relation: favorable
+  grade: moderate
+  durability: durable
+  why: Crawler packs soak rocket salvos, then their speed carries them onto fragile Stormcallers.
+  favorable_when:
+    - The Crawlers spread so that one salvo cannot hit the whole pack.
+  weaker_when:
+    - Stormcallers with High-Explosive Ammo catch the pack grouped.
+  techs:
+    object: [stormcaller/high-explosive-ammo]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: wikigg-stormcaller, checked: 2026-12-05}
+    - {source: mm-stormcaller, checked: 2026-12-05}

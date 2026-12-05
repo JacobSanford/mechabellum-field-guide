@@ -1,0 +1,46 @@
+id: marksman
+name: Marksman
+weight: medium
+movement: ground
+targets: {ground: true, air: true}
+squad_size: 1
+range: 140
+summary: >-
+  Long-range sniper that fires slow, heavy shots at single targets, ground or air. Strongest in
+  slow games where range decides fights.
+roles: [single-target, long-range, anti-air]
+strengths:
+  - Outranges most units and punishes valuable targets such as Phoenix.
+  - Cheap to buy and to level.
+weaknesses:
+  - Every shot spent on a small unit is wasted; swarms overwhelm it.
+  - Fragile once something reaches it.
+techs:
+  - id: doubleshot
+    name: Doubleshot
+    effect: Two bullets per attack, with slower reload.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: quick-reload
+    name: Quick Reload
+    effect: Halves the attack interval at a large damage cost.
+  - id: electromagnetic-shot
+    name: Electromagnetic Shot
+    effect: Hits disable the target's techs and slow it.
+  - id: elite-marksman
+    name: Elite Marksman
+    effect: More range and attack per rank.
+  - id: shooting-squad
+    name: Shooting Squad
+    effect: Summons Fangs of the same rank at the start of each fight.
+  - id: assault-mode
+    name: Assault Mode
+    effect: Much more HP and attack with area damage, at a large range cost.
+  - id: aerial-specialization
+    name: Aerial Specialization
+    effect: Large attack and range bonus against air.
+evidence:
+  - {source: wikigg-marksman, checked: 2026-12-05}
+  - {source: mm-marksman, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

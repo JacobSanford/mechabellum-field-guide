@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "synergies.schema.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "units", "why", "confidence", "validated_through", "evidence"],
+    "properties": {
+      "id": {"$ref": "defs.schema.json#/$defs/slug"},
+      "units": {"type": "array", "minItems": 2, "items": {"$ref": "defs.schema.json#/$defs/slug"}},
+      "why": {"$ref": "defs.schema.json#/$defs/text"},
+      "techs": {"type": "array", "items": {"$ref": "defs.schema.json#/$defs/techRef"}},
+      "confidence": {"$ref": "defs.schema.json#/$defs/confidence"},
+      "validated_through": {"$ref": "defs.schema.json#/$defs/version"},
+      "evidence": {"$ref": "defs.schema.json#/$defs/evidence"}
+    }
+  }
+}

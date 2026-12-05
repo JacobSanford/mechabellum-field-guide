@@ -1,0 +1,36 @@
+version: "2.1"
+title: Update 2.1
+released: 2026-11-13
+kind: balance
+source: steam-news
+steam_gid: "1849192144186197"
+summary: >-
+  Balance release for Standard Versus. Card changes outside unit techs: Nuke cost 250 to 200;
+  Electromagnetic Blast research time +1 round and shield damage 20,000 to 30,000; Redeployment
+  cooldown +1 round and cost 50 to 0; Dominion Core cost 100 to 50; Rhino, Scorpion, Sabertooth
+  and Centurion at level 3+ leave the unit reinforcement pool. Adds 13 equipment cards.
+changes:
+  - {unit: hound, tech: incendiary-bomb, summary: "Missile HP -30%; cost 250 to 300"}
+  - {unit: hound, tech: chamber-compression, summary: "Cost 300 to 250"}
+  - {unit: sledgehammer, tech: armor-piercing-bullets, summary: "Cost 100 to 150"}
+  - {unit: centurion, summary: "Base ATK 1,569 to 1,743 (+11%); attack interval 0.9 s to 1.0 s"}
+  - {unit: centurion, tech: reactive-armor, summary: "Damage-reduction charges 5 to 7"}
+  - {unit: crawler, tech: subterranean-blitz, summary: "Damage reduction while burrowed 40% to 35%"}
+  - {unit: crawler, tech: replicate, summary: "Cost 250 to 200"}
+  - {unit: fang, tech: grenade-launcher, summary: "Cost 150 to 100"}
+  - {unit: fang, tech: ignite, summary: "Cost 150 to 100"}
+  - {unit: tarantula, tech: high-explosive-ammo, summary: "Cost 300 to 350"}
+  - {unit: void-eye, summary: "Base ATK 1,144 to 1,087 (-5%)"}
+  - {unit: void-eye, tech: energy-shield, summary: "Cost 250 to 200"}
+  - {unit: typhoon, summary: "Base ATK 88 to 93 (+5%)"}
+  - {unit: typhoon, tech: field-entrenchment, summary: "Range modifier +20 to +30"}
+  - {unit: typhoon, tech: field-reassembly, summary: "Respawn time 5 s to 3 s"}
+  - {unit: typhoon, tech: reactive-armor, summary: "Cost 150 to 100"}
+  - {unit: stormcaller, tech: incendiary-bomb, summary: "Cost 350 to 300; range modifier -20 to -15"}
+  - {unit: stormcaller, tech: launcher-overload, summary: "Range modifier -40 to -30"}
+  - {unit: farseer, tech: burst-mode, summary: "Missile count 12 to 14"}
+  - {unit: farseer, tech: electromagnetic-explosion, summary: "Cost 150 to 100"}
+  - {unit: sabertooth, tech: field-entrenchment, summary: "Range modifier +20 to +30"}
+  - {unit: sabertooth, tech: anti-air-missile, summary: "Damage 2,500 to 2,000, now +2,000 per level; range matches the unit's attack range"}
+  - {unit: vortex, tech: accumulator-shield, summary: "Shield HP 2,000 to 2,500"}
+  - {unit: vortex, tech: mobile-power-station, summary: "Cost 250 to 200"}

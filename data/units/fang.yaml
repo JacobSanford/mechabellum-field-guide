@@ -1,0 +1,42 @@
+id: fang
+name: Fang
+weight: light
+movement: ground
+targets: {ground: true, air: true}
+squad_size: 18
+range: 75
+summary: >-
+  Cheap ranged squad that hits ground and air. Usually played as chaff that stands in front of
+  key units; techs can turn it into chaff clear or a damage dealer.
+roles: [chaff, anti-air, ranged]
+strengths:
+  - Hits air, so it gives a cheap early answer to Phoenix.
+  - With Portable Shield it holds a line against slow single-target damage.
+weaknesses:
+  - Area damage and fast multi-shot units erase grouped Fangs.
+  - Low HP per body.
+techs:
+  - id: ignite
+    name: Ignite
+    effect: Hits may set the target on fire, draining HP and blocking healing for a short time.
+    advice: Worth it when a giant stands in front of the Fangs.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: mechanical-rage
+    name: Mechanical Rage
+    effect: More move speed and a shorter attack interval.
+  - id: portable-shield
+    name: Portable Shield
+    effect: Each Fang gets a shield equal to its HP that blocks at least one hit.
+    advice: Best against slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer.
+  - id: armor-piercing-bullets
+    name: Armor-Piercing Bullets
+    effect: +50% attack.
+  - id: grenade-launcher
+    name: Grenade Launcher
+    effect: Switches to splash grenades with a little more range, and the Fangs can no longer hit air.
+evidence:
+  - {source: wikigg-fang, checked: 2026-12-05}
+  - {source: mm-fang, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

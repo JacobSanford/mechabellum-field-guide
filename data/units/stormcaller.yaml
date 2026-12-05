@@ -1,0 +1,42 @@
+id: stormcaller
+name: Stormcaller
+weight: medium
+movement: ground
+targets: {ground: true, air: false}
+squad_size: 4
+range: 180
+summary: >-
+  Fragile, very long-range rocket launcher. Its salvos punish grouped light units and anything
+  slow or standing still.
+roles: [artillery, area-damage, long-range]
+strengths:
+  - Splash rockets delete grouped Fangs and Mustangs.
+  - Outranges almost everything and is good at breaking shields.
+weaknesses:
+  - Rockets can be intercepted and baited by cheap bodies.
+  - Fragile, with a 40 m minimum range.
+techs:
+  - id: incendiary-bomb
+    name: Incendiary Bomb
+    effect: Hits leave burning ground that hurts allies too, at a range penalty.
+  - id: range-enhancement
+    name: Range Enhancement
+    effect: +40 range.
+  - id: launcher-overload
+    name: Launcher Overload
+    effect: Halves the attack interval and adds speed, at a range penalty.
+    advice: Helps get rockets through missile interception.
+  - id: high-explosive-ammo
+    name: High-Explosive Ammo
+    effect: Larger splash at the cost of attack.
+    advice: A cheap first tech that wipes Fang groups.
+  - id: electromagnetic-explosion
+    name: Electromagnetic Explosion
+    effect: Hits disable the target's techs and slow it.
+  - id: heavy-missile
+    name: Heavy Missile
+    effect: More attack and much tougher missiles, with a slower attack interval.
+evidence:
+  - {source: wikigg-stormcaller, checked: 2026-12-05}
+  - {source: mm-stormcaller, checked: 2026-12-05}
+checked_patch: "2.1.0.3"

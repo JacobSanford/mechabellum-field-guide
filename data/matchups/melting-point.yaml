@@ -1,0 +1,40 @@
+- id: melting-point-vs-vulcan
+  subject: melting-point
+  object: vulcan
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: The beam ramps on one big target, and the Vulcan's fire does little to a single giant.
+  favorable_when:
+    - The beam reaches the Vulcan without small units in the way.
+  weaker_when:
+    - The enemy screens the Vulcan with chaff that keeps breaking the beam.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}
+- id: melting-point-vs-fortress
+  subject: melting-point
+  object: fortress
+  relation: favorable
+  grade: strong
+  durability: patch-sensitive
+  why: A Fortress is one huge HP pool, which is exactly what a ramping beam is built to burn.
+  favorable_when:
+    - The beam holds a sustained lock on the Fortress.
+    - Your chaff clear removes the Fangs and other bodies that would pull the beam away.
+  weaker_when:
+    - Fang Production or fang shields keep giving the beam new targets.
+    - A Fortress with Range Enhancement stays outside Melting Point range.
+    - The Fortress side wins the race and damages the Melting Point first.
+  techs:
+    subject: [melting-point/energy-absorption, melting-point/range-enhancement]
+    object: [fortress/fang-production, fortress/range-enhancement]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: wikigg-fortress, checked: 2026-12-05}
+    - {source: mm-melting-point, checked: 2026-12-05}

@@ -1,0 +1,64 @@
+- id: mustang-vs-phoenix
+  subject: mustang
+  object: phoenix
+  relation: favorable
+  grade: moderate
+  durability: patch-sensitive
+  why: Twelve fast Mustangs put steady fire on two Phoenixes from the ground.
+  favorable_when:
+    - The Mustangs have Range Enhancement, since a Phoenix outranges them without it.
+    - Aerial Specialization adds damage and range against air.
+  weaker_when:
+    - Jump Drive Phoenixes reposition away from the Mustangs.
+  techs:
+    subject: [mustang/range-enhancement, mustang/aerial-specialization]
+    object: [phoenix/jump-drive]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-mustang, checked: 2026-12-05}
+    - {source: wikigg-phoenix, checked: 2026-12-05}
+    - {source: mm-mustang, checked: 2026-12-05}
+- id: mustang-vs-wasp
+  subject: mustang
+  object: wasp
+  relation: favorable
+  grade: strong
+  durability: durable
+  why: Mustangs outrange Wasps and fire fast enough to clear light aircraft.
+  favorable_when:
+    - Mustangs cover the flank the Wasps attack.
+  weaker_when:
+    - Wasps jump to a flank with no Mustangs.
+  techs:
+    subject: [mustang/aerial-specialization, mustang/high-explosive-ammo]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-mustang, checked: 2026-12-05}
+    - {source: wikigg-wasp, checked: 2026-12-05}
+    - {source: mm-wasp, checked: 2026-12-05}
+- id: mustang-vs-stormcaller
+  subject: mustang
+  object: stormcaller
+  relation: contextual
+  grade: moderate
+  durability: patch-sensitive
+  why: Missile Interceptor shoots down Stormcaller rockets before they land.
+  favorable_when:
+    - The Mustangs have Missile Interceptor, about one Mustang squad per Stormcaller squad.
+  weaker_when:
+    - Without the tech, Stormcaller splash hurts grouped Mustangs.
+    - Long continuous interception lowers its efficiency.
+    - Stormcallers with Launcher Overload or Heavy Missile push rockets through.
+  avoid: Leveling Mustangs only for interception; a level 3 squad intercepts about as many missiles as level 1.
+  techs:
+    subject: [mustang/missile-interceptor]
+    object: [stormcaller/launcher-overload, stormcaller/heavy-missile]
+  cost_note: Interception uses the Mustangs' attacks, so they deal less damage that round.
+  confidence: medium
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: mm-mustang, checked: 2026-12-05}
+    - {source: mm-stormcaller, checked: 2026-12-05}
+    - {source: wikigg-mustang, checked: 2026-12-05, note: Confirms the tech mechanics only.}

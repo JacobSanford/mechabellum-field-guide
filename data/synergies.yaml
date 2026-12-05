@@ -1,0 +1,43 @@
+- id: vulcan-marksman
+  units: [vulcan, marksman]
+  why: The Vulcan clears chaff and the Marksman kills the big targets the Vulcan cannot; Best Partner adds a Marksman for free.
+  techs: [vulcan/best-partner]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-vulcan, checked: 2026-12-05}
+    - {source: wikigg-marksman, checked: 2026-12-05}
+    - {source: mm-vulcan, checked: 2026-12-05}
+- id: vulcan-melting-point
+  units: [vulcan, melting-point]
+  why: The Vulcan burns the chaff that would distract the beam, and the beam kills the giants that stall the Vulcan.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-melting-point, checked: 2026-12-05}
+    - {source: mm-vulcan, checked: 2026-12-05}
+- id: crawler-steel-ball
+  units: [crawler, steel-ball]
+  why: Steel Balls in front draw area fire while fast Crawlers run past to reach other targets.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-crawler, checked: 2026-12-05}
+    - {source: mm-crawler, checked: 2026-12-05}
+- id: fortress-fang
+  units: [fortress, fang]
+  why: Fangs, from Fang Production or bought separately, give the Fortress a screen of bodies, and Barrier protects the Fangs.
+  techs: [fortress/fang-production, fortress/barrier]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-fortress, checked: 2026-12-05}
+    - {source: mm-fortress, checked: 2026-12-05}
+- id: hacker-mustang
+  units: [hacker, mustang]
+  why: The Hacker turns heavy ground units, and Mustangs cover the air and chaff the Hacker cannot handle.
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-hacker, checked: 2026-12-05}
+    - {source: mm-hacker, checked: 2026-12-05}

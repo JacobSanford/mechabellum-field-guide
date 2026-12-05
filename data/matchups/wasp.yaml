@@ -1,0 +1,19 @@
+- id: wasp-vs-marksman
+  subject: wasp
+  object: marksman
+  relation: favorable
+  grade: moderate
+  durability: durable
+  why: Twelve fast Wasps reach a lone Marksman, and each slow shot kills only one of them.
+  favorable_when:
+    - Jump Drive lets the Wasps strike from the side the Marksman faces least.
+  weaker_when:
+    - Mustangs or a Fortress with Anti-Air Barrage guard the Marksman.
+  techs:
+    subject: [wasp/jump-drive]
+  confidence: high
+  validated_through: "2.1.0.3"
+  evidence:
+    - {source: wikigg-wasp, checked: 2026-12-05}
+    - {source: wikigg-marksman, checked: 2026-12-05}
+    - {source: mm-wasp, checked: 2026-12-05}
