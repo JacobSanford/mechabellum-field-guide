@@ -12,7 +12,7 @@ The build produces three sheets, as web pages and as printable PDFs:
 
 ## Credit
 
-This project stands on work the Mechabellum community did first. Please visit and support
+This project uses work the Mechabellum community published first. Please visit and support
 these sources:
 
 - **[Mechabellum Wiki on wiki.gg](https://mechabellum.wiki.gg/)** and its contributors: unit
@@ -24,13 +24,13 @@ these sources:
 - **[Game River's Steam announcements](https://steamcommunity.com/app/669330/announcements/)**:
   patch versions, dates and balance changes.
 - [Mechabellum Counters](https://alex-3015.github.io/mechabellum-konter/) by Alex-3015 and
-  [Mechabellum Companion](https://mechabellum-companion.netlify.app/) shaped the idea of
-  separating targeting facts from community consensus and of tracking patch changes carefully.
+  [Mechabellum Companion](https://mechabellum-companion.netlify.app/) informed the design:
+  the first separates targeting facts from community consensus, and the second records how
+  each patch changes its data.
 
 Each entry in the dataset links to the exact pages it draws on, and the generated
 Sources page lists all of them. The strategy text in this repository is
-written fresh in its own words; see [THIRD_PARTY.md](THIRD_PARTY.md) for the reuse terms of
-each source.
+original writing; see [THIRD_PARTY.md](THIRD_PARTY.md) for the reuse terms of each source.
 
 ## Quick start
 

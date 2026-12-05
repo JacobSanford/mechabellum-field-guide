@@ -4,7 +4,7 @@
   examples: [crawler, fang]
   candidates: [vulcan, arclight, fire-badger, wraith, stormcaller]
   complement: Something that damages heavy units, for when the enemy switches to giants.
-  failure_mode: The opponent pivots into giants or heavies that area damage barely scratches.
+  failure_mode: The opponent pivots into giants or heavies that area damage does little to.
   notes:
     - Wraith's multi-target shots cannot be blocked by other units, so it clears Crawlers reliably.
   confidence: high

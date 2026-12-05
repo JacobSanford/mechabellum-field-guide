@@ -45,7 +45,7 @@
   relation: favorable
   grade: moderate
   durability: patch-sensitive
-  why: Mustangs are light bodies; once fire reaches them they melt.
+  why: Mustangs are light bodies; once fire reaches them they die quickly.
   favorable_when:
     - The Vulcan has Incendiary Bomb to reach Mustangs that kite outside flame range.
   weaker_when:

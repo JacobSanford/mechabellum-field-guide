@@ -6,8 +6,8 @@ targets: {ground: true, air: false}
 squad_size: 1
 range: 100
 summary: >-
-  Very tough giant guard robot. Its techs add shields, chaff production and the strongest
-  anti-air barrage in the game.
+  Very tough giant guard robot. Its techs add shields, Fang production and an anti-air
+  missile barrage.
 roles: [frontline, tank, anti-air-tech]
 strengths:
   - Huge HP pool holds the front line.

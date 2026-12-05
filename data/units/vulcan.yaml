@@ -22,7 +22,7 @@ techs:
   - id: range-enhancement
     name: Range Enhancement
     effect: +40 range.
-    advice: Risky; a long-range Vulcan can lock onto barriers and giants and burn its time there.
+    advice: Risky; a long-range Vulcan can lock onto barriers and giants and spend the fight firing at them.
   - id: incendiary-bomb
     name: Incendiary Bomb
     effect: Every 16 s drops bombs that set the ground under enemies on fire, 40-180 m away.

@@ -15,8 +15,8 @@ The project keeps facts, interpretation and presentation apart.
 Counters in Mechabellum depend on targeting order, chaff, range, levels, techs and
 positioning. A Melting Point beats a Fortress when the beam holds its lock, and loses when Fang
 Production keeps pulling the beam away. A sheet that says only "Melting Point counters
-Fortress" teaches the wrong lesson half the time, so every claim lists when it works and when
-it gets weaker.
+Fortress" is wrong whenever the beam cannot hold its lock, so every claim lists when it works
+and when it gets weaker.
 
 ## Staleness
 
@@ -29,9 +29,10 @@ depends on:
 - a threat class depends on its candidates and examples;
 - a synergy depends on its units.
 
-Staleness is computed at build time from the patch files, so there is no flag to forget to
-reset. The rule is deliberately broad: any change to a unit flags every record that mentions
-it, because a small change to one tech can change a matchup that never mentions that tech.
+Staleness is computed at build time from the patch files. Moving a record's checked patch
+forward is the only step that clears it. The rule is deliberately broad: any change to a unit
+flags every record that mentions it, because a small change to one tech can change a matchup
+that never mentions that tech.
 
 The tooling never changes a grade. A balance diff shows where to look; testing and sources
 decide what is true.
@@ -39,6 +40,6 @@ decide what is true.
 ## What is out of scope for now
 
 - Game-file importers for statistics.
-- Replay analysis. Replay files store player inputs, and combat results cannot be fully
-  rebuilt from them, so they can show what players do and cannot prove why it works.
+- Replay analysis. Replay files store player inputs. Combat results cannot be fully rebuilt
+  from them, so replays show what players do and cannot prove why it works.
 - An interactive army-builder. The dataset is designed so one can be added later.

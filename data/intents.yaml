@@ -28,7 +28,7 @@
   partners: [vulcan, crawler]
   summary: >-
     Melting Point is the clearest example: a beam that ramps the longer it stays on one big
-    target. Everything about playing it is protecting that lock.
+    target. Its partners and techs exist to keep that lock.
   works_when:
     - Your chaff clear removes the small units in front of the enemy giant.
     - Range Enhancement lets the beam connect from the back line.
@@ -52,7 +52,7 @@
   partners: [marksman, phoenix, melting-point]
   summary: >-
     Vulcan is the clearest giant-sized answer to grouped light units. Pair it with something
-    that kills big targets, because the Vulcan does not.
+    that kills big targets, because the Vulcan's fire does little to them.
   works_when:
     - The enemy feeds chaff into one lane.
     - A single-target partner handles the Fortress, Melting Point or other giant the enemy switches to.

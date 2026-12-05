@@ -35,7 +35,7 @@ techs:
     effect: +50% attack.
   - id: grenade-launcher
     name: Grenade Launcher
-    effect: Switches to splash grenades with a little more range, and the Fangs can no longer hit air.
+    effect: Switches to splash grenades with a little more range, and the Fangs lose air targeting.
 evidence:
   - {source: wikigg-fang, checked: 2026-12-05}
   - {source: mm-fang, checked: 2026-12-05}

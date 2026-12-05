@@ -17,8 +17,8 @@ needs a source.
 
 ## Recording a patch
 
-Follow "When a patch lands" in the README. A patch file records what changed; it never edits
-claims. People review the records that `just stale` lists.
+Follow "When a patch lands" in the README. A patch file records what changed. People review and
+edit the records that `just stale` lists.
 
 ## Reporting a problem without editing YAML
 
@@ -29,6 +29,6 @@ not raise a claim's confidence by themselves.
 ## Style
 
 - Plain language for a player in their first weeks.
-- Say what a unit does and when; skip absolute words like "always" or "hard counter" unless
-  the mechanics guarantee it (for example, a ground-only unit can never hit air).
+- Say what a unit does and when. Write "always" or "hard counter" only when the mechanics
+  guarantee it, for example a ground-only unit that can never hit air.
 - Follow [docs/evidence-policy.md](docs/evidence-policy.md).

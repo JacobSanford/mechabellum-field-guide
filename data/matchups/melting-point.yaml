@@ -21,7 +21,7 @@
   relation: favorable
   grade: strong
   durability: patch-sensitive
-  why: A Fortress is one huge HP pool, which is exactly what a ramping beam is built to burn.
+  why: A Fortress is one huge HP pool, the kind of target a ramping beam is built for.
   favorable_when:
     - The beam holds a sustained lock on the Fortress.
     - Your chaff clear removes the Fangs and other bodies that would pull the beam away.
