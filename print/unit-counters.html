@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit counters · Mechabellum Field Guide</title>
+<link rel="stylesheet" href="../static/print.css">
+<style>
+@page {
+  @top-left { content: "Mechabellum Field Guide · Unit counters"; }
+  @top-right { content: "Live patch 2.1.0.3 · checked 2026-12-05"; }
+  @bottom-left { content: "Unofficial fan guide, not affiliated with Game River. Built on the Mechabellum Wiki (wiki.gg), MechaMonarch by Surrey, and Game River's patch notes."; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); }
+}
+</style>
+<style>@page { size: legal; } .chart tbody tr { height: 0.62in; } .chart .colhead, .chart .corner { height: 1.15in; }</style></head>
+<body class="sheet-unit-counters">
+<svg xmlns="http://www.w3.org/2000/svg" class="tech-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="ti-frame" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2"><path d="M2.5 2.5H17.5L21.5 6.5V21.5H2.5Z"/></symbol><symbol id="ti-g-range" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 10H18M8.5 7.5L6 10L8.5 12.5M15.5 7.5L18 10L15.5 12.5"/><path d="M6 17.5H18M6 15.5V17.5M10 16.5V17.5M14 16.5V17.5M18 15.5V17.5"/></symbol><symbol id="ti-g-jump" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 18C7 10 14 9 17 14"/><path d="M14 14.5L17 14L17.5 11"/></symbol><symbol id="ti-g-transform" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 9H16M13 6L16 9L13 12"/><path d="M18 15H8M11 12L8 15L11 18"/></symbol><symbol id="ti-g-spread" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="8" cy="8" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="16" cy="8" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="8" cy="16" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="16" cy="16" r="1.6" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-burrow" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 9H19"/><path d="M7.5 11C8 18 16 18 16.5 11"/><path d="M14 12.5L16.5 10.5L18.5 13"/></symbol><symbol id="ti-g-kinetic" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="14.5" cy="12" r="3.8"/><path d="M5 9H9M4.5 12H8.5M5 15H9"/></symbol><symbol id="ti-g-rage" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 16.5A6 6 0 0 1 18 16.5"/><path d="M12 16.5L15.5 10.5"/><circle cx="12" cy="16.5" r="1.3" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-fire" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z"/></symbol><symbol id="ti-g-fire-up" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><g transform="translate(-3 1) scale(.92)"><path d="M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z"/></g><path d="M17.5 17V7M15 9.5L17.5 7L20 9.5"/></symbol><symbol id="ti-g-fire-bomb" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="10" cy="14" r="4.2"/><path d="M13 11L15.5 8.5"/><path d="M16 5.5L16.8 7.2L18.5 8L16.8 8.8L16 10.5L15.2 8.8L13.5 8L15.2 7.2Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-napalm" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><g transform="translate(1.8 -0.6) scale(.85)"><path d="M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z"/></g><path d="M5 19H19"/></symbol><symbol id="ti-g-oil" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5.5C12 5.5 7 11.5 7 14.3A5 5 0 0 0 17 14.3C17 11.5 12 5.5 12 5.5Z"/><path d="M9.8 14.5A2.2 2.2 0 0 0 12 16.7"/></symbol><symbol id="ti-g-acid" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M10 6.5C10 6.5 6 11.3 6 13.6A4 4 0 0 0 14 13.6C14 11.3 10 6.5 10 6.5Z"/><circle cx="16.5" cy="8.5" r="1.5"/><circle cx="17" cy="14.5" r="1.1" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-pierce" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 10.5H13L16.5 12L13 13.5H5Z" style="fill:currentColor;stroke:none"/><path d="M11 6C13.4 9 13.4 15 11 18"/><path d="M16 6.5C18 9.5 18 14.5 16 17.5"/></symbol><symbol id="ti-g-doubleshot" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 8.5H16M13 6L16 8.5L13 11"/><path d="M6 15.5H16M13 13L16 15.5L13 18"/></symbol><symbol id="ti-g-reload" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M17 12A5 5 0 1 1 15.5 8.5"/><path d="M16 5V9H12"/></symbol><symbol id="ti-g-overload" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 7L10.5 12L6 17"/><path d="M11 7L15.5 12L11 17"/><path d="M18 7V17"/></symbol><symbol id="ti-g-charged" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 8.5H16V15.5H6Z"/><path d="M16 10.5H18V13.5H16"/><path d="M8 10.5H12V13.5H8Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-explosive" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5L13.5 9.5L18 8L15 12L18 16L13.5 14.5L12 19L10.5 14.5L6 16L9 12L6 8L10.5 9.5Z"/></symbol><symbol id="ti-g-lob" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 18C6.5 10 12.5 7.5 16 11"/><circle cx="16.5" cy="14.5" r="2.4" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-cull" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6"/><path d="M9.5 9.5L14.5 14.5M14.5 9.5L9.5 14.5"/></symbol><symbol id="ti-g-drill" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5.5 8.5H11L18 12L11 15.5H5.5Z"/><path d="M8 8.5L9.5 15.5M11 8.5L12.5 15"/></symbol><symbol id="ti-g-shockwave" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="7" cy="12" r="1.6" style="fill:currentColor;stroke:none"/><path d="M10 8.5A5 5 0 0 1 10 15.5"/><path d="M13.5 6A8.5 8.5 0 0 1 13.5 18"/></symbol><symbol id="ti-g-solid-shot" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="14" cy="12" r="4" style="fill:currentColor;stroke:none"/><path d="M5 12H8.5M6 9H9M6 15H9"/></symbol><symbol id="ti-g-punch" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 12H12"/><path d="M12 8V16L18 12Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-counter" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M17 9H8M10.5 6.5L8 9L10.5 11.5"/><path d="M7 15H16M13.5 12.5L16 15L13.5 17.5"/></symbol><symbol id="ti-g-missile" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5L15 9V15.5H9V9Z"/><path d="M9 15.5L7 18.5M15 15.5L17 18.5M12 15.5V19"/></symbol><symbol id="ti-g-missile-heavy" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5L15.5 9V15.5H8.5V9Z" style="fill:currentColor;stroke:none"/><path d="M8.5 15.5L6.5 18.5M15.5 15.5L17.5 18.5"/></symbol><symbol id="ti-g-volley" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 18L13 11M12 11H13V12"/><path d="M10 18.5L17 11.5M16 11.5H17V12.5"/><path d="M5.5 13.5L12.5 6.5M11.5 6.5H12.5V7.5"/></symbol><symbol id="ti-g-artillery" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 18.5H19"/><path d="M7.5 18.5V14.5H14V18.5"/><path d="M11 14.5L17.5 7.5"/></symbol><symbol id="ti-g-intercept" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6"/><path d="M7.8 16.2L16.2 7.8"/></symbol><symbol id="ti-g-anti-air" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 19V10M9 13L12 10L15 13"/><path d="M6 8C9 4.6 15 4.6 18 8"/></symbol><symbol id="ti-g-air" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5V19"/><path d="M5.5 13L12 9.5L18.5 13"/><path d="M9.5 18.5L12 17L14.5 18.5"/></symbol><symbol id="ti-g-ground" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 18H19"/><path d="M7.5 15L12 9L16.5 15"/></symbol><symbol id="ti-g-reticle" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="5"/><path d="M12 5V8.5M12 15.5V19M5 12H8.5M15.5 12H19"/></symbol><symbol id="ti-g-sweep" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5V19"/><path d="M8 7.5V16.5M16 7.5V16.5"/></symbol><symbol id="ti-g-beam-split" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 12H11"/><path d="M11 12L18 6.5M11 12H18M11 12L18 17.5"/></symbol><symbol id="ti-g-disintegrate" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 6A6 6 0 0 1 18 12"/><path d="M12 18A6 6 0 0 1 6 12"/><path d="M15.5 16.5H17.5V18.5H15.5Z" style="fill:currentColor;stroke:none"/><path d="M6.5 5.5H8.5V7.5H6.5Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-emp" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M13.5 5L8 13H12L10.5 19L16 11H12Z"/></symbol><symbol id="ti-g-emp-cloud" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M8 16H16.5A3 3 0 0 0 16 10A4.2 4.2 0 0 0 8 10.5A2.8 2.8 0 0 0 8 16Z"/><path d="M12.5 13L11 17.5L13.5 16.5L12.5 20" /></symbol><symbol id="ti-g-control" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 19V12"/><circle cx="12" cy="11" r="1.4" style="fill:currentColor;stroke:none"/><path d="M8.6 8.4A4.8 4.8 0 0 1 15.4 8.4"/><path d="M6.2 6A8.2 8.2 0 0 1 17.8 6"/></symbol><symbol id="ti-g-degenerate" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6"/><path d="M12 8.5V15.5M9.5 13L12 15.5L14.5 13"/></symbol><symbol id="ti-g-armor" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M7 7.5L12 5.5L17 7.5V12.5C17 15.5 14.6 17.4 12 18.5C9.4 17.4 7 15.5 7 12.5Z"/><path d="M9.5 10.5L12 9.5L14.5 10.5"/></symbol><symbol id="ti-g-shield" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5.5L17.5 8.7V15.3L12 18.5L6.5 15.3V8.7Z"/></symbol><symbol id="ti-g-barrier" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 17.5A7 7 0 0 1 19 17.5"/><path d="M4 17.5H20"/><circle cx="12" cy="15.5" r="1.4" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-photon" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="2.6" style="fill:currentColor;stroke:none"/><circle cx="12" cy="12" r="6"/></symbol><symbol id="ti-g-absorb" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 9.5V14.5M9.5 12H14.5"/><path d="M5.5 5.5L8.5 8.5M18.5 5.5L15.5 8.5M5.5 18.5L8.5 15.5M18.5 18.5L15.5 15.5"/></symbol><symbol id="ti-g-repair" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 6.5V17.5M6.5 12H17.5"/></symbol><symbol id="ti-g-recycle" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M7 10.5A5.5 5.5 0 0 1 16.5 8"/><path d="M17 13.5A5.5 5.5 0 0 1 7.5 16"/><path d="M16.5 5V8H13.5M7.5 19V16H10.5"/></symbol><symbol id="ti-g-share" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="8" cy="8" r="2"/><circle cx="16" cy="8" r="2"/><circle cx="12" cy="16" r="2"/><path d="M10 8H14M9 9.8L11 14.2M15 9.8L13 14.2"/></symbol><symbol id="ti-g-target-lock" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 9V6H9M15 6H18V9M18 15V18H15M9 18H6V15"/><circle cx="12" cy="12" r="1.8" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-aura" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6.5"/><path d="M12 15V9M9.5 11.5L12 9L14.5 11.5"/></symbol><symbol id="ti-g-grid" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 6H18V18H6Z"/><path d="M12 6V18M6 12H18"/></symbol><symbol id="ti-g-xp" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M7 12L12 7L17 12"/><path d="M7 17.5L12 12.5L17 17.5"/></symbol><symbol id="ti-g-cloak" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 12C7.5 8 16.5 8 19 12C16.5 16 7.5 16 5 12Z"/><path d="M7 18L17 6"/></symbol><symbol id="ti-g-summon" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5.5 9.5H13.5V17.5H5.5Z"/><path d="M16 5.5V11.5M13 8.5H19"/></symbol><symbol id="ti-g-replicate" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5.5 10H13V17.5H5.5Z"/><path d="M10 6.5H17.5V14H13"/></symbol><symbol id="ti-g-split" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="8.5" cy="12" r="3"/><path d="M12 12H14"/><circle cx="17" cy="7.5" r="1.5" style="fill:currentColor;stroke:none"/><circle cx="17" cy="12" r="1.5" style="fill:currentColor;stroke:none"/><circle cx="17" cy="16.5" r="1.5" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-twin" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M9 6L13 10L9 14L5 10Z"/><path d="M15 10L19 14L15 18L11 14Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-b-elite" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4"><path d="M4 19.5L6.5 17L9 19.5"/><path d="M4 16L6.5 13.5L9 16"/></symbol><symbol id="ti-b-production" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4"><circle cx="7" cy="17" r="2.2"/><path d="M7 13.6V14.6M7 19.4V20.4M3.6 17H4.6M9.4 17H10.4"/></symbol></svg>
+<header class="titleblock">
+  <h1>Unit counters</h1>
+  <p class="how">Find the enemy unit in the left column and read across. A marked cell is a unit you can build against it; the number points to its entry on the following pages, with the conditions that make it work or fail.</p>
+  <dl class="stamp">
+    <div><dt>Live patch</dt><dd>2.1.0.3</dd></div>
+    <div><dt>Balance baseline</dt><dd>2.1</dd></div>
+    <div><dt>Data checked</dt><dd>2026-12-05</dd></div>
+  </dl>
+</header>
+<section class="chart-page">
+  <table class="chart">
+    <caption class="sr-only">Answers to each enemy unit, by strength</caption>
+    <thead>
+      <tr>
+        <th class="corner" scope="col"><span class="axis-x">Build <svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></span><span class="axis-y">Enemy <svg class="arrow" viewBox="0 0 6 10" aria-hidden="true"><path d="M3 0v8M1 6l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></span></th>
+<th scope="col" class="colhead"><span>Crawler</span></th><th scope="col" class="colhead"><span>Fang</span></th><th scope="col" class="colhead"><span>Fortress</span></th><th scope="col" class="colhead"><span>Hacker</span></th><th scope="col" class="colhead"><span>Marksman</span></th><th scope="col" class="colhead"><span>Melting Point</span></th><th scope="col" class="colhead"><span>Mustang</span></th><th scope="col" class="colhead"><span>Phoenix</span></th><th scope="col" class="colhead"><span>Steel Ball</span></th><th scope="col" class="colhead"><span>Stormcaller</span></th><th scope="col" class="colhead"><span>Vulcan</span></th><th scope="col" class="colhead"><span>Wasp</span></th>      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row" class="rowhead">Crawler<span>light ground</span></th>
+<td class="self"></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="cell g-strong"><a href="#n1"><span class="num">1</span></a><span class="sr-only"> Strong</span></td>
+<td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Fang<span>light ground</span></th>
+<td></td><td class="self"></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="cell g-strong"><a href="#n2"><span class="num">2</span></a><span class="sr-only"> Strong</span></td>
+<td class="cell g-strong"><a href="#n3"><span class="num">3</span></a><span class="sr-only"> Strong</span></td>
+<td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Fortress<span>giant ground</span></th>
+<td></td><td></td><td class="self"></td>
+<td></td><td></td><td class="cell g-strong"><a href="#n4"><span class="num">4</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td></td><td></td><td></td><td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Hacker<span>medium ground</span></th>
+<td></td><td></td><td></td><td class="self"></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Marksman<span>medium ground</span></th>
+<td class="cell g-strong"><a href="#n5"><span class="num">5</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td></td><td class="self"></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td class="cell g-moderate"><a href="#n6"><span class="num">6</span></a><span class="sr-only"> Moderate</span></td>
+      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Melting Point<span>giant ground</span></th>
+<td class="cell g-moderate"><a href="#n8"><span class="num">8</span></a><span class="sr-only"> Moderate</span></td>
+<td></td><td></td><td class="cell g-situational"><a href="#n9"><span class="num">9</span></a><span class="sr-only"> Situational</span></td>
+<td></td><td class="self"></td>
+<td></td><td></td><td class="cell g-strong"><a href="#n7"><span class="num">7</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Mustang<span>light ground</span></th>
+<td></td><td></td><td></td><td></td><td></td><td></td><td class="self"></td>
+<td></td><td></td><td></td><td class="cell g-moderate"><a href="#n10"><span class="num">10</span></a><span class="sr-only"> Moderate</span></td>
+<td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Phoenix<span>medium air</span></th>
+<td></td><td class="cell g-moderate"><a href="#n12"><span class="num">12</span></a><span class="sr-only"> Moderate</span></td>
+<td class="cell g-strong"><a href="#n11"><span class="num">11</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td class="cell g-moderate"><a href="#n13"><span class="num">13</span></a><span class="sr-only"> Moderate</span></td>
+<td></td><td class="cell g-moderate"><a href="#n14"><span class="num">14</span></a><span class="sr-only"> Moderate</span></td>
+<td class="self"></td>
+<td></td><td></td><td></td><td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Steel Ball<span>medium ground</span></th>
+<td></td><td></td><td></td><td class="cell g-strong"><a href="#n15"><span class="num">15</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td></td><td></td><td class="self"></td>
+<td></td><td></td><td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Stormcaller<span>medium ground</span></th>
+<td class="cell g-moderate"><a href="#n16"><span class="num">16</span></a><span class="sr-only"> Moderate</span></td>
+<td></td><td></td><td></td><td></td><td></td><td class="cell g-situational"><a href="#n17"><span class="num">17</span></a><span class="sr-only"> Situational</span></td>
+<td></td><td></td><td class="self"></td>
+<td></td><td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Vulcan<span>giant ground</span></th>
+<td></td><td></td><td></td><td></td><td></td><td class="cell g-strong"><a href="#n18"><span class="num">18</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td class="cell g-strong"><a href="#n19"><span class="num">19</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td class="self"></td>
+<td></td>      </tr>
+      <tr>
+        <th scope="row" class="rowhead">Wasp<span>light air</span></th>
+<td></td><td></td><td class="cell g-strong"><a href="#n20"><span class="num">20</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td></td><td class="cell g-strong"><a href="#n21"><span class="num">21</span></a><span class="sr-only"> Strong</span></td>
+<td></td><td></td><td></td><td></td><td class="self"></td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="chart-key">
+    <ul class="legend">
+  <li><span class="mark g-strong" aria-hidden="true"></span><b>Strong</b></li>
+  <li><span class="mark g-moderate" aria-hidden="true"></span><b>Moderate</b></li>
+  <li><span class="mark g-weak" aria-hidden="true"></span><b>Weak</b></li>
+  <li><span class="mark g-situational" aria-hidden="true"></span><b>Situational</b> (depends on the board)</li>
+</ul>
+    <p>Blank: no curated answer yet. Diagonal line: the same unit. Grades rank answers against one enemy; read the entry before you commit, because every answer depends on its conditions.</p>
+  </div>
+  <footer class="colophon">
+  <p><b>Sources.</b> Facts come from the Mechabellum Wiki on wiki.gg and its contributors, the MechaMonarch unit guides and counter list by Surrey, and Game River's Steam patch notes. Each entry lists the pages it draws on; the full list with links is on the Sources page of the site (github.com/JacobSanford/mechabellum-field-guide).</p>
+  <p><b>Confidence</b> grades the evidence: <i>high</i> means two or more independent publishers agree, checked against the live patch; <i>medium</i> means one publisher, or sources that agree only in part. It says nothing about the odds of winning a fight.</p>
+  <p>Fan-made and unofficial; not affiliated with Game River. Strategy text is original and licensed CC BY 4.0. Update 2.2 (Season 10) was announced on 2026-12-03 for the public test server the following week. It is not live; nothing here reflects it.</p>
+</footer>
+</section>
+
+<section class="entries">
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Crawler<span class="facts">Light ground · 24 per squad · range melee · hits ground only</span></h2>
+    <p class="summary">Fast melee swarm with the most bodies of any unit. Its main job is soaking shots and pulling enemy targeting away from your important units.</p>
+    
+    <article class="entry answer" id="n1">
+      <p class="entry-head"><span class="n">1</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Vulcan</span></p>
+      <p class="why">Area fire hits a whole Crawler pack at once, and each Crawler has little HP.</p>
+      <dl>
+<dt>Tech first</dt><dd>No set order; strong picks: <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg>Incendiary Bomb</span>, <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg>Best Partner</span>.</dd><dt>Works when</dt><dd><ul><li>The Crawlers come down one lane in a tight group.</li><li>A Fang or other bait in front of the Vulcan pulls the Crawlers into its fire.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Crawlers arrive from several sides or are held back and sent in late.</li><li>A tanky unit in front of the Crawlers draws the Vulcan&#39;s fire first.</li></ul></dd><dt>Avoid</dt><dd>Feeding more light chaff into the Vulcan&#39;s firing lane.</dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-burrow"/></svg>Crawler: Subterranean Blitz</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-spread"/></svg>Crawler: Loose Formation</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Vulcan; wiki.gg Crawler; MechaMonarch Crawler</p>
+    </article>
+</div><p class="paired"><b>Often paired with</b> Steel Ball: Steel Balls in front draw area fire while fast Crawlers run past to reach other targets.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Fang<span class="facts">Light ground · 18 per squad · range 75 · hits ground and air</span></h2>
+    <p class="summary">Cheap ranged squad that hits ground and air. Usually played as chaff that stands in front of key units; techs can turn it into chaff clear or a damage dealer.</p>
+    
+    <article class="entry answer" id="n2">
+      <p class="entry-head"><span class="n">2</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Stormcaller</span></p>
+      <p class="why">Splash rockets from long range wipe grouped Fangs before they can fire back.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Fangs stand grouped in front of a slow army.</li><li>The Stormcallers have High-Explosive Ammo.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Missile interception covers the Fangs.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg>Stormcaller: High-Explosive Ammo</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Stormcaller; wiki.gg Fang; MechaMonarch Stormcaller</p>
+    </article>
+</div>    <article class="entry answer" id="n3">
+      <p class="entry-head"><span class="n">3</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Vulcan</span></p>
+      <p class="why">Fangs stand in tight groups with low HP per body, which is what area fire punishes.</p>
+      <dl>
+<dt>Tech first</dt><dd>No set order; strong picks: <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg>Incendiary Bomb</span>, <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg>Best Partner</span>.</dd><dt>Works when</dt><dd><ul><li>The Fangs are grouped in front of their own army.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The Fangs sit beyond the Vulcan&#39;s reach and other units screen the approach.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-shield"/></svg>Fang: Portable Shield</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Vulcan; MechaMonarch Vulcan; MechaMonarch Fang</p>
+    </article>
+<p class="paired"><b>Often paired with</b> Fortress: Fangs, from Fang Production or bought separately, give the Fortress a screen of bodies, and Barrier protects the Fangs.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Fortress<span class="facts">Giant ground · 1 per squad · range 100 · hits ground only</span></h2>
+    <p class="summary">Very tough giant guard robot. Its techs add shields, Fang production and an anti-air missile barrage.</p>
+    
+    <article class="entry answer" id="n4">
+      <p class="entry-head"><span class="n">4</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Melting Point</span></p>
+      <p class="why">A Fortress is one huge HP pool, the kind of target a ramping beam is built for.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The beam holds a sustained lock on the Fortress.</li><li>Your chaff clear removes the Fangs and other bodies that would pull the beam away.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Fang Production or fang shields keep giving the beam new targets.</li><li>A Fortress with Range Enhancement stays outside Melting Point range.</li><li>The Fortress side wins the race and damages the Melting Point first.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg>Melting Point: Energy Absorption</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Melting Point: Range Enhancement</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg>Fortress: Fang Production</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Fortress: Range Enhancement</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Melting Point; wiki.gg Fortress; MechaMonarch Melting Point</p>
+    </article>
+</div><p class="paired"><b>Often paired with</b> Fang: Fangs, from Fang Production or bought separately, give the Fortress a screen of bodies, and Barrier protects the Fangs.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Hacker<span class="facts">Medium ground · 1 per squad · range 110 · hits ground only</span></h2>
+    <p class="summary">Long-range control unit that takes over enemy ground units. Hacked units distract and damage their former army.</p>
+    
+<p class="none">No curated answers yet. Try the "I'm losing to…" sheet.</p></div><p class="paired"><b>Often paired with</b> Mustang: The Hacker turns heavy ground units, and Mustangs cover the air and chaff the Hacker cannot handle.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Marksman<span class="facts">Medium ground · 1 per squad · range 140 · hits ground and air</span></h2>
+    <p class="summary">Long-range sniper that fires slow, heavy shots at single targets, ground or air. Strongest in slow games where range decides fights.</p>
+    
+    <article class="entry answer" id="n5">
+      <p class="entry-head"><span class="n">5</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Crawler</span></p>
+      <p class="why">A Marksman spends a slow, heavy shot on each Crawler, and there are far more Crawlers than shots.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg>Replicate</span> <span class="sr-only">then </span><svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg> <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg>Impact Drill</span></span>
+</dd><dt>Works when</dt><dd><ul><li>The Crawlers reach the back line where the Marksman stands.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The enemy also has area chaff clear such as a Vulcan.</li></ul></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Crawler; wiki.gg Marksman; MechaMonarch Crawler</p>
+    </article>
+</div>    <article class="entry answer" id="n6">
+      <p class="entry-head"><span class="n">6</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Wasp</span></p>
+      <p class="why">Twelve fast Wasps reach a lone Marksman, and each slow shot kills only one of them.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>Jump Drive lets the Wasps strike from the side the Marksman faces least.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Mustangs or a Fortress with Anti-Air Barrage guard the Marksman.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg>Wasp: Jump Drive</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Wasp; wiki.gg Marksman; MechaMonarch Wasp</p>
+    </article>
+<p class="paired"><b>Often paired with</b> Vulcan: The Vulcan clears chaff and the Marksman kills the big targets the Vulcan cannot; Best Partner adds a Marksman for free.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Melting Point<span class="facts">Giant ground · 1 per squad · range 115 · hits ground and air</span></h2>
+    <p class="summary">Giant beam that ramps up the longer it stays on one target. Built to kill other giants, and weak whenever something keeps breaking its lock.</p>
+    
+    <article class="entry answer" id="n7">
+      <p class="entry-head"><span class="n">7</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Steel Ball</span></p>
+      <p class="why">Four tough Steel Balls absorb the beam while their own ramping beams build on the Melting Point.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Steel Balls reach the Melting Point.</li><li>Energy Absorption and Range Enhancement let them heal faster than the beam damages them.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>There is too little chaff clear in front for the Steel Balls to connect.</li><li>EMP from Electromagnetic Barrage strips their techs.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg>Steel Ball: Energy Absorption</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Steel Ball: Range Enhancement</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg>Melting Point: Electromagnetic Barrage</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Steel Ball; wiki.gg Melting Point; MechaMonarch Melting Point</p>
+    </article>
+</div>    <article class="entry answer" id="n8">
+      <p class="entry-head"><span class="n">8</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Crawler</span></p>
+      <p class="why">Each Crawler the beam kills forces it to retarget and restart its ramp.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg>Replicate</span> <span class="sr-only">then </span><svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg> <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg>Impact Drill</span></span>
+</dd><dt>Works when</dt><dd><ul><li>Crawlers reach the Melting Point before your opponent&#39;s chaff clear catches them.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>A Vulcan or other area damage clears the Crawlers on the way in.</li><li>The Melting Point has Crawler Production or Energy Diffraction.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg>Melting Point: Crawler Production</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-beam-split"/></svg>Melting Point: Energy Diffraction</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Crawler; wiki.gg Melting Point; MechaMonarch Crawler</p>
+    </article>
+    <article class="entry answer" id="n9">
+      <p class="entry-head"><span class="n">9</span><span class="mark g-situational" aria-hidden="true"></span><span class="grade">Situational</span><span class="who">Hacker</span></p>
+      <p class="why">Hacked units around the Melting Point keep it switching targets, which resets its beam.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Range Enhancement</span></span>
+</dd><dt>Works when</dt><dd><ul><li>There are enemy units near the Melting Point to hack.</li><li>Your own heavy damage (for example a Fortress) uses the time the Hacker buys.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The enemy kills hacked units quickly with fast chaff clear.</li><li>A Barrier protects the units around the Melting Point.</li></ul></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-medium">medium confidence</span> · checked 2.1.0.3 · MechaMonarch Melting Point; MechaMonarch Hacker</p>
+    </article>
+<p class="paired"><b>Often paired with</b> Vulcan: The Vulcan burns the chaff that would distract the beam, and the beam kills the giants that stall the Vulcan.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Mustang<span class="facts">Light ground · 12 per squad · range 95 · hits ground and air</span></h2>
+    <p class="summary">Fast all-purpose light tank that hits ground and air. Strong early against Fangs and light air, and a useful missile shield with the right tech.</p>
+    
+    <article class="entry answer" id="n10">
+      <p class="entry-head"><span class="n">10</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Vulcan</span></p>
+      <p class="why">Mustangs are light bodies; once fire reaches them they die quickly.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Vulcan has Incendiary Bomb to reach Mustangs that kite outside flame range.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Mustangs with Range Enhancement stay spread out and keep their distance.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg>Vulcan: Incendiary Bomb</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Mustang: Range Enhancement</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Vulcan; MechaMonarch Vulcan; MechaMonarch Mustang</p>
+    </article>
+</div><p class="paired"><b>Often paired with</b> Hacker: The Hacker turns heavy ground units, and Mustangs cover the air and chaff the Hacker cannot handle.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Phoenix<span class="facts">Medium air · 2 per squad · range 120 · hits ground and air</span></h2>
+    <p class="summary">Long-range strike aircraft, two per purchase, that snipes single targets and can be moved every round with Jump Drive.</p>
+    
+    <article class="entry answer" id="n11">
+      <p class="entry-head"><span class="n">11</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Fortress</span></p>
+      <p class="why">Anti-Air Barrage fires guided missiles that pass over ground units and hit only air.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Fortress has Anti-Air Barrage.</li><li>The enemy has three or more Phoenixes, or teched them early.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Without Anti-Air Barrage a Fortress cannot attack air at all.</li><li>Jump Drive Phoenixes move to the side of the board the barrage does not cover.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-anti-air"/></svg>Fortress: Anti-Air Barrage</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg>Phoenix: Jump Drive</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Phoenix; wiki.gg Fortress; MechaMonarch Phoenix</p>
+    </article>
+</div>    <article class="entry answer" id="n12">
+      <p class="entry-head"><span class="n">12</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Fang</span></p>
+      <p class="why">Fangs are cheap anti-air, and eighteen bodies take many Phoenix shots to clear.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>Early rounds, before Phoenixes have levels and damage techs.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The Fangs took Grenade Launcher, which removes air targeting.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-lob"/></svg>Fang: Grenade Launcher</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Fang; wiki.gg Phoenix; MechaMonarch Phoenix</p>
+    </article>
+    <article class="entry answer" id="n13">
+      <p class="entry-head"><span class="n">13</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Marksman</span></p>
+      <p class="why">A Marksman outranges a Phoenix and hits air, so it lands heavy shots first.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Range Enhancement</span> <span class="sr-only">then </span><svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg> <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg>Elite Marksman</span></span>
+</dd><dt>Works when</dt><dd><ul><li>The board is slow and the fight is decided at long range.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Phoenixes use Jump Drive to reach the Marksman from an uncovered angle.</li><li>Small units in front absorb the Marksman&#39;s shots.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg>Phoenix: Jump Drive</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Marksman; wiki.gg Phoenix; MechaMonarch Marksman</p>
+    </article>
+    <article class="entry answer" id="n14">
+      <p class="entry-head"><span class="n">14</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Mustang</span></p>
+      <p class="why">Twelve fast Mustangs put steady fire on two Phoenixes from the ground.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Mustangs have Range Enhancement, since a Phoenix outranges them without it.</li><li>Aerial Specialization adds damage and range against air.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Jump Drive Phoenixes reposition away from the Mustangs.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Mustang: Range Enhancement</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg>Mustang: Aerial Specialization</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg>Phoenix: Jump Drive</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Mustang; wiki.gg Phoenix; MechaMonarch Mustang</p>
+    </article>
+  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Steel Ball<span class="facts">Medium ground · 4 per squad · range 45 · hits ground only</span></h2>
+    <p class="summary">Fast, tough short-range beam unit. Its damage ramps on one target, which makes it a threat to giants once it connects.</p>
+    
+    <article class="entry answer" id="n15">
+      <p class="entry-head"><span class="n">15</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Hacker</span></p>
+      <p class="why">A hacked Steel Ball is a tough, ramping unit turned against its own side.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Range Enhancement</span></span>
+</dd><dt>Works when</dt><dd><ul><li>The Hacker is at least the same level as the Steel Balls.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The enemy screens the Steel Balls with chaff, which the Hacker handles poorly.</li></ul></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Hacker; wiki.gg Steel Ball; MechaMonarch Hacker</p>
+    </article>
+</div><p class="paired"><b>Often paired with</b> Crawler: Steel Balls in front draw area fire while fast Crawlers run past to reach other targets.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Stormcaller<span class="facts">Medium ground · 4 per squad · range 180 · hits ground only</span></h2>
+    <p class="summary">Fragile, very long-range rocket launcher. Its salvos punish grouped light units and anything slow or standing still.</p>
+    
+    <article class="entry answer" id="n16">
+      <p class="entry-head"><span class="n">16</span><span class="mark g-moderate" aria-hidden="true"></span><span class="grade">Moderate</span><span class="who">Crawler</span></p>
+      <p class="why">Crawler packs soak rocket salvos, then their speed carries them onto fragile Stormcallers.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg>Replicate</span> <span class="sr-only">then </span><svg class="arrow" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 3h8M6 1l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg> <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg>Impact Drill</span></span>
+</dd><dt>Works when</dt><dd><ul><li>The Crawlers spread so that one salvo cannot hit the whole pack.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Stormcallers with High-Explosive Ammo catch the pack grouped.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg>Stormcaller: High-Explosive Ammo</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Crawler; wiki.gg Stormcaller; MechaMonarch Stormcaller</p>
+    </article>
+</div>    <article class="entry answer" id="n17">
+      <p class="entry-head"><span class="n">17</span><span class="mark g-situational" aria-hidden="true"></span><span class="grade">Situational</span><span class="who">Mustang</span></p>
+      <p class="why">Missile Interceptor shoots down Stormcaller rockets before they land.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Mustangs have Missile Interceptor, about one Mustang squad per Stormcaller squad.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Without the tech, Stormcaller splash hurts grouped Mustangs.</li><li>Long continuous interception lowers its efficiency.</li><li>Stormcallers with Launcher Overload or Heavy Missile push rockets through.</li></ul></dd><dt>Avoid</dt><dd>Leveling Mustangs only for interception; a level 3 squad intercepts about as many missiles as level 1.</dd><dt>Cost</dt><dd>Interception uses the Mustangs&#39; attacks, so they deal less damage that round.</dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-intercept"/></svg>Mustang: Missile Interceptor</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-overload"/></svg>Stormcaller: Launcher Overload</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-missile-heavy"/></svg>Stormcaller: Heavy Missile</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-medium">medium confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · MechaMonarch Mustang; MechaMonarch Stormcaller; wiki.gg Mustang</p>
+    </article>
+  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Vulcan<span class="facts">Giant ground · 1 per squad · range 95 · hits ground only</span></h2>
+    <p class="summary">Giant flamethrower that sprays fire over an area. It deletes grouped small units and needs a partner that kills big targets.</p>
+    
+    <article class="entry answer" id="n18">
+      <p class="entry-head"><span class="n">18</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Melting Point</span></p>
+      <p class="why">The beam ramps on one big target, and the Vulcan&#39;s fire does little to a single giant.</p>
+      <dl>
+<dt>Tech first</dt><dd><span class="upgrade bare"><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Range Enhancement</span></span>
+</dd><dt>Works when</dt><dd><ul><li>The beam reaches the Vulcan without small units in the way.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The enemy screens the Vulcan with chaff that keeps breaking the beam.</li></ul></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Melting Point; wiki.gg Vulcan; MechaMonarch Melting Point</p>
+    </article>
+</div>    <article class="entry answer" id="n19">
+      <p class="entry-head"><span class="n">19</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Phoenix</span></p>
+      <p class="why">A Vulcan cannot target air, so Phoenixes shoot it freely.</p>
+      <dl>
+<dt>Tech first</dt><dd>No set order; strong picks: <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg>Range Enhancement</span>, <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg>Jump Drive</span>.</dd><dt>Works when</dt><dd><ul><li>The Vulcan&#39;s side lacks anti-air near it.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>The Vulcan has Best Partner, whose Marksman shoots air.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg>Vulcan: Best Partner</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Phoenix; wiki.gg Vulcan; MechaMonarch Phoenix</p>
+    </article>
+<p class="paired"><b>Often paired with</b> Marksman: The Vulcan clears chaff and the Marksman kills the big targets the Vulcan cannot; Best Partner adds a Marksman for free. Melting Point: The Vulcan burns the chaff that would distract the beam, and the beam kills the giants that stall the Vulcan.</p>  </div>
+  <div class="enemy-block">
+    <div class="intro">
+    <h2>Wasp<span class="facts">Light air · 12 per squad · range 50 · hits ground and air</span></h2>
+    <p class="summary">Fast light aircraft in squads of twelve. Good for early harassment and as air chaff that ground-only units cannot touch.</p>
+    
+    <article class="entry answer" id="n20">
+      <p class="entry-head"><span class="n">20</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Fortress</span></p>
+      <p class="why">Anti-Air Barrage splash tears through Wasp squads, which have low HP per body.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>The Fortress has Anti-Air Barrage.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Without Anti-Air Barrage the Fortress cannot hit Wasps at all.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-anti-air"/></svg>Fortress: Anti-Air Barrage</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · <span class="sens">patch-sensitive</span> · wiki.gg Wasp; wiki.gg Fortress; MechaMonarch Fortress</p>
+    </article>
+</div>    <article class="entry answer" id="n21">
+      <p class="entry-head"><span class="n">21</span><span class="mark g-strong" aria-hidden="true"></span><span class="grade">Strong</span><span class="who">Mustang</span></p>
+      <p class="why">Mustangs outrange Wasps and fire fast enough to clear light aircraft.</p>
+      <dl>
+<dt>Works when</dt><dd><ul><li>Mustangs cover the flank the Wasps attack.</li></ul></dd><dt>Weaker when</dt><dd><ul><li>Wasps jump to a flank with no Mustangs.</li></ul></dd><dt>Techs in play</dt><dd><span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg>Mustang: Aerial Specialization</span>; <span class="tn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg>Mustang: High-Explosive Ammo</span></dd>      </dl>
+      
+      <p class="status"><span class="conf conf-high">high confidence</span> · checked 2.1.0.3 · wiki.gg Mustang; wiki.gg Wasp; MechaMonarch Wasp</p>
+    </article>
+  </div>
+</section>
+</body>
+</html>

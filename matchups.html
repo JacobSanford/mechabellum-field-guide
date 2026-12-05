@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit counters · Mechabellum Field Guide</title>
+<meta name="theme-color" content="#14161a">
+<link rel="preload" href="static/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body class="page-matchups">
+<svg xmlns="http://www.w3.org/2000/svg" class="tech-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="ti-frame" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2"><path d="M2.5 2.5H17.5L21.5 6.5V21.5H2.5Z"/></symbol><symbol id="ti-g-range" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 10H18M8.5 7.5L6 10L8.5 12.5M15.5 7.5L18 10L15.5 12.5"/><path d="M6 17.5H18M6 15.5V17.5M10 16.5V17.5M14 16.5V17.5M18 15.5V17.5"/></symbol><symbol id="ti-g-jump" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 18C7 10 14 9 17 14"/><path d="M14 14.5L17 14L17.5 11"/></symbol><symbol id="ti-g-transform" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 9H16M13 6L16 9L13 12"/><path d="M18 15H8M11 12L8 15L11 18"/></symbol><symbol id="ti-g-spread" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="8" cy="8" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="16" cy="8" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="8" cy="16" r="1.6" style="fill:currentColor;stroke:none"/><circle cx="16" cy="16" r="1.6" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-burrow" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 9H19"/><path d="M7.5 11C8 18 16 18 16.5 11"/><path d="M14 12.5L16.5 10.5L18.5 13"/></symbol><symbol id="ti-g-kinetic" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="14.5" cy="12" r="3.8"/><path d="M5 9H9M4.5 12H8.5M5 15H9"/></symbol><symbol id="ti-g-rage" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 16.5A6 6 0 0 1 18 16.5"/><path d="M12 16.5L15.5 10.5"/><circle cx="12" cy="16.5" r="1.3" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-fire" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z"/></symbol><symbol id="ti-g-fire-up" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><g transform="translate(-3 1) scale(.92)"><path d="M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z"/></g><path d="M17.5 17V7M15 9.5L17.5 7L20 9.5"/></symbol><symbol id="ti-g-fire-bomb" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="10" cy="14" r="4.2"/><path d="M13 11L15.5 8.5"/><path d="M16 5.5L16.8 7.2L18.5 8L16.8 8.8L16 10.5L15.2 8.8L13.5 8L15.2 7.2Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-napalm" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><g transform="translate(1.8 -0.6) scale(.85)"><path d="M12 19C8.7 19 7 16.8 7 14.3C7 11.8 8.6 10.6 9.4 8.6C10.2 10.2 11 10.6 11.6 10.4C11.4 8.6 12.3 6.6 14 5.2C14.3 8 17 10.4 17 14.3C17 16.8 15.3 19 12 19Z"/></g><path d="M5 19H19"/></symbol><symbol id="ti-g-oil" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5.5C12 5.5 7 11.5 7 14.3A5 5 0 0 0 17 14.3C17 11.5 12 5.5 12 5.5Z"/><path d="M9.8 14.5A2.2 2.2 0 0 0 12 16.7"/></symbol><symbol id="ti-g-acid" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M10 6.5C10 6.5 6 11.3 6 13.6A4 4 0 0 0 14 13.6C14 11.3 10 6.5 10 6.5Z"/><circle cx="16.5" cy="8.5" r="1.5"/><circle cx="17" cy="14.5" r="1.1" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-pierce" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 10.5H13L16.5 12L13 13.5H5Z" style="fill:currentColor;stroke:none"/><path d="M11 6C13.4 9 13.4 15 11 18"/><path d="M16 6.5C18 9.5 18 14.5 16 17.5"/></symbol><symbol id="ti-g-doubleshot" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 8.5H16M13 6L16 8.5L13 11"/><path d="M6 15.5H16M13 13L16 15.5L13 18"/></symbol><symbol id="ti-g-reload" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M17 12A5 5 0 1 1 15.5 8.5"/><path d="M16 5V9H12"/></symbol><symbol id="ti-g-overload" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 7L10.5 12L6 17"/><path d="M11 7L15.5 12L11 17"/><path d="M18 7V17"/></symbol><symbol id="ti-g-charged" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 8.5H16V15.5H6Z"/><path d="M16 10.5H18V13.5H16"/><path d="M8 10.5H12V13.5H8Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-explosive" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5L13.5 9.5L18 8L15 12L18 16L13.5 14.5L12 19L10.5 14.5L6 16L9 12L6 8L10.5 9.5Z"/></symbol><symbol id="ti-g-lob" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 18C6.5 10 12.5 7.5 16 11"/><circle cx="16.5" cy="14.5" r="2.4" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-cull" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6"/><path d="M9.5 9.5L14.5 14.5M14.5 9.5L9.5 14.5"/></symbol><symbol id="ti-g-drill" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5.5 8.5H11L18 12L11 15.5H5.5Z"/><path d="M8 8.5L9.5 15.5M11 8.5L12.5 15"/></symbol><symbol id="ti-g-shockwave" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="7" cy="12" r="1.6" style="fill:currentColor;stroke:none"/><path d="M10 8.5A5 5 0 0 1 10 15.5"/><path d="M13.5 6A8.5 8.5 0 0 1 13.5 18"/></symbol><symbol id="ti-g-solid-shot" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="14" cy="12" r="4" style="fill:currentColor;stroke:none"/><path d="M5 12H8.5M6 9H9M6 15H9"/></symbol><symbol id="ti-g-punch" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 12H12"/><path d="M12 8V16L18 12Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-counter" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M17 9H8M10.5 6.5L8 9L10.5 11.5"/><path d="M7 15H16M13.5 12.5L16 15L13.5 17.5"/></symbol><symbol id="ti-g-missile" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5L15 9V15.5H9V9Z"/><path d="M9 15.5L7 18.5M15 15.5L17 18.5M12 15.5V19"/></symbol><symbol id="ti-g-missile-heavy" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5L15.5 9V15.5H8.5V9Z" style="fill:currentColor;stroke:none"/><path d="M8.5 15.5L6.5 18.5M15.5 15.5L17.5 18.5"/></symbol><symbol id="ti-g-volley" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 18L13 11M12 11H13V12"/><path d="M10 18.5L17 11.5M16 11.5H17V12.5"/><path d="M5.5 13.5L12.5 6.5M11.5 6.5H12.5V7.5"/></symbol><symbol id="ti-g-artillery" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 18.5H19"/><path d="M7.5 18.5V14.5H14V18.5"/><path d="M11 14.5L17.5 7.5"/></symbol><symbol id="ti-g-intercept" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6"/><path d="M7.8 16.2L16.2 7.8"/></symbol><symbol id="ti-g-anti-air" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 19V10M9 13L12 10L15 13"/><path d="M6 8C9 4.6 15 4.6 18 8"/></symbol><symbol id="ti-g-air" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5V19"/><path d="M5.5 13L12 9.5L18.5 13"/><path d="M9.5 18.5L12 17L14.5 18.5"/></symbol><symbol id="ti-g-ground" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 18H19"/><path d="M7.5 15L12 9L16.5 15"/></symbol><symbol id="ti-g-reticle" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="5"/><path d="M12 5V8.5M12 15.5V19M5 12H8.5M15.5 12H19"/></symbol><symbol id="ti-g-sweep" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5V19"/><path d="M8 7.5V16.5M16 7.5V16.5"/></symbol><symbol id="ti-g-beam-split" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 12H11"/><path d="M11 12L18 6.5M11 12H18M11 12L18 17.5"/></symbol><symbol id="ti-g-disintegrate" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 6A6 6 0 0 1 18 12"/><path d="M12 18A6 6 0 0 1 6 12"/><path d="M15.5 16.5H17.5V18.5H15.5Z" style="fill:currentColor;stroke:none"/><path d="M6.5 5.5H8.5V7.5H6.5Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-emp" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M13.5 5L8 13H12L10.5 19L16 11H12Z"/></symbol><symbol id="ti-g-emp-cloud" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M8 16H16.5A3 3 0 0 0 16 10A4.2 4.2 0 0 0 8 10.5A2.8 2.8 0 0 0 8 16Z"/><path d="M12.5 13L11 17.5L13.5 16.5L12.5 20" /></symbol><symbol id="ti-g-control" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 19V12"/><circle cx="12" cy="11" r="1.4" style="fill:currentColor;stroke:none"/><path d="M8.6 8.4A4.8 4.8 0 0 1 15.4 8.4"/><path d="M6.2 6A8.2 8.2 0 0 1 17.8 6"/></symbol><symbol id="ti-g-degenerate" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6"/><path d="M12 8.5V15.5M9.5 13L12 15.5L14.5 13"/></symbol><symbol id="ti-g-armor" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M7 7.5L12 5.5L17 7.5V12.5C17 15.5 14.6 17.4 12 18.5C9.4 17.4 7 15.5 7 12.5Z"/><path d="M9.5 10.5L12 9.5L14.5 10.5"/></symbol><symbol id="ti-g-shield" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 5.5L17.5 8.7V15.3L12 18.5L6.5 15.3V8.7Z"/></symbol><symbol id="ti-g-barrier" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 17.5A7 7 0 0 1 19 17.5"/><path d="M4 17.5H20"/><circle cx="12" cy="15.5" r="1.4" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-photon" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="2.6" style="fill:currentColor;stroke:none"/><circle cx="12" cy="12" r="6"/></symbol><symbol id="ti-g-absorb" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 9.5V14.5M9.5 12H14.5"/><path d="M5.5 5.5L8.5 8.5M18.5 5.5L15.5 8.5M5.5 18.5L8.5 15.5M18.5 18.5L15.5 15.5"/></symbol><symbol id="ti-g-repair" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M12 6.5V17.5M6.5 12H17.5"/></symbol><symbol id="ti-g-recycle" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M7 10.5A5.5 5.5 0 0 1 16.5 8"/><path d="M17 13.5A5.5 5.5 0 0 1 7.5 16"/><path d="M16.5 5V8H13.5M7.5 19V16H10.5"/></symbol><symbol id="ti-g-share" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="8" cy="8" r="2"/><circle cx="16" cy="8" r="2"/><circle cx="12" cy="16" r="2"/><path d="M10 8H14M9 9.8L11 14.2M15 9.8L13 14.2"/></symbol><symbol id="ti-g-target-lock" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 9V6H9M15 6H18V9M18 15V18H15M9 18H6V15"/><circle cx="12" cy="12" r="1.8" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-aura" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="6.5"/><path d="M12 15V9M9.5 11.5L12 9L14.5 11.5"/></symbol><symbol id="ti-g-grid" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 6H18V18H6Z"/><path d="M12 6V18M6 12H18"/></symbol><symbol id="ti-g-xp" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M7 12L12 7L17 12"/><path d="M7 17.5L12 12.5L17 17.5"/></symbol><symbol id="ti-g-cloak" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 12C7.5 8 16.5 8 19 12C16.5 16 7.5 16 5 12Z"/><path d="M7 18L17 6"/></symbol><symbol id="ti-g-summon" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5.5 9.5H13.5V17.5H5.5Z"/><path d="M16 5.5V11.5M13 8.5H19"/></symbol><symbol id="ti-g-replicate" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5.5 10H13V17.5H5.5Z"/><path d="M10 6.5H17.5V14H13"/></symbol><symbol id="ti-g-split" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="8.5" cy="12" r="3"/><path d="M12 12H14"/><circle cx="17" cy="7.5" r="1.5" style="fill:currentColor;stroke:none"/><circle cx="17" cy="12" r="1.5" style="fill:currentColor;stroke:none"/><circle cx="17" cy="16.5" r="1.5" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-g-twin" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M9 6L13 10L9 14L5 10Z"/><path d="M15 10L19 14L15 18L11 14Z" style="fill:currentColor;stroke:none"/></symbol><symbol id="ti-b-elite" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4"><path d="M4 19.5L6.5 17L9 19.5"/><path d="M4 16L6.5 13.5L9 16"/></symbol><symbol id="ti-b-production" viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4"><circle cx="7" cy="17" r="2.2"/><path d="M7 13.6V14.6M7 19.4V20.4M3.6 17H4.6M9.4 17H10.4"/></symbol></svg>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <a href="index.html" class="brand">Mechabellum Field Guide</a>
+  <nav class="tabs" aria-label="Sheets">
+    <a href="intents.html">I want to…</a>
+    <a href="threats.html">I'm losing to…</a>
+    <a href="matchups.html" aria-current="page">Unit counters</a>
+    <a href="upgrades.html">Upgrades</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+  <p class="stamp">
+    Unofficial fan guide · live patch <b>2.1.0.3</b> · checked <b>2026-12-05</b>
+  </p>
+</header>
+<main id="content">
+<div class="page-head">
+  <h1>Unit counters</h1>
+  <p>Pick the enemy unit. Answers are ranked strongest first; each one says when it works and when it gets weaker.</p>
+</div>
+<div class="counters">
+  <nav class="picker" aria-labelledby="picker-title">
+    <h2 id="picker-title">Enemy unit</h2>
+    <label class="sr-only" for="unit-filter">Find a unit</label>
+    <p id="unit-filter-status" class="sr-only" role="status"></p>
+    <input id="unit-filter" type="search" placeholder="Find a unit" aria-keyshortcuts="/" title="Press / to jump here" autocomplete="off" hidden>
+    <ul>
+<li><a href="#crawler" data-name="crawler">Crawler</a></li><li><a href="#fang" data-name="fang">Fang</a></li><li><a href="#fortress" data-name="fortress">Fortress</a></li><li><a href="#hacker" data-name="hacker">Hacker</a></li><li><a href="#marksman" data-name="marksman">Marksman</a></li><li><a href="#melting-point" data-name="melting point">Melting Point</a></li><li><a href="#mustang" data-name="mustang">Mustang</a></li><li><a href="#phoenix" data-name="phoenix">Phoenix</a></li><li><a href="#steel-ball" data-name="steel ball">Steel Ball</a></li><li><a href="#stormcaller" data-name="stormcaller">Stormcaller</a></li><li><a href="#vulcan" data-name="vulcan">Vulcan</a></li><li><a href="#wasp" data-name="wasp">Wasp</a></li>      <li class="none" hidden>No counter entry for that unit yet. Try <a href="threats.html">I'm losing to…</a>, which starts from what the enemy army does.</li>
+    </ul>
+  </nav>
+  <div class="enemies">
+  <p id="unit-notice" class="unit-notice" role="status" hidden></p>
+  <section class="enemy" id="crawler" data-name="crawler" aria-labelledby="crawler-title">
+    <div class="enemy-head">
+      <h2 id="crawler-title"><span class="pre">Enemy </span>Crawler</h2>
+      <p class="facts">
+        <span><b>Light ground</b> unit</span>
+        <span><b>24</b> per squad</span>
+        <span>Range <b>melee</b></span>
+        <span>Hits <b>ground only</b></span>
+      </p>
+    </div>
+    <p class="summary">Fast melee swarm with the most bodies of any unit. Its main job is soaking shots and pulling enemy targeting away from your important units.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-vulcan" title="Vulcan: techs and when to buy them">Vulcan</a></h3>
+        <p class="why">Area fire hits a whole Crawler pack at once, and each Crawler has little HP.</p>
+<p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No set order; strong picks:</span><span class="step"><a class="tn" href="upgrades.html#up-vulcan" title="Every 16 s, fire bombs ignite the ground under enemies 40-180 m away."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg><span>Incendiary Bomb</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-vulcan" title="Summons one Marksman of the same rank at the start of each fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg><span>Best Partner</span></a></span></span></p><p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-crawler" title="+3 speed; burrows with no enemy within 50 m, taking 35% less damage."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-burrow"/></svg><span>Crawler: Subterranean Blitz</span></a> <a class="tech" href="upgrades.html#up-crawler" title="Crawlers lose 40% HP and spread out, which blunts area damage."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-spread"/></svg><span>Crawler: Loose Formation</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Crawlers come down one lane in a tight group.</li><li>A Fang or other bait in front of the Vulcan pulls the Crawlers into its fire.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Crawlers arrive from several sides or are held back and sent in late.</li><li>A tanky unit in front of the Crawlers draws the Vulcan&#39;s fire first.</li></ul><p class="extra"><b>Avoid:</b> Feeding more light chaff into the Vulcan&#39;s firing lane.</p>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Vulcan" title="Vulcan, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Vulcan</a>, <a href="https://mechabellum.wiki.gg/wiki/Crawler" title="Crawler, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Crawler</a>, <a href="https://mechamonarch.com/unit/crawler/" title="Crawler unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Crawler</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Crawler is strong against</h3><p><a class="unit" href="matchups.html#marksman" title="What beats Marksman">Marksman</a>, <a class="unit" href="matchups.html#melting-point" title="What beats Melting Point">Melting Point</a>, <a class="unit" href="matchups.html#stormcaller" title="What beats Stormcaller">Stormcaller</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#steel-ball" title="What beats Steel Ball">Steel Ball</a>: Steel Balls in front draw area fire while fast Crawlers run past to reach other targets.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-steel-ball-mechanical-division">Steel Balls leave Crawlers behind</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li><li><a href="upgrades.html#ts-melting-point-crawler-production">Melting Point Crawler Production</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li><li><a href="upgrades.html#ts-war-factory-steel-ball-crawlers">War Factory Steel Balls with Mechanical Division</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Crawler techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-crawler" title="Enemies destroyed by Crawlers become extra Crawlers."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg><span>Replicate</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-crawler" title="+125% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg><span>Impact Drill</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-crawler" title="+5 move speed and 0.2 s shorter attack interval."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-rage"/></svg><span>Mechanical Rage</span></a> +5 move speed and 0.2 s shorter attack interval.</li><li><a class="tn" href="upgrades.html#up-crawler" title="Enemies destroyed by Crawlers become extra Crawlers."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg><span>Replicate</span></a> Enemies destroyed by Crawlers become extra Crawlers. <em>Very strong, but buying it before the opponent&#39;s free-unit round invites a hard counter.</em></li><li><a class="tn" href="upgrades.html#up-crawler" title="+3 speed; burrows with no enemy within 50 m, taking 35% less damage."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-burrow"/></svg><span>Subterranean Blitz</span></a> +3 speed; burrows with no enemy within 50 m, taking 35% less damage.</li><li><a class="tn" href="upgrades.html#up-crawler" title="Dead Crawlers leave acid that drains HP and makes targets take 250% damage."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-acid"/></svg><span>Acidic Explosion</span></a> Dead Crawlers leave acid that drains HP and makes targets take 250% damage. <em>Good against giants, but the timing is hard to get right.</em></li><li><a class="tn" href="upgrades.html#up-crawler" title="+125% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg><span>Impact Drill</span></a> +125% attack. <em>Wins Crawler-versus-Crawler fights.</em></li><li><a class="tn" href="upgrades.html#up-crawler" title="Crawlers lose 40% HP and spread out, which blunts area damage."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-spread"/></svg><span>Loose Formation</span></a> Crawlers lose 40% HP and spread out, which blunts area damage.</li></ul>
+      <p><a href="upgrades.html#up-crawler">When to buy each Crawler tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="fang" data-name="fang" aria-labelledby="fang-title">
+    <div class="enemy-head">
+      <h2 id="fang-title"><span class="pre">Enemy </span>Fang</h2>
+      <p class="facts">
+        <span><b>Light ground</b> unit</span>
+        <span><b>18</b> per squad</span>
+        <span>Range <b>75</b></span>
+        <span>Hits <b>ground and air</b></span>
+      </p>
+    </div>
+    <p class="summary">Cheap ranged squad that hits ground and air. Usually played as chaff that stands in front of key units; techs can turn it into chaff clear or a damage dealer.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-stormcaller" title="Stormcaller: techs and when to buy them">Stormcaller</a></h3>
+        <p class="why">Splash rockets from long range wipe grouped Fangs before they can fire back.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-stormcaller" title="Larger splash at the cost of half its attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>Stormcaller: High-Explosive Ammo</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Fangs stand grouped in front of a slow army.</li><li>The Stormcallers have High-Explosive Ammo.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Missile interception covers the Fangs.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Stormcaller" title="Stormcaller, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Stormcaller</a>, <a href="https://mechabellum.wiki.gg/wiki/Fang" title="Fang, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Fang</a>, <a href="https://mechamonarch.com/unit/stormcaller/" title="Stormcaller unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Stormcaller</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-vulcan" title="Vulcan: techs and when to buy them">Vulcan</a></h3>
+        <p class="why">Fangs stand in tight groups with low HP per body, which is what area fire punishes.</p>
+<p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No set order; strong picks:</span><span class="step"><a class="tn" href="upgrades.html#up-vulcan" title="Every 16 s, fire bombs ignite the ground under enemies 40-180 m away."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg><span>Incendiary Bomb</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-vulcan" title="Summons one Marksman of the same rank at the start of each fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg><span>Best Partner</span></a></span></span></p><p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-fang" title="Each Fang gets a shield equal to its HP, blocking at least one hit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-shield"/></svg><span>Fang: Portable Shield</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Fangs are grouped in front of their own army.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The Fangs sit beyond the Vulcan&#39;s reach and other units screen the approach.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Vulcan" title="Vulcan, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Vulcan</a>, <a href="https://mechamonarch.com/unit/vulcan/" title="Vulcan unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Vulcan</a>, <a href="https://mechamonarch.com/unit/fang/" title="Fang unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Fang</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Fang is strong against</h3><p><a class="unit" href="matchups.html#phoenix" title="What beats Phoenix">Phoenix</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#fortress" title="What beats Fortress">Fortress</a>: Fangs, from Fang Production or bought separately, give the Fortress a screen of bodies, and Barrier protects the Fangs.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-fortress-fang-production">Fortress Fang Production feeds your Fang techs</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li><li><a href="upgrades.html#ts-vulcan-marksman-fang">Vulcan to Marksman to Fang</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-overpriced-from-scratch" title="Is it worth the supply?">Worth it: Only if you already own the units</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Fang techs</summary>
+      <p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No standard first tech; <a href="upgrades.html#up-fang">pick by the fight</a></span></span></p>
+      <ul><li><a class="tn" href="upgrades.html#up-fang" title="Hits may set the target on fire, draining HP and blocking healing."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire"/></svg><span>Ignite</span></a> Hits may set the target on fire, draining HP and blocking healing. <em>Worth it when a giant stands in front of the Fangs.</em></li><li><a class="tn" href="upgrades.html#up-fang" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-fang" title="+5 move speed and 0.5 s shorter attack interval."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-rage"/></svg><span>Mechanical Rage</span></a> +5 move speed and 0.5 s shorter attack interval.</li><li><a class="tn" href="upgrades.html#up-fang" title="Each Fang gets a shield equal to its HP, blocking at least one hit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-shield"/></svg><span>Portable Shield</span></a> Each Fang gets a shield equal to its HP, blocking at least one hit. <em>Best against slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer.</em></li><li><a class="tn" href="upgrades.html#up-fang" title="+50% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-pierce"/></svg><span>Armor-Piercing Bullets</span></a> +50% attack.</li><li><a class="tn" href="upgrades.html#up-fang" title="Splash grenades and +10 range, but the Fangs can no longer hit air."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-lob"/></svg><span>Grenade Launcher</span></a> Splash grenades and +10 range, but the Fangs can no longer hit air.</li></ul>
+      <p><a href="upgrades.html#up-fang">When to buy each Fang tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="fortress" data-name="fortress" aria-labelledby="fortress-title">
+    <div class="enemy-head">
+      <h2 id="fortress-title"><span class="pre">Enemy </span>Fortress</h2>
+      <p class="facts">
+        <span><b>Giant ground</b> unit</span>
+        <span><b>1</b> per squad</span>
+        <span>Range <b>100</b></span>
+        <span>Hits <b>ground only</b></span>
+      </p>
+    </div>
+    <p class="summary">Very tough giant guard robot. Its techs add shields, Fang production and an anti-air missile barrage.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-melting-point" title="Melting Point: techs and when to buy them">Melting Point</a></h3>
+        <p class="why">A Fortress is one huge HP pool, the kind of target a ramping beam is built for.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-melting-point" title="More HP, and damage dealt heals the Melting Point."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg><span>Melting Point: Energy Absorption</span></a> <a class="tech" href="upgrades.html#up-melting-point" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Melting Point: Range Enhancement</span></a> <a class="tech" href="upgrades.html#up-fortress" title="Produces eight Fangs every 36 s, three times per fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg><span>Fortress: Fang Production</span></a> <a class="tech" href="upgrades.html#up-fortress" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Fortress: Range Enhancement</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The beam holds a sustained lock on the Fortress.</li><li>Your chaff clear removes the Fangs and other bodies that would pull the beam away.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Fang Production or fang shields keep giving the beam new targets.</li><li>A Fortress with Range Enhancement stays outside Melting Point range.</li><li>The Fortress side wins the race and damages the Melting Point first.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Melting_Point" title="Melting Point, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Melting Point</a>, <a href="https://mechabellum.wiki.gg/wiki/Fortress" title="Fortress, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Fortress</a>, <a href="https://mechamonarch.com/unit/melting-point/" title="Melting Point unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Melting Point</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Fortress is strong against</h3><p><a class="unit" href="matchups.html#phoenix" title="What beats Phoenix">Phoenix</a>, <a class="unit" href="matchups.html#wasp" title="What beats Wasp">Wasp</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#fang" title="What beats Fang">Fang</a>: Fangs, from Fang Production or bought separately, give the Fortress a screen of bodies, and Barrier protects the Fangs.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-fortress-fang-production">Fortress Fang Production feeds your Fang techs</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Fortress techs</summary>
+      <p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No set order; strong picks:</span><span class="step"><a class="tn" href="upgrades.html#up-fortress" title="Shield dome protects allies inside; shield HP grows with rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-barrier"/></svg><span>Barrier</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-fortress" title="Produces eight Fangs every 36 s, three times per fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg><span>Fang Production</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-fortress" title="Halves the attack interval; -20 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-overload"/></svg><span>Launcher Overload</span></a></span></span></p>
+      <ul><li><a class="tn" href="upgrades.html#up-fortress" title="Shield dome protects allies inside; shield HP grows with rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-barrier"/></svg><span>Barrier</span></a> Shield dome protects allies inside; shield HP grows with rank.</li><li><a class="tn" href="upgrades.html#up-fortress" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-fortress" title="Every 10 s fires 16 missiles that hit air units only."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-anti-air"/></svg><span>Anti-Air Barrage</span></a> Every 10 s fires 16 missiles that hit air units only. <em>The most important Fortress tech against Phoenix or Wasp armies.</em></li><li><a class="tn" href="upgrades.html#up-fortress" title="Produces eight Fangs every 36 s, three times per fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg><span>Fang Production</span></a> Produces eight Fangs every 36 s, three times per fight.</li><li><a class="tn" href="upgrades.html#up-fortress" title="Halves the attack interval; -20 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-overload"/></svg><span>Launcher Overload</span></a> Halves the attack interval; -20 range.</li><li><a class="tn" href="upgrades.html#up-fortress" title="+5 range and +25% attack per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg><span>Elite Marksman</span></a> +5 range and +25% attack per rank.</li><li><a class="tn" href="upgrades.html#up-fortress" title="Two shells per attack; reload 12% slower."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-doubleshot"/></svg><span>Doubleshot</span></a> Two shells per attack; reload 12% slower.</li><li><a class="tn" href="upgrades.html#up-fortress" title="+50% HP and blocks 60 damage per hit, more per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-armor"/></svg><span>Armor Enhancement</span></a> +50% HP and blocks 60 damage per hit, more per rank.</li><li><a class="tn" href="upgrades.html#up-fortress" title="At 85% and 55% HP, launches a long-range punch with area damage."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-punch"/></svg><span>Rocket Punch</span></a> At 85% and 55% HP, launches a long-range punch with area damage.</li><li><a class="tn" href="upgrades.html#up-fortress" title="+60 range, attacks 0.7 s slower, slightly smaller splash."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-solid-shot"/></svg><span>Solid Shot</span></a> +60 range, attacks 0.7 s slower, slightly smaller splash.</li></ul>
+      <p><a href="upgrades.html#up-fortress">When to buy each Fortress tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="hacker" data-name="hacker" aria-labelledby="hacker-title">
+    <div class="enemy-head">
+      <h2 id="hacker-title"><span class="pre">Enemy </span>Hacker</h2>
+      <p class="facts">
+        <span><b>Medium ground</b> unit</span>
+        <span><b>1</b> per squad</span>
+        <span>Range <b>110</b></span>
+        <span>Hits <b>ground only</b></span>
+      </p>
+    </div>
+    <p class="summary">Long-range control unit that takes over enemy ground units. Hacked units distract and damage their former army.</p>
+    
+    <p class="empty">No curated answers for Hacker yet. Check the threat sheets, or open an issue with a source.</p>
+    <div class="related">
+<div><h3>Hacker is strong against</h3><p><a class="unit" href="matchups.html#steel-ball" title="What beats Steel Ball">Steel Ball</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#mustang" title="What beats Mustang">Mustang</a>: The Hacker turns heavy ground units, and Mustangs cover the air and chaff the Hacker cannot handle.</li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Hacker techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-hacker" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-hacker" title="Fires five much weaker control beams at 25 less range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-beam-split"/></svg><span>Multi Control</span></a> Fires five much weaker control beams at 25 less range.</li><li><a class="tn" href="upgrades.html#up-hacker" title="Projects a shield dome over nearby allies; dome HP grows with rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-barrier"/></svg><span>Barrier</span></a> Projects a shield dome over nearby allies; dome HP grows with rank.</li><li><a class="tn" href="upgrades.html#up-hacker" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-hacker" title="Hacked units heal to full HP the moment they switch sides."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-control"/></svg><span>Enhanced Control</span></a> Hacked units heal to full HP the moment they switch sides.</li><li><a class="tn" href="upgrades.html#up-hacker" title="Hits disable the target&#39;s techs and slow it by 40%."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Electromagnetic Interference</span></a> Hits disable the target&#39;s techs and slow it by 40%. <em>Strips Marksman Assault Mode before the hack lands.</em></li></ul>
+      <p><a href="upgrades.html#up-hacker">When to buy each Hacker tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="marksman" data-name="marksman" aria-labelledby="marksman-title">
+    <div class="enemy-head">
+      <h2 id="marksman-title"><span class="pre">Enemy </span>Marksman</h2>
+      <p class="facts">
+        <span><b>Medium ground</b> unit</span>
+        <span><b>1</b> per squad</span>
+        <span>Range <b>140</b></span>
+        <span>Hits <b>ground and air</b></span>
+      </p>
+    </div>
+    <p class="summary">Long-range sniper that fires slow, heavy shots at single targets, ground or air. Strongest in slow games where range decides fights.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-crawler" title="Crawler: techs and when to buy them">Crawler</a></h3>
+        <p class="why">A Marksman spends a slow, heavy shot on each Crawler, and there are far more Crawlers than shots.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-crawler" title="Enemies destroyed by Crawlers become extra Crawlers."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg><span>Replicate</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-crawler" title="+125% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg><span>Impact Drill</span></a></span></span></p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Crawlers reach the back line where the Marksman stands.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The enemy also has area chaff clear such as a Vulcan.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Crawler" title="Crawler, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Crawler</a>, <a href="https://mechabellum.wiki.gg/wiki/Marksman" title="Marksman, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Marksman</a>, <a href="https://mechamonarch.com/unit/crawler/" title="Crawler unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Crawler</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-wasp" title="Wasp: techs and when to buy them">Wasp</a></h3>
+        <p class="why">Twelve fast Wasps reach a lone Marksman, and each slow shot kills only one of them.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-wasp" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Wasp: Jump Drive</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>Jump Drive lets the Wasps strike from the side the Marksman faces least.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Mustangs or a Fortress with Anti-Air Barrage guard the Marksman.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Wasp" title="Wasp, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Wasp</a>, <a href="https://mechabellum.wiki.gg/wiki/Marksman" title="Marksman, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Marksman</a>, <a href="https://mechamonarch.com/unit/wasp/" title="Wasp unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Wasp</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Marksman is strong against</h3><p><a class="unit" href="matchups.html#phoenix" title="What beats Phoenix">Phoenix</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#vulcan" title="What beats Vulcan">Vulcan</a>: The Vulcan clears chaff and the Marksman kills the big targets the Vulcan cannot; Best Partner adds a Marksman for free.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-vulcan-best-partner">Best Partner adds a Marksman to every Vulcan</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-strong" title="Is it worth the supply?">Worth it: Strong</span></li><li><a href="upgrades.html#ts-vulcan-marksman-fang">Vulcan to Marksman to Fang</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-overpriced-from-scratch" title="Is it worth the supply?">Worth it: Only if you already own the units</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Marksman techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-marksman" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-marksman" title="+5 range and +17% attack per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg><span>Elite Marksman</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-marksman" title="Two bullets per attack; reload 15% slower."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-doubleshot"/></svg><span>Doubleshot</span></a> Two bullets per attack; reload 15% slower.</li><li><a class="tn" href="upgrades.html#up-marksman" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-marksman" title="Halves the attack interval but cuts attack by 60%."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reload"/></svg><span>Quick Reload</span></a> Halves the attack interval but cuts attack by 60%.</li><li><a class="tn" href="upgrades.html#up-marksman" title="Hits disable the target&#39;s techs and slow it by 40%."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Electromagnetic Shot</span></a> Hits disable the target&#39;s techs and slow it by 40%.</li><li><a class="tn" href="upgrades.html#up-marksman" title="+5 range and +17% attack per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg><span>Elite Marksman</span></a> +5 range and +17% attack per rank.</li><li><a class="tn" href="upgrades.html#up-marksman" title="Summons four Fangs of the same rank at the start of each fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg><span>Shooting Squad</span></a> Summons four Fangs of the same rank at the start of each fight.</li><li><a class="tn" href="upgrades.html#up-marksman" title="+500% HP, +60% attack, faster, splash damage, but 70 less range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-transform"/></svg><span>Assault Mode</span></a> +500% HP, +60% attack, faster, splash damage, but 70 less range.</li><li><a class="tn" href="upgrades.html#up-marksman" title="+90% attack and +30 range against air units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg><span>Aerial Specialization</span></a> +90% attack and +30 range against air units.</li></ul>
+      <p><a href="upgrades.html#up-marksman">When to buy each Marksman tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="melting-point" data-name="melting point" aria-labelledby="melting-point-title">
+    <div class="enemy-head">
+      <h2 id="melting-point-title"><span class="pre">Enemy </span>Melting Point</h2>
+      <p class="facts">
+        <span><b>Giant ground</b> unit</span>
+        <span><b>1</b> per squad</span>
+        <span>Range <b>115</b></span>
+        <span>Hits <b>ground and air</b></span>
+      </p>
+    </div>
+    <p class="summary">Giant beam that ramps up the longer it stays on one target. Built to kill other giants, and weak whenever something keeps breaking its lock.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-steel-ball" title="Steel Ball: techs and when to buy them">Steel Ball</a></h3>
+        <p class="why">Four tough Steel Balls absorb the beam while their own ramping beams build on the Melting Point.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-steel-ball" title="+40% HP, and damage dealt heals the unit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg><span>Steel Ball: Energy Absorption</span></a> <a class="tech" href="upgrades.html#up-steel-ball" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Steel Ball: Range Enhancement</span></a> <a class="tech" href="upgrades.html#up-melting-point" title="Every 15 s, 16 EMP shots damage shields, slow units and disable techs."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Melting Point: Electromagnetic Barrage</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Steel Balls reach the Melting Point.</li><li>Energy Absorption and Range Enhancement let them heal faster than the beam damages them.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>There is too little chaff clear in front for the Steel Balls to connect.</li><li>EMP from Electromagnetic Barrage strips their techs.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Steel_Ball" title="Steel Ball, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Steel Ball</a>, <a href="https://mechabellum.wiki.gg/wiki/Melting_Point" title="Melting Point, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Melting Point</a>, <a href="https://mechamonarch.com/unit/melting-point/" title="Melting Point unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Melting Point</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-crawler" title="Crawler: techs and when to buy them">Crawler</a></h3>
+        <p class="why">Each Crawler the beam kills forces it to retarget and restart its ramp.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-crawler" title="Enemies destroyed by Crawlers become extra Crawlers."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg><span>Replicate</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-crawler" title="+125% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg><span>Impact Drill</span></a></span></span></p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-melting-point" title="Produces eight Crawlers every 36 s, three times per fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg><span>Melting Point: Crawler Production</span></a> <a class="tech" href="upgrades.html#up-melting-point" title="Five rays at 17% damage each; -30 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-beam-split"/></svg><span>Melting Point: Energy Diffraction</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>Crawlers reach the Melting Point before your opponent&#39;s chaff clear catches them.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>A Vulcan or other area damage clears the Crawlers on the way in.</li><li>The Melting Point has Crawler Production or Energy Diffraction.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Crawler" title="Crawler, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Crawler</a>, <a href="https://mechabellum.wiki.gg/wiki/Melting_Point" title="Melting Point, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Melting Point</a>, <a href="https://mechamonarch.com/unit/crawler/" title="Crawler unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Crawler</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-situational rel-contextual">
+      <div class="band">Situational</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-hacker" title="Hacker: techs and when to buy them">Hacker</a></h3>
+        <p class="why">Hacked units around the Melting Point keep it switching targets, which resets its beam.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-hacker" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>There are enemy units near the Melting Point to hack.</li><li>Your own heavy damage (for example a Fortress) uses the time the Hacker buys.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The enemy kills hacked units quickly with fast chaff clear.</li><li>A Barrier protects the units around the Melting Point.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-medium" title="Evidence quality: medium">medium confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechamonarch.com/unit/melting-point/" title="Melting Point unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Melting Point</a>, <a href="https://mechamonarch.com/unit/hacker/" title="Hacker unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Hacker</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Melting Point is strong against</h3><p><a class="unit" href="matchups.html#fortress" title="What beats Fortress">Fortress</a>, <a class="unit" href="matchups.html#vulcan" title="What beats Vulcan">Vulcan</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#vulcan" title="What beats Vulcan">Vulcan</a>: The Vulcan burns the chaff that would distract the beam, and the beam kills the giants that stall the Vulcan.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-melting-point-crawler-production">Melting Point Crawler Production</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Melting Point techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-melting-point" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-melting-point" title="More HP, and damage dealt heals the Melting Point."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg><span>Energy Absorption</span></a> More HP, and damage dealt heals the Melting Point. <em>Best against Fortress; EMP shuts it down.</em></li><li><a class="tn" href="upgrades.html#up-melting-point" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range. <em>Usually the first tech, so the beam connects from the back line.</em></li><li><a class="tn" href="upgrades.html#up-melting-point" title="Five rays at 17% damage each; -30 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-beam-split"/></svg><span>Energy Diffraction</span></a> Five rays at 17% damage each; -30 range. <em>Fine against medium units and Crawler masses; poor against giants and EMP.</em></li><li><a class="tn" href="upgrades.html#up-melting-point" title="Every 15 s, 16 EMP shots damage shields, slow units and disable techs."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Electromagnetic Barrage</span></a> Every 15 s, 16 EMP shots damage shields, slow units and disable techs.</li><li><a class="tn" href="upgrades.html#up-melting-point" title="Produces eight Crawlers every 36 s, three times per fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon" x="4" y="0" width="19" height="19"/><use href="#ti-b-production"/></svg><span>Crawler Production</span></a> Produces eight Crawlers every 36 s, three times per fight. <em>Late-game protection for the beam.</em></li><li><a class="tn" href="upgrades.html#up-melting-point" title="+50% HP and blocks 60 damage per hit, more per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-armor"/></svg><span>Armor Enhancement</span></a> +50% HP and blocks 60 damage per hit, more per rank.</li></ul>
+      <p><a href="upgrades.html#up-melting-point">When to buy each Melting Point tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="mustang" data-name="mustang" aria-labelledby="mustang-title">
+    <div class="enemy-head">
+      <h2 id="mustang-title"><span class="pre">Enemy </span>Mustang</h2>
+      <p class="facts">
+        <span><b>Light ground</b> unit</span>
+        <span><b>12</b> per squad</span>
+        <span>Range <b>95</b></span>
+        <span>Hits <b>ground and air</b></span>
+      </p>
+    </div>
+    <p class="summary">Fast all-purpose light tank that hits ground and air. Strong early against Fangs and light air, and a useful missile shield with the right tech.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-vulcan" title="Vulcan: techs and when to buy them">Vulcan</a></h3>
+        <p class="why">Mustangs are light bodies; once fire reaches them they die quickly.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-vulcan" title="Every 16 s, fire bombs ignite the ground under enemies 40-180 m away."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg><span>Vulcan: Incendiary Bomb</span></a> <a class="tech" href="upgrades.html#up-mustang" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Mustang: Range Enhancement</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Vulcan has Incendiary Bomb to reach Mustangs that kite outside flame range.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Mustangs with Range Enhancement stay spread out and keep their distance.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Vulcan" title="Vulcan, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Vulcan</a>, <a href="https://mechamonarch.com/unit/vulcan/" title="Vulcan unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Vulcan</a>, <a href="https://mechamonarch.com/unit/mustang/" title="Mustang unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Mustang</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Mustang is strong against</h3><p><a class="unit" href="matchups.html#phoenix" title="What beats Phoenix">Phoenix</a>, <a class="unit" href="matchups.html#wasp" title="What beats Wasp">Wasp</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#hacker" title="What beats Hacker">Hacker</a>: The Hacker turns heavy ground units, and Mustangs cover the air and chaff the Hacker cannot handle.</li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Mustang techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-mustang" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-mustang" title="Shoots down enemy missiles within 150 m, but stops firing at units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-intercept"/></svg><span>Missile Interceptor</span></a> Shoots down enemy missiles within 150 m, but stops firing at units. <em>Roughly one Mustang squad per Stormcaller squad. Niche, and the squad spends its shots on missiles.</em></li><li><a class="tn" href="upgrades.html#up-mustang" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range. <em>Needed in almost every game.</em></li><li><a class="tn" href="upgrades.html#up-mustang" title="Adds 7 m splash at the cost of 35% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>High-Explosive Ammo</span></a> Adds 7 m splash at the cost of 35% attack.</li><li><a class="tn" href="upgrades.html#up-mustang" title="+90% attack and +30 range against air units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg><span>Aerial Specialization</span></a> +90% attack and +30 range against air units.</li><li><a class="tn" href="upgrades.html#up-mustang" title="+50% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-pierce"/></svg><span>Armor-Piercing Bullets</span></a> +50% attack.</li><li><a class="tn" href="upgrades.html#up-mustang" title="Instantly kills targets below an HP threshold; -35% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-cull"/></svg><span>Culling Rounds</span></a> Instantly kills targets below an HP threshold; -35% attack.</li></ul>
+      <p><a href="upgrades.html#up-mustang">When to buy each Mustang tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="phoenix" data-name="phoenix" aria-labelledby="phoenix-title">
+    <div class="enemy-head">
+      <h2 id="phoenix-title"><span class="pre">Enemy </span>Phoenix</h2>
+      <p class="facts">
+        <span><b>Medium air</b> unit</span>
+        <span><b>2</b> per squad</span>
+        <span>Range <b>120</b></span>
+        <span>Hits <b>ground and air</b></span>
+      </p>
+    </div>
+    <p class="summary">Long-range strike aircraft, two per purchase, that snipes single targets and can be moved every round with Jump Drive.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-fortress" title="Fortress: techs and when to buy them">Fortress</a></h3>
+        <p class="why">Anti-Air Barrage fires guided missiles that pass over ground units and hit only air.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-fortress" title="Every 10 s fires 16 missiles that hit air units only."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-anti-air"/></svg><span>Fortress: Anti-Air Barrage</span></a> <a class="tech" href="upgrades.html#up-phoenix" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Phoenix: Jump Drive</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Fortress has Anti-Air Barrage.</li><li>The enemy has three or more Phoenixes, or teched them early.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Without Anti-Air Barrage a Fortress cannot attack air at all.</li><li>Jump Drive Phoenixes move to the side of the board the barrage does not cover.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Phoenix" title="Phoenix, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Phoenix</a>, <a href="https://mechabellum.wiki.gg/wiki/Fortress" title="Fortress, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Fortress</a>, <a href="https://mechamonarch.com/unit/phoenix/" title="Phoenix unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Phoenix</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-fang" title="Fang: techs and when to buy them">Fang</a></h3>
+        <p class="why">Fangs are cheap anti-air, and eighteen bodies take many Phoenix shots to clear.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-fang" title="Splash grenades and +10 range, but the Fangs can no longer hit air."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-lob"/></svg><span>Fang: Grenade Launcher</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>Early rounds, before Phoenixes have levels and damage techs.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The Fangs took Grenade Launcher, which removes air targeting.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Fang" title="Fang, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Fang</a>, <a href="https://mechabellum.wiki.gg/wiki/Phoenix" title="Phoenix, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Phoenix</a>, <a href="https://mechamonarch.com/unit/phoenix/" title="Phoenix unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Phoenix</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-marksman" title="Marksman: techs and when to buy them">Marksman</a></h3>
+        <p class="why">A Marksman outranges a Phoenix and hits air, so it lands heavy shots first.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-marksman" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-marksman" title="+5 range and +17% attack per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg><span>Elite Marksman</span></a></span></span></p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-phoenix" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Phoenix: Jump Drive</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The board is slow and the fight is decided at long range.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Phoenixes use Jump Drive to reach the Marksman from an uncovered angle.</li><li>Small units in front absorb the Marksman&#39;s shots.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Marksman" title="Marksman, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Marksman</a>, <a href="https://mechabellum.wiki.gg/wiki/Phoenix" title="Phoenix, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Phoenix</a>, <a href="https://mechamonarch.com/unit/marksman/" title="Marksman unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Marksman</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-mustang" title="Mustang: techs and when to buy them">Mustang</a></h3>
+        <p class="why">Twelve fast Mustangs put steady fire on two Phoenixes from the ground.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-mustang" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Mustang: Range Enhancement</span></a> <a class="tech" href="upgrades.html#up-mustang" title="+90% attack and +30 range against air units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg><span>Mustang: Aerial Specialization</span></a> <a class="tech" href="upgrades.html#up-phoenix" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Phoenix: Jump Drive</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Mustangs have Range Enhancement, since a Phoenix outranges them without it.</li><li>Aerial Specialization adds damage and range against air.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Jump Drive Phoenixes reposition away from the Mustangs.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Mustang" title="Mustang, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Mustang</a>, <a href="https://mechabellum.wiki.gg/wiki/Phoenix" title="Phoenix, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Phoenix</a>, <a href="https://mechamonarch.com/unit/mustang/" title="Mustang unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Mustang</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Phoenix is strong against</h3><p><a class="unit" href="matchups.html#vulcan" title="What beats Vulcan">Vulcan</a></p></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-war-factory-production">War Factory production lines</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Phoenix techs</summary>
+      <p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No set order; strong picks:</span><span class="step"><a class="tn" href="upgrades.html#up-phoenix" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-phoenix" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Jump Drive</span></a></span></span></p>
+      <ul><li><a class="tn" href="upgrades.html#up-phoenix" title="Once per fight, a destroyed Phoenix rebuilds beside a surviving one after 12 s."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-recycle"/></svg><span>Quantum Reassembly</span></a> Once per fight, a destroyed Phoenix rebuilds beside a surviving one after 12 s.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="Halves the attack interval at 25 less range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-overload"/></svg><span>Launcher Overload</span></a> Halves the attack interval at 25 less range.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="Shield equal to its HP that blocks at least one hit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-shield"/></svg><span>Energy Shield</span></a> Shield equal to its HP that blocks at least one hit.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Jump Drive</span></a> More speed, and free repositioning in every deployment phase.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="Hits disable the target&#39;s techs and slow it by 40%."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Electromagnetic Shot</span></a> Hits disable the target&#39;s techs and slow it by 40%.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="+5 range and +20% attack per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg><span>Elite Marksman</span></a> +5 range and +20% attack per rank.</li><li><a class="tn" href="upgrades.html#up-phoenix" title="+200% attack at 25 less range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-charged"/></svg><span>Charged Shot</span></a> +200% attack at 25 less range.</li></ul>
+      <p><a href="upgrades.html#up-phoenix">When to buy each Phoenix tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="steel-ball" data-name="steel ball" aria-labelledby="steel-ball-title">
+    <div class="enemy-head">
+      <h2 id="steel-ball-title"><span class="pre">Enemy </span>Steel Ball</h2>
+      <p class="facts">
+        <span><b>Medium ground</b> unit</span>
+        <span><b>4</b> per squad</span>
+        <span>Range <b>45</b></span>
+        <span>Hits <b>ground only</b></span>
+      </p>
+    </div>
+    <p class="summary">Fast, tough short-range beam unit. Its damage ramps on one target, which makes it a threat to giants once it connects.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-hacker" title="Hacker: techs and when to buy them">Hacker</a></h3>
+        <p class="why">A hacked Steel Ball is a tough, ramping unit turned against its own side.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-hacker" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Hacker is at least the same level as the Steel Balls.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The enemy screens the Steel Balls with chaff, which the Hacker handles poorly.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Hacker" title="Hacker, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Hacker</a>, <a href="https://mechabellum.wiki.gg/wiki/Steel_Ball" title="Steel Ball, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Steel Ball</a>, <a href="https://mechamonarch.com/unit/hacker/" title="Hacker unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Hacker</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Steel Ball is strong against</h3><p><a class="unit" href="matchups.html#melting-point" title="What beats Melting Point">Melting Point</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#crawler" title="What beats Crawler">Crawler</a>: Steel Balls in front draw area fire while fast Crawlers run past to reach other targets.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-steel-ball-mechanical-division">Steel Balls leave Crawlers behind</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li><li><a href="upgrades.html#ts-war-factory-steel-ball-crawlers">War Factory Steel Balls with Mechanical Division</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li><li><a href="upgrades.html#ts-war-factory-production">War Factory production lines</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Steel Ball techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-steel-ball" title="+40% HP, and damage dealt heals the unit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg><span>Energy Absorption</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-steel-ball" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-steel-ball" title="+40% HP, and damage dealt heals the unit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-absorb"/></svg><span>Energy Absorption</span></a> +40% HP, and damage dealt heals the unit. <em>Best against giants and barriers.</em></li><li><a class="tn" href="upgrades.html#up-steel-ball" title="Adjacent Steel Balls link up, gain 120% HP and split damage taken."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-share"/></svg><span>Damage Sharing</span></a> Adjacent Steel Balls link up, gain 120% HP and split damage taken.</li><li><a class="tn" href="upgrades.html#up-steel-ball" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-steel-ball" title="Each destroyed Steel Ball releases five rank-1 Crawlers."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-split"/></svg><span>Mechanical Division</span></a> Each destroyed Steel Ball releases five rank-1 Crawlers.</li><li><a class="tn" href="upgrades.html#up-steel-ball" title="+35% HP and blocks 60 damage per hit, more per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-armor"/></svg><span>Armor Enhancement</span></a> +35% HP and blocks 60 damage per hit, more per rank. <em>Good against Mustangs.</em></li><li><a class="tn" href="upgrades.html#up-steel-ball" title="When switching targets, prefers the highest-HP enemy in range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-target-lock"/></svg><span>Fortified Target Lock</span></a> When switching targets, prefers the highest-HP enemy in range.</li><li><a class="tn" href="upgrades.html#up-steel-ball" title="+1 range for every 7 m moved, up to +100."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-kinetic"/></svg><span>Kinetic Charge</span></a> +1 range for every 7 m moved, up to +100.</li></ul>
+      <p><a href="upgrades.html#up-steel-ball">When to buy each Steel Ball tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="stormcaller" data-name="stormcaller" aria-labelledby="stormcaller-title">
+    <div class="enemy-head">
+      <h2 id="stormcaller-title"><span class="pre">Enemy </span>Stormcaller</h2>
+      <p class="facts">
+        <span><b>Medium ground</b> unit</span>
+        <span><b>4</b> per squad</span>
+        <span>Range <b>180</b></span>
+        <span>Hits <b>ground only</b></span>
+      </p>
+    </div>
+    <p class="summary">Fragile, very long-range rocket launcher. Its salvos punish grouped light units and anything slow or standing still.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-moderate rel-favorable">
+      <div class="band">moderate</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-crawler" title="Crawler: techs and when to buy them">Crawler</a></h3>
+        <p class="why">Crawler packs soak rocket salvos, then their speed carries them onto fragile Stormcallers.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-crawler" title="Enemies destroyed by Crawlers become extra Crawlers."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-replicate"/></svg><span>Replicate</span></a></span><span class="step"><svg class="arrow" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 4h10M7.5 1.5 10 4 7.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="sr-only"> then </span><a class="tn" href="upgrades.html#up-crawler" title="+125% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-drill"/></svg><span>Impact Drill</span></a></span></span></p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-stormcaller" title="Larger splash at the cost of half its attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>Stormcaller: High-Explosive Ammo</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Crawlers spread so that one salvo cannot hit the whole pack.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Stormcallers with High-Explosive Ammo catch the pack grouped.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Crawler" title="Crawler, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Crawler</a>, <a href="https://mechabellum.wiki.gg/wiki/Stormcaller" title="Stormcaller, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Stormcaller</a>, <a href="https://mechamonarch.com/unit/stormcaller/" title="Stormcaller unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Stormcaller</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-situational rel-contextual">
+      <div class="band">Situational</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-mustang" title="Mustang: techs and when to buy them">Mustang</a></h3>
+        <p class="why">Missile Interceptor shoots down Stormcaller rockets before they land.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-mustang" title="Shoots down enemy missiles within 150 m, but stops firing at units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-intercept"/></svg><span>Mustang: Missile Interceptor</span></a> <a class="tech" href="upgrades.html#up-stormcaller" title="Halves the attack interval and adds speed; -30 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-overload"/></svg><span>Stormcaller: Launcher Overload</span></a> <a class="tech" href="upgrades.html#up-stormcaller" title="+80% attack and tougher missiles, with a slower attack interval."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-missile-heavy"/></svg><span>Stormcaller: Heavy Missile</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Mustangs have Missile Interceptor, about one Mustang squad per Stormcaller squad.</li></ul><p class="extra"><b>Cost:</b> Interception uses the Mustangs&#39; attacks, so they deal less damage that round.</p>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Without the tech, Stormcaller splash hurts grouped Mustangs.</li><li>Long continuous interception lowers its efficiency.</li><li>Stormcallers with Launcher Overload or Heavy Missile push rockets through.</li></ul><p class="extra"><b>Avoid:</b> Leveling Mustangs only for interception; a level 3 squad intercepts about as many missiles as level 1.</p>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-medium" title="Evidence quality: medium">medium confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechamonarch.com/unit/mustang/" title="Mustang unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Mustang</a>, <a href="https://mechamonarch.com/unit/stormcaller/" title="Stormcaller unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Stormcaller</a>, <a href="https://mechabellum.wiki.gg/wiki/Mustang" title="Mustang, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Mustang</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Stormcaller is strong against</h3><p><a class="unit" href="matchups.html#fang" title="What beats Fang">Fang</a></p></div>    </div>
+    <details class="techs screen-only"><summary>Stormcaller techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-stormcaller" title="Larger splash at the cost of half its attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>High-Explosive Ammo</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-stormcaller" title="Hits leave burning ground that hurts allies too; -15 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg><span>Incendiary Bomb</span></a> Hits leave burning ground that hurts allies too; -15 range.</li><li><a class="tn" href="upgrades.html#up-stormcaller" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-stormcaller" title="Halves the attack interval and adds speed; -30 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-overload"/></svg><span>Launcher Overload</span></a> Halves the attack interval and adds speed; -30 range. <em>Helps get rockets through missile interception.</em></li><li><a class="tn" href="upgrades.html#up-stormcaller" title="Larger splash at the cost of half its attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>High-Explosive Ammo</span></a> Larger splash at the cost of half its attack. <em>A cheap first tech that wipes Fang groups.</em></li><li><a class="tn" href="upgrades.html#up-stormcaller" title="Hits disable the target&#39;s techs and slow it by 40%."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Electromagnetic Explosion</span></a> Hits disable the target&#39;s techs and slow it by 40%.</li><li><a class="tn" href="upgrades.html#up-stormcaller" title="+80% attack and tougher missiles, with a slower attack interval."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-missile-heavy"/></svg><span>Heavy Missile</span></a> +80% attack and tougher missiles, with a slower attack interval.</li></ul>
+      <p><a href="upgrades.html#up-stormcaller">When to buy each Stormcaller tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="vulcan" data-name="vulcan" aria-labelledby="vulcan-title">
+    <div class="enemy-head">
+      <h2 id="vulcan-title"><span class="pre">Enemy </span>Vulcan</h2>
+      <p class="facts">
+        <span><b>Giant ground</b> unit</span>
+        <span><b>1</b> per squad</span>
+        <span>Range <b>95</b></span>
+        <span>Hits <b>ground only</b></span>
+      </p>
+    </div>
+    <p class="summary">Giant flamethrower that sprays fire over an area. It deletes grouped small units and needs a partner that kills big targets.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-melting-point" title="Melting Point: techs and when to buy them">Melting Point</a></h3>
+        <p class="why">The beam ramps on one big target, and the Vulcan&#39;s fire does little to a single giant.</p>
+<p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-melting-point" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span></span></p>
+      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The beam reaches the Vulcan without small units in the way.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The enemy screens the Vulcan with chaff that keeps breaking the beam.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Melting_Point" title="Melting Point, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Melting Point</a>, <a href="https://mechabellum.wiki.gg/wiki/Vulcan" title="Vulcan, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Vulcan</a>, <a href="https://mechamonarch.com/unit/melting-point/" title="Melting Point unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Melting Point</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-phoenix" title="Phoenix: techs and when to buy them">Phoenix</a></h3>
+        <p class="why">A Vulcan cannot target air, so Phoenixes shoot it freely.</p>
+<p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No set order; strong picks:</span><span class="step"><a class="tn" href="upgrades.html#up-phoenix" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-phoenix" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Jump Drive</span></a></span></span></p><p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-vulcan" title="Summons one Marksman of the same rank at the start of each fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg><span>Vulcan: Best Partner</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Vulcan&#39;s side lacks anti-air near it.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>The Vulcan has Best Partner, whose Marksman shoots air.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Phoenix" title="Phoenix, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Phoenix</a>, <a href="https://mechabellum.wiki.gg/wiki/Vulcan" title="Vulcan, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Vulcan</a>, <a href="https://mechamonarch.com/unit/phoenix/" title="Phoenix unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Phoenix</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Vulcan is strong against</h3><p><a class="unit" href="matchups.html#crawler" title="What beats Crawler">Crawler</a>, <a class="unit" href="matchups.html#fang" title="What beats Fang">Fang</a>, <a class="unit" href="matchups.html#mustang" title="What beats Mustang">Mustang</a></p></div><div><h3>Often paired with</h3><ul><li><a class="unit" href="matchups.html#marksman" title="What beats Marksman">Marksman</a>: The Vulcan clears chaff and the Marksman kills the big targets the Vulcan cannot; Best Partner adds a Marksman for free.</li><li><a class="unit" href="matchups.html#melting-point" title="What beats Melting Point">Melting Point</a>: The Vulcan burns the chaff that would distract the beam, and the beam kills the giants that stall the Vulcan.</li></ul></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-vulcan-best-partner">Best Partner adds a Marksman to every Vulcan</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-strong" title="Is it worth the supply?">Worth it: Strong</span></li><li><a href="upgrades.html#ts-vulcan-marksman-fang">Vulcan to Marksman to Fang</a> <span class="badge works works-reported" title="Does the interaction happen in the game?">Works: Reported by players and guides</span> <span class="badge worth worth-overpriced-from-scratch" title="Is it worth the supply?">Worth it: Only if you already own the units</span></li><li><a href="upgrades.html#ts-sticky-oil-fire">Sticky Oil and fire</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-unrated" title="Is it worth the supply?">Worth it: Not rated</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Vulcan techs</summary>
+      <p class="upgrade no-path"><span class="up-label">Tech first</span><span class="path"><span class="np">No set order; strong picks:</span><span class="step"><a class="tn" href="upgrades.html#up-vulcan" title="Every 16 s, fire bombs ignite the ground under enemies 40-180 m away."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg><span>Incendiary Bomb</span></a></span><span class="step"><a class="tn" href="upgrades.html#up-vulcan" title="Summons one Marksman of the same rank at the start of each fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg><span>Best Partner</span></a></span></span></p>
+      <ul><li><a class="tn" href="upgrades.html#up-vulcan" title="Attacks set the target on fire, draining HP and blocking healing."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire"/></svg><span>Ignite</span></a> Attacks set the target on fire, draining HP and blocking healing.</li><li><a class="tn" href="upgrades.html#up-vulcan" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range. <em>Risky; a long-range Vulcan can lock onto barriers and giants and spend the fight firing at them.</em></li><li><a class="tn" href="upgrades.html#up-vulcan" title="Every 16 s, fire bombs ignite the ground under enemies 40-180 m away."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-bomb"/></svg><span>Incendiary Bomb</span></a> Every 16 s, fire bombs ignite the ground under enemies 40-180 m away. <em>Use it against Mustangs and other units that stay out of flame range.</em></li><li><a class="tn" href="upgrades.html#up-vulcan" title="+85% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire-up"/></svg><span>Scorching Fire</span></a> +85% attack.</li><li><a class="tn" href="upgrades.html#up-vulcan" title="Summons one Marksman of the same rank at the start of each fight."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-summon"/></svg><span>Best Partner</span></a> Summons one Marksman of the same rank at the start of each fight.</li><li><a class="tn" href="upgrades.html#up-vulcan" title="Every 16 s, slowing oil bombs up to 180 m; fire ignites them."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-oil"/></svg><span>Sticky Oil Bomb</span></a> Every 16 s, slowing oil bombs up to 180 m; fire ignites them.</li><li><a class="tn" href="upgrades.html#up-vulcan" title="+50% HP and blocks 60 damage per hit, more per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-armor"/></svg><span>Armor Enhancement</span></a> +50% HP and blocks 60 damage per hit, more per rank.</li></ul>
+      <p><a href="upgrades.html#up-vulcan">When to buy each Vulcan tech</a></p>
+    </details>
+  </section>
+  <section class="enemy" id="wasp" data-name="wasp" aria-labelledby="wasp-title">
+    <div class="enemy-head">
+      <h2 id="wasp-title"><span class="pre">Enemy </span>Wasp</h2>
+      <p class="facts">
+        <span><b>Light air</b> unit</span>
+        <span><b>12</b> per squad</span>
+        <span>Range <b>50</b></span>
+        <span>Hits <b>ground and air</b></span>
+      </p>
+    </div>
+    <p class="summary">Fast light aircraft in squads of twelve. Good for early harassment and as air chaff that ground-only units cannot touch.</p>
+    
+    <div class="cols" aria-hidden="true"><span>Strength</span><span>Build</span><span>Works when</span><span>Weaker when</span></div>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-fortress" title="Fortress: techs and when to buy them">Fortress</a></h3>
+        <p class="why">Anti-Air Barrage splash tears through Wasp squads, which have low HP per body.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-fortress" title="Every 10 s fires 16 missiles that hit air units only."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-anti-air"/></svg><span>Fortress: Anti-Air Barrage</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>The Fortress has Anti-Air Barrage.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Without Anti-Air Barrage the Fortress cannot hit Wasps at all.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span> <span class="badge sensitive" title="Likely to change with balance patches">patch-sensitive</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Wasp" title="Wasp, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Wasp</a>, <a href="https://mechabellum.wiki.gg/wiki/Fortress" title="Fortress, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Fortress</a>, <a href="https://mechamonarch.com/unit/fortress/" title="Fortress unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Fortress</a></span>
+        
+      </div>
+    </article>
+    <article class="answer grade-strong rel-favorable">
+      <div class="band">strong</div>
+      <div class="cell build">
+        <h3><a class="unit" href="upgrades.html#up-mustang" title="Mustang: techs and when to buy them">Mustang</a></h3>
+        <p class="why">Mustangs outrange Wasps and fire fast enough to clear light aircraft.</p>
+<p class="techs-line"><span class="up-label">Techs in play</span> <a class="tech" href="upgrades.html#up-mustang" title="+90% attack and +30 range against air units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg><span>Mustang: Aerial Specialization</span></a> <a class="tech" href="upgrades.html#up-mustang" title="Adds 7 m splash at the cost of 35% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>Mustang: High-Explosive Ammo</span></a></p>      </div>
+      <div class="cell">
+        <p class="cell-label">Works when</p>
+<ul><li>Mustangs cover the flank the Wasps attack.</li></ul>      </div>
+      <div class="cell">
+        <p class="cell-label">Weaker when</p>
+<ul><li>Wasps jump to a flank with no Mustangs.</li></ul>      </div>
+      <div class="rowfoot">
+        <span class="badge conf conf-high" title="Evidence quality: high">high confidence</span> <span class="badge patch" title="Checked against this live patch">checked 2.1.0.3</span>        <span class="evidence">Sources:
+<a href="https://mechabellum.wiki.gg/wiki/Mustang" title="Mustang, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Mustang</a>, <a href="https://mechabellum.wiki.gg/wiki/Wasp" title="Wasp, Mechabellum Wiki (wiki.gg) (checked 2026-12-05)">wiki.gg: Wasp</a>, <a href="https://mechamonarch.com/unit/wasp/" title="Wasp unit guide by Surrey, MechaMonarch (checked 2026-12-05)">MechaMonarch: Wasp</a></span>
+        
+      </div>
+    </article>
+    <div class="related">
+<div><h3>Wasp is strong against</h3><p><a class="unit" href="matchups.html#marksman" title="What beats Marksman">Marksman</a></p></div><div><h3>Tech synergies</h3><ul><li><a href="upgrades.html#ts-overlord-mothership-wasps">Overlord Mothership releases Wasps</a> <span class="badge works works-confirmed" title="Does the interaction happen in the game?">Works: Confirmed by the game</span> <span class="badge worth worth-situational" title="Is it worth the supply?">Worth it: Situational</span></li></ul></div>    </div>
+    <details class="techs screen-only"><summary>Wasp techs</summary>
+      <p class="upgrade"><span class="up-label">Tech first</span><span class="path"><span class="step"><a class="tn" href="upgrades.html#up-wasp" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Jump Drive</span></a></span></span></p>
+
+      <ul><li><a class="tn" href="upgrades.html#up-wasp" title="Shield equal to its HP that blocks at least one hit."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-shield"/></svg><span>Energy Shield</span></a> Shield equal to its HP that blocks at least one hit.</li><li><a class="tn" href="upgrades.html#up-wasp" title="+40 range."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-range"/></svg><span>Range Enhancement</span></a> +40 range.</li><li><a class="tn" href="upgrades.html#up-wasp" title="More speed, and free repositioning in every deployment phase."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-jump"/></svg><span>Jump Drive</span></a> More speed, and free repositioning in every deployment phase. <em>Usually the first tech.</em></li><li><a class="tn" href="upgrades.html#up-wasp" title="+200% attack against ground units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-ground"/></svg><span>Ground Specialization</span></a> +200% attack against ground units.</li><li><a class="tn" href="upgrades.html#up-wasp" title="+5 range and +25% attack per rank."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-reticle" x="4" y="0" width="19" height="19"/><use href="#ti-b-elite"/></svg><span>Elite Marksman</span></a> +5 range and +25% attack per rank.</li><li><a class="tn" href="upgrades.html#up-wasp" title="Hits may set the target burning, blocking healing for 2 s."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-fire"/></svg><span>Ignite</span></a> Hits may set the target burning, blocking healing for 2 s.</li><li><a class="tn" href="upgrades.html#up-wasp" title="Hits disable the target&#39;s techs and slow it by 40%."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-emp"/></svg><span>Electromagnetic Shot</span></a> Hits disable the target&#39;s techs and slow it by 40%.</li><li><a class="tn" href="upgrades.html#up-wasp" title="Adds 7 m splash at the cost of 30% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-explosive"/></svg><span>High-Explosive Ammo</span></a> Adds 7 m splash at the cost of 30% attack.</li><li><a class="tn" href="upgrades.html#up-wasp" title="+50% attack."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-pierce"/></svg><span>Armor-Piercing Bullets</span></a> +50% attack.</li><li><a class="tn" href="upgrades.html#up-wasp" title="+90% attack and +30 range against air units."><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#ti-frame"/><use href="#ti-g-air"/></svg><span>Aerial Specialization</span></a> +90% attack and +30 range against air units.</li></ul>
+      <p><a href="upgrades.html#up-wasp">When to buy each Wasp tech</a></p>
+    </details>
+  </section>
+  </div>
+</div>
+</main>
+<footer class="site">
+  <p>
+    This guide is built on the work of the Mechabellum community: the contributors to the
+    Mechabellum Wiki on wiki.gg, the unit guides on MechaMonarch by Surrey, and Game River's patch notes.
+    Every entry links to the pages it draws on; <a href="sources.html">Sources</a> lists them all.
+  </p>
+  <p>
+    Fan-made and unofficial; not affiliated with Game River. Strategy text is original and licensed
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+<a href="https://github.com/JacobSanford/mechabellum-field-guide">Source and corrections</a>.    Live patch 2.1.0.3 · balance baseline 2.1 (2026-11-13) · data 2026-12-05.
+  </p>
+</footer>
+<script src="static/filter.js"></script></body>
+</html>

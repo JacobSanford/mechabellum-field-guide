@@ -1,0 +1,6179 @@
+{
+  "meta": {
+    "project": "Mechabellum Field Guide",
+    "data_date": "2026-12-05",
+    "live_patch": "2.1.0.3",
+    "balance_baseline": "2.1",
+    "next_announced": "Update 2.2 (Season 10) was announced on 2026-12-03 for the public test server the following week. It is not live; nothing here reflects it.",
+    "repo_url": "https://github.com/JacobSanford/mechabellum-field-guide"
+  },
+  "sources": [
+    {
+      "id": "steam-news",
+      "title": "Mechabellum announcements on Steam (Game River)",
+      "url": "https://steamcommunity.com/app/669330/announcements/",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Official patch notes; cited for version, date and change facts only."
+    },
+    {
+      "id": "mm-counters",
+      "title": "Mechabellum Counter List, MechaMonarch",
+      "url": "https://mechamonarch.com/guide/mechabellum-counters/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-crawler",
+      "title": "Crawler, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Crawler",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-crawler",
+      "title": "Crawler unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/crawler/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-fang",
+      "title": "Fang, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Fang",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-fang",
+      "title": "Fang unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/fang/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-vulcan",
+      "title": "Vulcan, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Vulcan",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-vulcan",
+      "title": "Vulcan unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/vulcan/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-melting-point",
+      "title": "Melting Point, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Melting_Point",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-melting-point",
+      "title": "Melting Point unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/melting-point/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-phoenix",
+      "title": "Phoenix, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Phoenix",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-phoenix",
+      "title": "Phoenix unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/phoenix/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-mustang",
+      "title": "Mustang, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Mustang",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-mustang",
+      "title": "Mustang unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/mustang/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-stormcaller",
+      "title": "Stormcaller, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Stormcaller",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-stormcaller",
+      "title": "Stormcaller unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/stormcaller/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-hacker",
+      "title": "Hacker, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Hacker",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-hacker",
+      "title": "Hacker unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/hacker/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-fortress",
+      "title": "Fortress, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Fortress",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-fortress",
+      "title": "Fortress unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/fortress/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-wasp",
+      "title": "Wasp, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Wasp",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-wasp",
+      "title": "Wasp unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/wasp/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-steel-ball",
+      "title": "Steel Ball, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Steel_Ball",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-steel-ball",
+      "title": "Steel Ball unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/steel-ball/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-marksman",
+      "title": "Marksman, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Marksman",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-marksman",
+      "title": "Marksman unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/marksman/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-war-factory",
+      "title": "War Factory, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/War_Factory",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "steam-guide-mechanics-faq",
+      "title": "FAQ: Mechanics and Interactions (Steam Community guide by Fadeway, updated 2025-03-19)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3039513351",
+      "type": "player-report",
+      "publisher": "steam-community",
+      "licence": "Facts used, prose summarised in original words."
+    },
+    {
+      "id": "steam-thread-spawning-rules",
+      "title": "Weird Spawning Rules, Mechabellum General Discussions (Steam)",
+      "url": "https://steamcommunity.com/app/669330/discussions/0/571543307930452605/",
+      "type": "player-report",
+      "publisher": "steam-community",
+      "licence": "Facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-arclight",
+      "title": "Arclight, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Arclight",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-arclight",
+      "title": "Arclight unit guide, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/arclight/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-fire-badger",
+      "title": "Fire Badger, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Fire_Badger",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-fire-badger",
+      "title": "Fire Badger unit guide by Surrey, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/fire-badger/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "No licence stated; cited and paraphrased, never copied."
+    },
+    {
+      "id": "wikigg-abyss",
+      "title": "Abyss, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Abyss",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-wraith",
+      "title": "Wraith, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Wraith",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-overlord",
+      "title": "Overlord, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Overlord",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-vortex",
+      "title": "Vortex, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Vortex",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-sledgehammer",
+      "title": "Sledgehammer, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Sledgehammer",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-economy",
+      "title": "Economy, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Economy",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-terminology",
+      "title": "Category:Terminology, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Category:Terminology",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-status-effects",
+      "title": "Status effects, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Status_effects",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "wikigg-photon-coating",
+      "title": "Photon coating, Mechabellum Wiki (wiki.gg)",
+      "url": "https://mechabellum.wiki.gg/wiki/Photon_coating",
+      "type": "community-wiki",
+      "publisher": "wikigg",
+      "licence": "CC BY-SA 4.0; facts used, prose summarised in original words."
+    },
+    {
+      "id": "mm-wraith",
+      "title": "Wraith guide, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/wraith/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "All rights reserved; facts and advice summarised in original words. Page predates Land Cruiser and shows old tech stats."
+    },
+    {
+      "id": "mm-overlord",
+      "title": "Overlord guide, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/overlord/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "All rights reserved; facts and advice summarised in original words. Page shows pre-2025 tech values."
+    },
+    {
+      "id": "mm-war-factory",
+      "title": "War Factory guide, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/war-factory/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "All rights reserved; facts and advice summarised in original words. Page predates update 1.7.0 (lists Efficient Maintenance and upkeep)."
+    },
+    {
+      "id": "mm-sledgehammer",
+      "title": "Sledgehammer guide, MechaMonarch",
+      "url": "https://mechamonarch.com/unit/sledgehammer/",
+      "type": "expert-guide",
+      "publisher": "mechamonarch",
+      "licence": "All rights reserved; facts and advice summarised in original words. Page shows old tech stats."
+    },
+    {
+      "id": "steam-patch-1-11-0-1",
+      "title": "Mechabellum Update 1.11.0.1 (17 June 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/679626980701767624",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-1-11-0-2",
+      "title": "Mechabellum Update 1.11.0.2 (2 July 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/695390848783748612",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-1-11-1",
+      "title": "Mechabellum Update 1.11.1 (9 July 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/695390848783751318",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-1-11-1-2",
+      "title": "Mechabellum Update 1.11.1.2 (6 August 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/693142853115707639",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-2-0-0-3",
+      "title": "Mechabellum Update 2.0.0.3 (30 September 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/701029225804595262",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-2-0-0-4",
+      "title": "Mechabellum Update 2.0.0.4 (14 October 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/701029860219293073",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-2-0-0-5",
+      "title": "Mechabellum Update 2.0.0.5 (23 October 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/707786527706453004",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-2-1",
+      "title": "Mechabellum Update 2.1 (13 November 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/667256037088166537",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-1-10-2-0c",
+      "title": "Mechabellum Update 1.10.2.0c (1 June 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/701017810682251523",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    },
+    {
+      "id": "steam-patch-1-10-2",
+      "title": "Mechabellum Update 1.10.2 (14 May 2026), official patch notes",
+      "url": "https://steamcommunity.com/app/669330/announcements/detail/696512943113634209",
+      "type": "official",
+      "publisher": "game-river",
+      "licence": "Facts used, prose summarised in original words. Read via the Steam Web API GetNewsForApp feed."
+    }
+  ],
+  "roster": [
+    {
+      "id": "arclight",
+      "name": "Arclight",
+      "cost": 100
+    },
+    {
+      "id": "crawler",
+      "name": "Crawler",
+      "cost": 100
+    },
+    {
+      "id": "fang",
+      "name": "Fang",
+      "cost": 100
+    },
+    {
+      "id": "hound",
+      "name": "Hound",
+      "cost": 100
+    },
+    {
+      "id": "marksman",
+      "name": "Marksman",
+      "cost": 100
+    },
+    {
+      "id": "void-eye",
+      "name": "Void Eye",
+      "cost": 100
+    },
+    {
+      "id": "vortex",
+      "name": "Vortex",
+      "cost": 100
+    },
+    {
+      "id": "fire-badger",
+      "name": "Fire Badger",
+      "cost": 200
+    },
+    {
+      "id": "hacker",
+      "name": "Hacker",
+      "cost": 200
+    },
+    {
+      "id": "mustang",
+      "name": "Mustang",
+      "cost": 200
+    },
+    {
+      "id": "phantom-ray",
+      "name": "Phantom Ray",
+      "cost": 200
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "cost": 200
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino",
+      "cost": 200
+    },
+    {
+      "id": "sabertooth",
+      "name": "Sabertooth",
+      "cost": 200
+    },
+    {
+      "id": "sledgehammer",
+      "name": "Sledgehammer",
+      "cost": 200
+    },
+    {
+      "id": "steel-ball",
+      "name": "Steel Ball",
+      "cost": 200
+    },
+    {
+      "id": "stormcaller",
+      "name": "Stormcaller",
+      "cost": 200
+    },
+    {
+      "id": "tarantula",
+      "name": "Tarantula",
+      "cost": 200
+    },
+    {
+      "id": "wasp",
+      "name": "Wasp",
+      "cost": 200
+    },
+    {
+      "id": "centurion",
+      "name": "Centurion",
+      "cost": 300
+    },
+    {
+      "id": "farseer",
+      "name": "Farseer",
+      "cost": 300
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "cost": 300
+    },
+    {
+      "id": "typhoon",
+      "name": "Typhoon",
+      "cost": 300
+    },
+    {
+      "id": "wraith",
+      "name": "Wraith",
+      "cost": 300
+    },
+    {
+      "id": "fortress",
+      "name": "Fortress",
+      "cost": 400
+    },
+    {
+      "id": "melting-point",
+      "name": "Melting Point",
+      "cost": 400
+    },
+    {
+      "id": "raiden",
+      "name": "Raiden",
+      "cost": 400
+    },
+    {
+      "id": "sandworm",
+      "name": "Sandworm",
+      "cost": 400
+    },
+    {
+      "id": "vulcan",
+      "name": "Vulcan",
+      "cost": 400
+    },
+    {
+      "id": "overlord",
+      "name": "Overlord",
+      "cost": 500
+    },
+    {
+      "id": "abyss",
+      "name": "Abyss",
+      "cost": 800
+    },
+    {
+      "id": "death-knell",
+      "name": "Death Knell",
+      "cost": 800
+    },
+    {
+      "id": "mountain",
+      "name": "Mountain",
+      "cost": 800
+    },
+    {
+      "id": "war-factory",
+      "name": "War Factory",
+      "cost": 800
+    }
+  ],
+  "patches": [
+    {
+      "version": "2.1",
+      "title": "Update 2.1",
+      "released": "2026-11-13",
+      "kind": "balance",
+      "source": "steam-news",
+      "steam_gid": "1849192144186197",
+      "summary": "Balance release for Standard Versus. Card changes outside unit techs: Nuke cost 250 to 200; Electromagnetic Blast research time +1 round and shield damage 20,000 to 30,000; Redeployment cooldown +1 round and cost 50 to 0; Dominion Core cost 100 to 50; Rhino, Scorpion, Sabertooth and Centurion at level 3+ leave the unit reinforcement pool. Adds 13 equipment cards.",
+      "changes": [
+        {
+          "unit": "hound",
+          "tech": "incendiary-bomb",
+          "summary": "Missile HP -30%; cost 250 to 300"
+        },
+        {
+          "unit": "hound",
+          "tech": "chamber-compression",
+          "summary": "Cost 300 to 250"
+        },
+        {
+          "unit": "sledgehammer",
+          "tech": "armor-piercing-bullets",
+          "summary": "Cost 100 to 150"
+        },
+        {
+          "unit": "centurion",
+          "summary": "Base ATK 1,569 to 1,743 (+11%); attack interval 0.9 s to 1.0 s"
+        },
+        {
+          "unit": "centurion",
+          "tech": "reactive-armor",
+          "summary": "Damage-reduction charges 5 to 7"
+        },
+        {
+          "unit": "crawler",
+          "tech": "subterranean-blitz",
+          "summary": "Damage reduction while burrowed 40% to 35%"
+        },
+        {
+          "unit": "crawler",
+          "tech": "replicate",
+          "summary": "Cost 250 to 200"
+        },
+        {
+          "unit": "fang",
+          "tech": "grenade-launcher",
+          "summary": "Cost 150 to 100"
+        },
+        {
+          "unit": "fang",
+          "tech": "ignite",
+          "summary": "Cost 150 to 100"
+        },
+        {
+          "unit": "tarantula",
+          "tech": "high-explosive-ammo",
+          "summary": "Cost 300 to 350"
+        },
+        {
+          "unit": "void-eye",
+          "summary": "Base ATK 1,144 to 1,087 (-5%)"
+        },
+        {
+          "unit": "void-eye",
+          "tech": "energy-shield",
+          "summary": "Cost 250 to 200"
+        },
+        {
+          "unit": "typhoon",
+          "summary": "Base ATK 88 to 93 (+5%)"
+        },
+        {
+          "unit": "typhoon",
+          "tech": "field-entrenchment",
+          "summary": "Range modifier +20 to +30"
+        },
+        {
+          "unit": "typhoon",
+          "tech": "field-reassembly",
+          "summary": "Respawn time 5 s to 3 s"
+        },
+        {
+          "unit": "typhoon",
+          "tech": "reactive-armor",
+          "summary": "Cost 150 to 100"
+        },
+        {
+          "unit": "stormcaller",
+          "tech": "incendiary-bomb",
+          "summary": "Cost 350 to 300; range modifier -20 to -15"
+        },
+        {
+          "unit": "stormcaller",
+          "tech": "launcher-overload",
+          "summary": "Range modifier -40 to -30"
+        },
+        {
+          "unit": "farseer",
+          "tech": "burst-mode",
+          "summary": "Missile count 12 to 14"
+        },
+        {
+          "unit": "farseer",
+          "tech": "electromagnetic-explosion",
+          "summary": "Cost 150 to 100"
+        },
+        {
+          "unit": "sabertooth",
+          "tech": "field-entrenchment",
+          "summary": "Range modifier +20 to +30"
+        },
+        {
+          "unit": "sabertooth",
+          "tech": "anti-air-missile",
+          "summary": "Damage 2,500 to 2,000, now +2,000 per level; range matches the unit's attack range"
+        },
+        {
+          "unit": "vortex",
+          "tech": "accumulator-shield",
+          "summary": "Shield HP 2,000 to 2,500"
+        },
+        {
+          "unit": "vortex",
+          "tech": "mobile-power-station",
+          "summary": "Cost 250 to 200"
+        }
+      ]
+    },
+    {
+      "version": "2.1.0a",
+      "title": "Update 2.1.0a",
+      "released": "2026-11-14",
+      "kind": "maintenance",
+      "source": "steam-news",
+      "steam_gid": "1849458702682855",
+      "summary": "Star Expedition difficulty tuning, network routing and bug fixes. No unit or tech balance changes.",
+      "changes": []
+    },
+    {
+      "version": "2.1.0.1",
+      "title": "Update 2.1.0.1 - Auto Battler Fest 50% Off Sale",
+      "released": "2026-11-19",
+      "kind": "maintenance",
+      "source": "steam-news",
+      "steam_gid": "1849827110427830",
+      "summary": "Star Expedition calibration only. No Standard Versus balance changes.",
+      "changes": []
+    },
+    {
+      "version": "2.1.0.2",
+      "title": "Update 2.1.0.2",
+      "released": "2026-11-25",
+      "kind": "maintenance",
+      "source": "steam-news",
+      "steam_gid": "1850460852979747",
+      "summary": "Bug fixes, including Sandworm targeting while burrowed and burrowed Crawlers versus Arclight Shockwave. No balance changes.",
+      "changes": []
+    },
+    {
+      "version": "2.1.0.3",
+      "title": "Update 2.1.0.3",
+      "released": "2026-12-03",
+      "kind": "maintenance",
+      "source": "steam-news",
+      "steam_gid": "1851095567572064",
+      "summary": "Network routing, corrupted-file detection and bug fixes. No balance changes.",
+      "changes": []
+    }
+  ],
+  "units": [
+    {
+      "id": "crawler",
+      "name": "Crawler",
+      "weight": "light",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": false
+      },
+      "squad_size": 24,
+      "range": 0,
+      "summary": "Fast melee swarm with the most bodies of any unit. Its main job is soaking shots and pulling enemy targeting away from your important units.",
+      "roles": [
+        "chaff",
+        "distraction",
+        "melee"
+      ],
+      "strengths": [
+        "Very high speed lets it arrive late or from the back and still reach the fight.",
+        "Many cheap bodies waste the shots of slow single-target units."
+      ],
+      "weaknesses": [
+        "Area damage and multi-target weapons clear it quickly.",
+        "Cannot attack air units."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "fang",
+      "name": "Fang",
+      "weight": "light",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": true
+      },
+      "squad_size": 18,
+      "range": 75,
+      "summary": "Cheap ranged squad that hits ground and air. Usually played as chaff that stands in front of key units; techs can turn it into chaff clear or a damage dealer.",
+      "roles": [
+        "chaff",
+        "anti-air",
+        "ranged"
+      ],
+      "strengths": [
+        "Hits air, so it gives a cheap early answer to Phoenix.",
+        "With Portable Shield it holds a line against slow single-target damage."
+      ],
+      "weaknesses": [
+        "Area damage and fast multi-shot units erase grouped Fangs.",
+        "Low HP per body."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-fang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fang",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "fortress",
+      "name": "Fortress",
+      "weight": "giant",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": false
+      },
+      "squad_size": 1,
+      "range": 100,
+      "summary": "Very tough giant guard robot. Its techs add shields, Fang production and an anti-air missile barrage.",
+      "roles": [
+        "frontline",
+        "tank",
+        "anti-air-tech"
+      ],
+      "strengths": [
+        "Huge HP pool holds the front line.",
+        "Anti-Air Barrage reaches air units through the ground units in front of them."
+      ],
+      "weaknesses": [
+        "Melting Point beams it down.",
+        "Cannot attack air at all without Anti-Air Barrage."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fortress",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "hacker",
+      "name": "Hacker",
+      "weight": "medium",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": false
+      },
+      "squad_size": 1,
+      "range": 110,
+      "summary": "Long-range control unit that takes over enemy ground units. Hacked units distract and damage their former army.",
+      "roles": [
+        "control",
+        "disruption"
+      ],
+      "strengths": [
+        "Strong against medium and heavy ground units such as Steel Ball, Sledgehammer and Rhino.",
+        "Hacked units next to a beam unit make it keep switching targets."
+      ],
+      "weaknesses": [
+        "Slow to switch targets, so it struggles against chaff.",
+        "Cannot attack air; Barrier and shields resist hacking."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-hacker",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-hacker",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "marksman",
+      "name": "Marksman",
+      "weight": "medium",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": true
+      },
+      "squad_size": 1,
+      "range": 140,
+      "summary": "Long-range sniper that fires slow, heavy shots at single targets, ground or air. Strongest in slow games where range decides fights.",
+      "roles": [
+        "single-target",
+        "long-range",
+        "anti-air"
+      ],
+      "strengths": [
+        "Outranges most units and punishes valuable targets such as Phoenix.",
+        "Cheap to buy and to level."
+      ],
+      "weaknesses": [
+        "Every shot spent on a small unit is wasted; swarms overwhelm it.",
+        "Fragile once something reaches it."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-marksman",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "melting-point",
+      "name": "Melting Point",
+      "weight": "giant",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": true
+      },
+      "squad_size": 1,
+      "range": 115,
+      "summary": "Giant beam that ramps up the longer it stays on one target. Built to kill other giants, and weak whenever something keeps breaking its lock.",
+      "roles": [
+        "anti-giant",
+        "single-target",
+        "ramping-beam"
+      ],
+      "strengths": [
+        "Ramping beam melts high-HP units such as Fortress and Vulcan.",
+        "Hits air as well as ground."
+      ],
+      "weaknesses": [
+        "Many small bodies or hacked units keep resetting the beam.",
+        "Giants it would beat can win if they lock on first, especially in the mirror and against Overlord."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "mustang",
+      "name": "Mustang",
+      "weight": "light",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": true
+      },
+      "squad_size": 12,
+      "range": 95,
+      "summary": "Fast all-purpose light tank that hits ground and air. Strong early against Fangs and light air, and a useful missile shield with the right tech.",
+      "roles": [
+        "anti-air",
+        "anti-light",
+        "flank-cover"
+      ],
+      "strengths": [
+        "Kills Fangs, Wasps and Phoenixes early.",
+        "High speed covers flanks."
+      ],
+      "weaknesses": [
+        "Low damage per shot struggles against armour and big HP pools.",
+        "Area damage, armour techs and fire pin it down."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-mustang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-mustang",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "weight": "medium",
+      "movement": "air",
+      "targets": {
+        "ground": true,
+        "air": true
+      },
+      "squad_size": 2,
+      "range": 120,
+      "summary": "Long-range strike aircraft, two per purchase, that snipes single targets and can be moved every round with Jump Drive.",
+      "roles": [
+        "air",
+        "single-target",
+        "harassment"
+      ],
+      "strengths": [
+        "Ground-only units such as Vulcan cannot shoot back.",
+        "Jump Drive lets it reposition to the side of the board with the least anti-air."
+      ],
+      "weaknesses": [
+        "Cheap anti-air (Fang, Mustang, Marksman) answers it early.",
+        "Fortress with Anti-Air Barrage reaches it through the units in front."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "steel-ball",
+      "name": "Steel Ball",
+      "weight": "medium",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": false
+      },
+      "squad_size": 4,
+      "range": 45,
+      "summary": "Fast, tough short-range beam unit. Its damage ramps on one target, which makes it a threat to giants once it connects.",
+      "roles": [
+        "anti-giant",
+        "ramping-beam",
+        "frontline"
+      ],
+      "strengths": [
+        "Ramping beam and high HP trade well into giants.",
+        "Big bodies also act as a blocking front line."
+      ],
+      "weaknesses": [
+        "Crawlers and hacked units keep resetting its beam.",
+        "Short range; it has to reach its target."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-steel-ball",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-steel-ball",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "stormcaller",
+      "name": "Stormcaller",
+      "weight": "medium",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": false
+      },
+      "squad_size": 4,
+      "range": 180,
+      "summary": "Fragile, very long-range rocket launcher. Its salvos punish grouped light units and anything slow or standing still.",
+      "roles": [
+        "artillery",
+        "area-damage",
+        "long-range"
+      ],
+      "strengths": [
+        "Splash rockets delete grouped Fangs and Mustangs.",
+        "Outranges almost everything and is good at breaking shields."
+      ],
+      "weaknesses": [
+        "Rockets can be intercepted and baited by cheap bodies.",
+        "Fragile, with a 40 m minimum range."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-stormcaller",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-stormcaller",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "vulcan",
+      "name": "Vulcan",
+      "weight": "giant",
+      "movement": "ground",
+      "targets": {
+        "ground": true,
+        "air": false
+      },
+      "squad_size": 1,
+      "range": 95,
+      "summary": "Giant flamethrower that sprays fire over an area. It deletes grouped small units and needs a partner that kills big targets.",
+      "roles": [
+        "anti-swarm",
+        "area-damage",
+        "frontline"
+      ],
+      "strengths": [
+        "Clears dense packs of light units such as Crawler, Fang and Mustang.",
+        "With damage techs it also handles medium units like Steel Ball at equal level."
+      ],
+      "weaknesses": [
+        "Low damage per hit against single high-HP targets.",
+        "Cannot attack air units."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    },
+    {
+      "id": "wasp",
+      "name": "Wasp",
+      "weight": "light",
+      "movement": "air",
+      "targets": {
+        "ground": true,
+        "air": true
+      },
+      "squad_size": 12,
+      "range": 50,
+      "summary": "Fast light aircraft in squads of twelve. Good for early harassment and as air chaff that ground-only units cannot touch.",
+      "roles": [
+        "air",
+        "harassment",
+        "air-chaff"
+      ],
+      "strengths": [
+        "Ground-only units such as Hacker and Vulcan cannot shoot it.",
+        "Absorbs shots meant for Phoenix and other valuable units."
+      ],
+      "weaknesses": [
+        "Mustang fire and Fortress Anti-Air Barrage shred it.",
+        "Short range."
+      ],
+      "evidence": [
+        {
+          "source": "wikigg-wasp",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-wasp",
+          "checked": "2026-12-05"
+        }
+      ],
+      "checked_patch": "2.1.0.3"
+    }
+  ],
+  "matchups": [
+    {
+      "id": "crawler-vs-melting-point",
+      "subject": "crawler",
+      "object": "melting-point",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "durable",
+      "why": "Each Crawler the beam kills forces it to retarget and restart its ramp.",
+      "favorable_when": [
+        "Crawlers reach the Melting Point before your opponent's chaff clear catches them."
+      ],
+      "weaker_when": [
+        "A Vulcan or other area damage clears the Crawlers on the way in.",
+        "The Melting Point has Crawler Production or Energy Diffraction."
+      ],
+      "techs": {
+        "object": [
+          "melting-point/crawler-production",
+          "melting-point/energy-diffraction"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "crawler-vs-marksman",
+      "subject": "crawler",
+      "object": "marksman",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "A Marksman spends a slow, heavy shot on each Crawler, and there are far more Crawlers than shots.",
+      "favorable_when": [
+        "The Crawlers reach the back line where the Marksman stands."
+      ],
+      "weaker_when": [
+        "The enemy also has area chaff clear such as a Vulcan."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "crawler-vs-stormcaller",
+      "subject": "crawler",
+      "object": "stormcaller",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "durable",
+      "why": "Crawler packs soak rocket salvos, then their speed carries them onto fragile Stormcallers.",
+      "favorable_when": [
+        "The Crawlers spread so that one salvo cannot hit the whole pack."
+      ],
+      "weaker_when": [
+        "Stormcallers with High-Explosive Ammo catch the pack grouped."
+      ],
+      "techs": {
+        "object": [
+          "stormcaller/high-explosive-ammo"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-stormcaller",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-stormcaller",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "fang-vs-phoenix",
+      "subject": "fang",
+      "object": "phoenix",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "patch-sensitive",
+      "why": "Fangs are cheap anti-air, and eighteen bodies take many Phoenix shots to clear.",
+      "favorable_when": [
+        "Early rounds, before Phoenixes have levels and damage techs."
+      ],
+      "weaker_when": [
+        "The Fangs took Grenade Launcher, which removes air targeting."
+      ],
+      "techs": {
+        "subject": [
+          "fang/grenade-launcher"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-fang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "fortress-vs-phoenix",
+      "subject": "fortress",
+      "object": "phoenix",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "patch-sensitive",
+      "why": "Anti-Air Barrage fires guided missiles that pass over ground units and hit only air.",
+      "favorable_when": [
+        "The Fortress has Anti-Air Barrage.",
+        "The enemy has three or more Phoenixes, or teched them early."
+      ],
+      "weaker_when": [
+        "Without Anti-Air Barrage a Fortress cannot attack air at all.",
+        "Jump Drive Phoenixes move to the side of the board the barrage does not cover."
+      ],
+      "techs": {
+        "subject": [
+          "fortress/anti-air-barrage"
+        ],
+        "object": [
+          "phoenix/jump-drive"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "fortress-vs-wasp",
+      "subject": "fortress",
+      "object": "wasp",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "patch-sensitive",
+      "why": "Anti-Air Barrage splash tears through Wasp squads, which have low HP per body.",
+      "favorable_when": [
+        "The Fortress has Anti-Air Barrage."
+      ],
+      "weaker_when": [
+        "Without Anti-Air Barrage the Fortress cannot hit Wasps at all."
+      ],
+      "techs": {
+        "subject": [
+          "fortress/anti-air-barrage"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-wasp",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fortress",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "hacker-vs-melting-point",
+      "subject": "hacker",
+      "object": "melting-point",
+      "relation": "contextual",
+      "grade": "moderate",
+      "durability": "durable",
+      "why": "Hacked units around the Melting Point keep it switching targets, which resets its beam.",
+      "favorable_when": [
+        "There are enemy units near the Melting Point to hack.",
+        "Your own heavy damage (for example a Fortress) uses the time the Hacker buys."
+      ],
+      "weaker_when": [
+        "The enemy kills hacked units quickly with fast chaff clear.",
+        "A Barrier protects the units around the Melting Point."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-hacker",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "hacker-vs-steel-ball",
+      "subject": "hacker",
+      "object": "steel-ball",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "A hacked Steel Ball is a tough, ramping unit turned against its own side.",
+      "favorable_when": [
+        "The Hacker is at least the same level as the Steel Balls."
+      ],
+      "weaker_when": [
+        "The enemy screens the Steel Balls with chaff, which the Hacker handles poorly."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-hacker",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-steel-ball",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-hacker",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "marksman-vs-phoenix",
+      "subject": "marksman",
+      "object": "phoenix",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "durable",
+      "why": "A Marksman outranges a Phoenix and hits air, so it lands heavy shots first.",
+      "favorable_when": [
+        "The board is slow and the fight is decided at long range."
+      ],
+      "weaker_when": [
+        "Phoenixes use Jump Drive to reach the Marksman from an uncovered angle.",
+        "Small units in front absorb the Marksman's shots."
+      ],
+      "techs": {
+        "object": [
+          "phoenix/jump-drive"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-marksman",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "melting-point-vs-vulcan",
+      "subject": "melting-point",
+      "object": "vulcan",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "The beam ramps on one big target, and the Vulcan's fire does little to a single giant.",
+      "favorable_when": [
+        "The beam reaches the Vulcan without small units in the way."
+      ],
+      "weaker_when": [
+        "The enemy screens the Vulcan with chaff that keeps breaking the beam."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "melting-point-vs-fortress",
+      "subject": "melting-point",
+      "object": "fortress",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "patch-sensitive",
+      "why": "A Fortress is one huge HP pool, the kind of target a ramping beam is built for.",
+      "favorable_when": [
+        "The beam holds a sustained lock on the Fortress.",
+        "Your chaff clear removes the Fangs and other bodies that would pull the beam away."
+      ],
+      "weaker_when": [
+        "Fang Production or fang shields keep giving the beam new targets.",
+        "A Fortress with Range Enhancement stays outside Melting Point range.",
+        "The Fortress side wins the race and damages the Melting Point first."
+      ],
+      "techs": {
+        "subject": [
+          "melting-point/energy-absorption",
+          "melting-point/range-enhancement"
+        ],
+        "object": [
+          "fortress/fang-production",
+          "fortress/range-enhancement"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "mustang-vs-phoenix",
+      "subject": "mustang",
+      "object": "phoenix",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "patch-sensitive",
+      "why": "Twelve fast Mustangs put steady fire on two Phoenixes from the ground.",
+      "favorable_when": [
+        "The Mustangs have Range Enhancement, since a Phoenix outranges them without it.",
+        "Aerial Specialization adds damage and range against air."
+      ],
+      "weaker_when": [
+        "Jump Drive Phoenixes reposition away from the Mustangs."
+      ],
+      "techs": {
+        "subject": [
+          "mustang/range-enhancement",
+          "mustang/aerial-specialization"
+        ],
+        "object": [
+          "phoenix/jump-drive"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-mustang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-mustang",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "mustang-vs-wasp",
+      "subject": "mustang",
+      "object": "wasp",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "Mustangs outrange Wasps and fire fast enough to clear light aircraft.",
+      "favorable_when": [
+        "Mustangs cover the flank the Wasps attack."
+      ],
+      "weaker_when": [
+        "Wasps jump to a flank with no Mustangs."
+      ],
+      "techs": {
+        "subject": [
+          "mustang/aerial-specialization",
+          "mustang/high-explosive-ammo"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-mustang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-wasp",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-wasp",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "mustang-vs-stormcaller",
+      "subject": "mustang",
+      "object": "stormcaller",
+      "relation": "contextual",
+      "grade": "moderate",
+      "durability": "patch-sensitive",
+      "why": "Missile Interceptor shoots down Stormcaller rockets before they land.",
+      "favorable_when": [
+        "The Mustangs have Missile Interceptor, about one Mustang squad per Stormcaller squad."
+      ],
+      "weaker_when": [
+        "Without the tech, Stormcaller splash hurts grouped Mustangs.",
+        "Long continuous interception lowers its efficiency.",
+        "Stormcallers with Launcher Overload or Heavy Missile push rockets through."
+      ],
+      "avoid": "Leveling Mustangs only for interception; a level 3 squad intercepts about as many missiles as level 1.",
+      "techs": {
+        "subject": [
+          "mustang/missile-interceptor"
+        ],
+        "object": [
+          "stormcaller/launcher-overload",
+          "stormcaller/heavy-missile"
+        ]
+      },
+      "cost_note": "Interception uses the Mustangs' attacks, so they deal less damage that round.",
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "mm-mustang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-stormcaller",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-mustang",
+          "checked": "2026-12-05",
+          "note": "Confirms the tech mechanics only."
+        }
+      ]
+    },
+    {
+      "id": "phoenix-vs-vulcan",
+      "subject": "phoenix",
+      "object": "vulcan",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "A Vulcan cannot target air, so Phoenixes shoot it freely.",
+      "favorable_when": [
+        "The Vulcan's side lacks anti-air near it."
+      ],
+      "weaker_when": [
+        "The Vulcan has Best Partner, whose Marksman shoots air."
+      ],
+      "techs": {
+        "object": [
+          "vulcan/best-partner"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "steel-ball-vs-melting-point",
+      "subject": "steel-ball",
+      "object": "melting-point",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "patch-sensitive",
+      "why": "Four tough Steel Balls absorb the beam while their own ramping beams build on the Melting Point.",
+      "favorable_when": [
+        "The Steel Balls reach the Melting Point.",
+        "Energy Absorption and Range Enhancement let them heal faster than the beam damages them."
+      ],
+      "weaker_when": [
+        "There is too little chaff clear in front for the Steel Balls to connect.",
+        "EMP from Electromagnetic Barrage strips their techs."
+      ],
+      "techs": {
+        "subject": [
+          "steel-ball/energy-absorption",
+          "steel-ball/range-enhancement"
+        ],
+        "object": [
+          "melting-point/electromagnetic-barrage"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-steel-ball",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "stormcaller-vs-fang",
+      "subject": "stormcaller",
+      "object": "fang",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "Splash rockets from long range wipe grouped Fangs before they can fire back.",
+      "favorable_when": [
+        "The Fangs stand grouped in front of a slow army.",
+        "The Stormcallers have High-Explosive Ammo."
+      ],
+      "weaker_when": [
+        "Missile interception covers the Fangs."
+      ],
+      "techs": {
+        "subject": [
+          "stormcaller/high-explosive-ammo"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-stormcaller",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-fang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-stormcaller",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "vulcan-vs-crawler",
+      "subject": "vulcan",
+      "object": "crawler",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "Area fire hits a whole Crawler pack at once, and each Crawler has little HP.",
+      "favorable_when": [
+        "The Crawlers come down one lane in a tight group.",
+        "A Fang or other bait in front of the Vulcan pulls the Crawlers into its fire."
+      ],
+      "weaker_when": [
+        "Crawlers arrive from several sides or are held back and sent in late.",
+        "A tanky unit in front of the Crawlers draws the Vulcan's fire first."
+      ],
+      "avoid": "Feeding more light chaff into the Vulcan's firing lane.",
+      "techs": {
+        "object": [
+          "crawler/subterranean-blitz",
+          "crawler/loose-formation"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "vulcan-vs-fang",
+      "subject": "vulcan",
+      "object": "fang",
+      "relation": "favorable",
+      "grade": "strong",
+      "durability": "durable",
+      "why": "Fangs stand in tight groups with low HP per body, which is what area fire punishes.",
+      "favorable_when": [
+        "The Fangs are grouped in front of their own army."
+      ],
+      "weaker_when": [
+        "The Fangs sit beyond the Vulcan's reach and other units screen the approach."
+      ],
+      "techs": {
+        "object": [
+          "fang/portable-shield"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fang",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "vulcan-vs-mustang",
+      "subject": "vulcan",
+      "object": "mustang",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "patch-sensitive",
+      "why": "Mustangs are light bodies; once fire reaches them they die quickly.",
+      "favorable_when": [
+        "The Vulcan has Incendiary Bomb to reach Mustangs that kite outside flame range."
+      ],
+      "weaker_when": [
+        "Mustangs with Range Enhancement stay spread out and keep their distance."
+      ],
+      "techs": {
+        "subject": [
+          "vulcan/incendiary-bomb"
+        ],
+        "object": [
+          "mustang/range-enhancement"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-mustang",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "wasp-vs-marksman",
+      "subject": "wasp",
+      "object": "marksman",
+      "relation": "favorable",
+      "grade": "moderate",
+      "durability": "durable",
+      "why": "Twelve fast Wasps reach a lone Marksman, and each slow shot kills only one of them.",
+      "favorable_when": [
+        "Jump Drive lets the Wasps strike from the side the Marksman faces least."
+      ],
+      "weaker_when": [
+        "Mustangs or a Fortress with Anti-Air Barrage guard the Marksman."
+      ],
+      "techs": {
+        "subject": [
+          "wasp/jump-drive"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-wasp",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-wasp",
+          "checked": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "synergies": [
+    {
+      "id": "vulcan-marksman",
+      "units": [
+        "vulcan",
+        "marksman"
+      ],
+      "why": "The Vulcan clears chaff and the Marksman kills the big targets the Vulcan cannot; Best Partner adds a Marksman for free.",
+      "techs": [
+        "vulcan/best-partner"
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "vulcan-melting-point",
+      "units": [
+        "vulcan",
+        "melting-point"
+      ],
+      "why": "The Vulcan burns the chaff that would distract the beam, and the beam kills the giants that stall the Vulcan.",
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "crawler-steel-ball",
+      "units": [
+        "crawler",
+        "steel-ball"
+      ],
+      "why": "Steel Balls in front draw area fire while fast Crawlers run past to reach other targets.",
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "fortress-fang",
+      "units": [
+        "fortress",
+        "fang"
+      ],
+      "why": "Fangs, from Fang Production or bought separately, give the Fortress a screen of bodies, and Barrier protects the Fangs.",
+      "techs": [
+        "fortress/fang-production",
+        "fortress/barrier"
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fortress",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "hacker-mustang",
+      "units": [
+        "hacker",
+        "mustang"
+      ],
+      "why": "The Hacker turns heavy ground units, and Mustangs cover the air and chaff the Hacker cannot handle.",
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-hacker",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-hacker",
+          "checked": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "swarm",
+      "title": "I want to swarm and overwhelm targeting",
+      "core": [
+        "crawler",
+        "fang"
+      ],
+      "partners": [
+        "steel-ball"
+      ],
+      "summary": "Flood the board with cheap bodies so slow single-target units waste their shots. Crawler is the fast option; Fang is slower but ranged, hits air, and can take a shield.",
+      "works_when": [
+        "The enemy relies on slow, heavy single-target damage such as Marksman, Melting Point or Steel Ball.",
+        "Crawlers arrive from several angles or late in the fight.",
+        "A tough unit in front draws area fire away from the swarm."
+      ],
+      "breaks_when": [
+        "The enemy has area damage such as Vulcan, Arclight, Fire Badger or Wraith.",
+        "Stormcaller splash catches grouped Fangs."
+      ],
+      "tech_directions": [
+        "crawler/replicate",
+        "crawler/subterranean-blitz",
+        "fang/portable-shield"
+      ],
+      "upgrades": {
+        "fang": [
+          "fang/portable-shield"
+        ]
+      },
+      "patch_note": "Update 2.1 cut Subterranean Blitz damage reduction from 40% to 35% and made Replicate cheaper (250 to 200).",
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fang",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "heavy-single-target",
+      "title": "I want heavy single-target damage",
+      "core": [
+        "melting-point"
+      ],
+      "partners": [
+        "vulcan",
+        "crawler"
+      ],
+      "summary": "Melting Point is the clearest example: a beam that ramps the longer it stays on one big target. Its partners and techs exist to keep that lock.",
+      "works_when": [
+        "Your chaff clear removes the small units in front of the enemy giant.",
+        "Range Enhancement lets the beam connect from the back line."
+      ],
+      "breaks_when": [
+        "Crawlers, hacked units or Steel Balls keep breaking the beam.",
+        "The enemy giant locks onto your Melting Point first.",
+        "EMP removes Energy Absorption and range."
+      ],
+      "tech_directions": [
+        "melting-point/range-enhancement",
+        "melting-point/energy-absorption",
+        "melting-point/electromagnetic-barrage",
+        "melting-point/crawler-production"
+      ],
+      "upgrades": {
+        "melting-point": [
+          "melting-point/range-enhancement",
+          "melting-point/energy-absorption"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "punish-swarm",
+      "title": "I want to punish a swarm",
+      "core": [
+        "vulcan"
+      ],
+      "partners": [
+        "marksman",
+        "phoenix",
+        "melting-point"
+      ],
+      "summary": "Vulcan is the clearest giant-sized answer to grouped light units. Pair it with something that kills big targets, because the Vulcan's fire does little to them.",
+      "works_when": [
+        "The enemy feeds chaff into one lane.",
+        "A single-target partner handles the Fortress, Melting Point or other giant the enemy switches to."
+      ],
+      "breaks_when": [
+        "The enemy pivots into giants or air, which the Vulcan cannot answer.",
+        "Chaff arrives from several directions."
+      ],
+      "tech_directions": [
+        "vulcan/best-partner",
+        "vulcan/incendiary-bomb",
+        "vulcan/scorching-fire"
+      ],
+      "upgrades": {
+        "vulcan": [
+          "vulcan/incendiary-bomb",
+          "vulcan/best-partner"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "air-pressure",
+      "title": "I want mobile air pressure",
+      "core": [
+        "phoenix"
+      ],
+      "partners": [
+        "wasp"
+      ],
+      "summary": "Phoenix gives two long-range attackers per purchase and, with Jump Drive, moves to a new spot every round. It works where the enemy has gaps in anti-air.",
+      "works_when": [
+        "The enemy army is mostly ground-only units such as Vulcan or Hacker.",
+        "Wasps in front absorb anti-air fire."
+      ],
+      "breaks_when": [
+        "Marksman, Mustang or Fang answer early.",
+        "A Fortress with Anti-Air Barrage appears, especially against three or more Phoenixes."
+      ],
+      "tech_directions": [
+        "phoenix/jump-drive",
+        "phoenix/charged-shot"
+      ],
+      "upgrades": {
+        "phoenix": [
+          "phoenix/jump-drive"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "threat_classes": [
+    {
+      "id": "dense-light-swarm",
+      "title": "Dense light swarm",
+      "looks_like": "Many cheap bodies, such as Crawlers or Fangs, flooding one lane.",
+      "examples": [
+        "crawler",
+        "fang"
+      ],
+      "candidates": [
+        "vulcan",
+        "arclight",
+        "fire-badger",
+        "wraith",
+        "stormcaller"
+      ],
+      "complement": "Something that damages heavy units, for when the enemy switches to giants.",
+      "failure_mode": "The opponent pivots into giants or heavies that area damage does little to.",
+      "notes": [
+        "Wraith's multi-target shots cannot be blocked by other units, so it clears Crawlers reliably."
+      ],
+      "upgrades": {
+        "vulcan": [
+          "vulcan/incendiary-bomb",
+          "vulcan/best-partner"
+        ]
+      },
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "giant-hp-sinks",
+      "title": "One or a few giant HP sinks",
+      "looks_like": "A Fortress, Vulcan or similar giant absorbing everything you throw at it.",
+      "examples": [
+        "fortress",
+        "vulcan"
+      ],
+      "candidates": [
+        "melting-point",
+        "steel-ball"
+      ],
+      "complement": "Chaff clear, so your beams connect with the giant.",
+      "failure_mode": "Your anti-giant unit gets distracted by chaff, or the giant locks onto it first.",
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-steel-ball",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "air-mass",
+      "title": "Air mass",
+      "looks_like": "Phoenixes or Wasps striking from range or jumping to an open flank.",
+      "examples": [
+        "phoenix",
+        "wasp"
+      ],
+      "candidates": [
+        "mustang",
+        "fang",
+        "marksman",
+        "fortress"
+      ],
+      "complement": "A ground front line that holds while your anti-air works.",
+      "failure_mode": "Jump Drive aircraft move to the side of the board your anti-air does not cover.",
+      "notes": [
+        "A Fortress hits air only with the Anti-Air Barrage tech.",
+        "Fang loses air targeting if it takes Grenade Launcher."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-wasp",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "long-range-missiles",
+      "title": "Long-range missile artillery",
+      "looks_like": "Stormcaller salvos landing on your army from far behind the enemy line.",
+      "examples": [
+        "stormcaller"
+      ],
+      "candidates": [
+        "mustang",
+        "crawler",
+        "sledgehammer",
+        "war-factory"
+      ],
+      "complement": "Chaff or a front line that soaks the salvos.",
+      "failure_mode": "Interception loses efficiency over a long round, and Launcher Overload or Heavy Missile push rockets through.",
+      "notes": [
+        "Roughly one Missile Interceptor Mustang squad per Stormcaller squad.",
+        "Against a very large Stormcaller investment, War Factory interception is an option."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "mm-mustang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-stormcaller",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-stormcaller",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "single-target-beams",
+      "title": "High-value single-target beams",
+      "looks_like": "Melting Point or Steel Ball beams ramping up on your best units.",
+      "examples": [
+        "melting-point",
+        "steel-ball"
+      ],
+      "candidates": [
+        "crawler",
+        "hacker",
+        "fang"
+      ],
+      "complement": "Enough damage to punish the beam unit while it is distracted.",
+      "failure_mode": "Your chaff is cleared too quickly, often by a Vulcan the enemy pairs with the beam.",
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ]
+    }
+  ],
+  "techs": [
+    {
+      "unit": "abyss",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-abyss",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-wraith",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-photon-coating",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "Adds 40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "unranked",
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "dark-companion",
+          "name": "Dark Companion",
+          "effect": "Summons one Wraith of the Abyss's rank when each fight starts.",
+          "icon": {
+            "glyph": "summon"
+          },
+          "summons": {
+            "unit": "wraith",
+            "rank": "same"
+          },
+          "tier": "unranked",
+          "take_when": [
+            "Your army lacks chaff clear and the Abyss is your main damage."
+          ],
+          "skip_when": [
+            "The enemy can already kill air units quickly with single-target anti-air."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-1-11-1-2",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "photon-coating",
+          "name": "Photon Coating",
+          "effect": "For 30 s from fight start, takes 30% less damage; ignores EMP, Ignite, Acid, Degeneration.",
+          "icon": {
+            "glyph": "photon"
+          },
+          "tier": "unranked",
+          "take_when": [
+            "The enemy relies on EMP, Ignite, Acid or Degeneration Beam against the Abyss."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "wikigg-photon-coating",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "disintegration",
+          "name": "Disintegration",
+          "effect": "Every 15 s, ground enemies within 250m lose 20% current HP and slow.",
+          "icon": {
+            "glyph": "disintegrate"
+          },
+          "tier": "unranked",
+          "skip_when": [
+            "The enemy army is mostly air."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "swarm-missiles",
+          "name": "Swarm Missiles",
+          "effect": "Every 15 s fires a volley of missiles at nearby ground enemies.",
+          "icon": {
+            "glyph": "volley"
+          },
+          "tier": "strong",
+          "skip_when": [
+            "The enemy army is mostly air."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "wreckage-recycling",
+          "name": "Wreckage Recycling",
+          "effect": "Adds 35% attack; each kill heals the Abyss by the victim's HP.",
+          "icon": {
+            "glyph": "recycle"
+          },
+          "tier": "unranked",
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "vertical-sweep",
+          "name": "Vertical Sweep",
+          "effect": "Adds 50% attack; the beam sweeps front-to-back across targets.",
+          "icon": {
+            "glyph": "sweep"
+          },
+          "tier": "unranked",
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-abyss",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "arclight",
+      "trap": "Teching Arclights for chaff clear; their techs add less to it than other chaff clearers' techs do.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-arclight",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-arclight",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "electromagnetic-shot",
+          "name": "Electromagnetic Shot",
+          "effect": "Hits disable the target's techs and slow it by 40%.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Enemies rely on Armor Enhancement or Field Maintenance.",
+            "Crawler acid or Mechanical Division Steel Balls threaten the line."
+          ],
+          "skip_when": [
+            "Another unit in the army can carry EMP more cheaply."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "Usually the first Arclight tech."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "+50% HP and blocks 60 damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Tempo play against low-damage, rapid-fire units.",
+            "Flanking, or holding a push to pin down small enemy units."
+          ],
+          "skip_when": [
+            "The enemy answers with high-damage single shots."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "charged-shot",
+          "name": "Charged Shot",
+          "effect": "+300% attack with a 35% longer attack interval.",
+          "icon": {
+            "glyph": "charged"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Medium targets such as Sledgehammers and Steel Balls."
+          ],
+          "skip_when": [
+            "The Arclight's job is clearing swarms of small units."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "anti-aircraft-ammunition",
+          "name": "Anti-Aircraft Ammunition",
+          "effect": "Lets the Arclight attack air units.",
+          "icon": {
+            "glyph": "anti-air"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "Mustangs or another anti-air unit can answer the air more cheaply.",
+            "The enemy fields shielded Wasps that would tie up high-rank Arclights."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "elite-marksman",
+          "name": "Elite Marksman",
+          "effect": "+5 range and +17% attack per rank.",
+          "icon": {
+            "glyph": "reticle",
+            "badge": "elite"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Late game, on high-rank Arclights built for damage."
+          ],
+          "skip_when": [
+            "Low-rank Arclights."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "shockwave",
+          "name": "Shockwave",
+          "effect": "Hits release a 30 m shockwave for 75 damage; -5 range.",
+          "icon": {
+            "glyph": "shockwave"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You need extra area chaff clear."
+          ],
+          "skip_when": [
+            "Late game; its fixed damage does not grow with rank."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-arclight",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "crawler",
+      "trap": "Buying Replicate before the first free-unit round, which hands the opponent a cheap hard counter.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-crawler",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-crawler",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "mechanical-rage",
+          "name": "Mechanical Rage",
+          "effect": "+5 move speed and 0.2 s shorter attack interval.",
+          "icon": {
+            "glyph": "rage"
+          },
+          "order": 3,
+          "tier": "situational",
+          "take_when": [
+            "You already run Replicate and Impact Drill on carry Crawlers."
+          ],
+          "skip_when": [
+            "The Crawlers are only chaff."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "replicate",
+          "name": "Replicate",
+          "effect": "Enemies destroyed by Crawlers become extra Crawlers.",
+          "advice": "Very strong, but buying it before the opponent's free-unit round invites a hard counter.",
+          "icon": {
+            "glyph": "replicate"
+          },
+          "summons": {
+            "unit": "crawler",
+            "rank": "unstated"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "The enemy leaves isolated units your Crawlers can kill.",
+            "You fight Crawler-versus-Crawler battles."
+          ],
+          "skip_when": [
+            "Before the first free-unit round."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "subterranean-blitz",
+          "name": "Subterranean Blitz",
+          "effect": "+3 speed; burrows with no enemy within 50 m, taking 35% less damage.",
+          "icon": {
+            "glyph": "burrow"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy clears chaff with fire, Mustangs or Fangs."
+          ],
+          "skip_when": [
+            "The Crawlers are teched as damage carries."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "acidic-explosion",
+          "name": "Acidic Explosion",
+          "effect": "Dead Crawlers leave acid that drains HP and makes targets take 250% damage.",
+          "advice": "Good against giants, but the timing is hard to get right.",
+          "icon": {
+            "glyph": "acid"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on giants such as Fortress or War Factory."
+          ],
+          "skip_when": [
+            "The enemy has Photon Coating or a Fortress barrier ready."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "impact-drill",
+          "name": "Impact Drill",
+          "effect": "+125% attack.",
+          "advice": "Wins Crawler-versus-Crawler fights.",
+          "icon": {
+            "glyph": "drill"
+          },
+          "order": 2,
+          "tier": "strong",
+          "take_when": [
+            "Crawler-versus-Crawler fights.",
+            "The enemy has no good answer to Crawlers."
+          ],
+          "skip_when": [
+            "The Crawlers are only there to absorb fire."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "loose-formation",
+          "name": "Loose Formation",
+          "effect": "Crawlers lose 40% HP and spread out, which blunts area damage.",
+          "icon": {
+            "glyph": "spread"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Later rounds, when the enemy relies on area damage to clear Crawlers."
+          ],
+          "skip_when": [
+            "The enemy clears Crawlers with single-target fire such as Fangs or Mustangs."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-crawler",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "fang",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-fang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fang",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "ignite",
+          "name": "Ignite",
+          "effect": "Hits may set the target on fire, draining HP and blocking healing.",
+          "advice": "Worth it when a giant stands in front of the Fangs.",
+          "icon": {
+            "glyph": "fire"
+          },
+          "tier": "situational",
+          "take_when": [
+            "A giant such as a Melting Point with Energy Absorption or a War Factory stands in front of the Fangs."
+          ],
+          "skip_when": [
+            "The Fangs face no giants."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You are building Grenade Launcher Fangs to clear chaff."
+          ],
+          "skip_when": [
+            "The Fangs are only chaff."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "mechanical-rage",
+          "name": "Mechanical Rage",
+          "effect": "+5 move speed and 0.5 s shorter attack interval.",
+          "icon": {
+            "glyph": "rage"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Fortress Fang Production Fangs need to reach the front faster.",
+            "Grenade Launcher Fangs need to clear chaff faster."
+          ],
+          "skip_when": [
+            "The Fangs are only chaff."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "portable-shield",
+          "name": "Portable Shield",
+          "effect": "Each Fang gets a shield equal to its HP, blocking at least one hit.",
+          "advice": "Best against slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer.",
+          "icon": {
+            "glyph": "shield"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on slow single-target damage such as Rhino, Scorpion, Fortress, Arclight or Sledgehammer."
+          ],
+          "skip_when": [
+            "The enemy clears chaff with fire or fast area damage."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "armor-piercing-bullets",
+          "name": "Armor-Piercing Bullets",
+          "effect": "+50% attack.",
+          "icon": {
+            "glyph": "pierce"
+          },
+          "tier": "niche",
+          "take_when": [
+            "You are deliberately building damage Fangs with Range and Mechanical Rage."
+          ],
+          "skip_when": [
+            "The Fangs are chaff."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "grenade-launcher",
+          "name": "Grenade Launcher",
+          "effect": "Splash grenades and +10 range, but the Fangs can no longer hit air.",
+          "icon": {
+            "glyph": "lob"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You need extra ground chaff clear and other units cover anti-air."
+          ],
+          "skip_when": [
+            "The Fangs are part of your anti-air."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-fang",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "fire-badger",
+      "trap": "Building Scorching Charge Badgers into Scorpions, Hackers or Void Eye Electromagnetic Armor, which turn the blast against your own army.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-fire-badger",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fire-badger",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "Carry Badgers; teched first or second with Scorching Fire.",
+            "Badgers cannot reach front chaff such as Fangs and Mustangs."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "napalm",
+          "name": "Napalm",
+          "effect": "Hits set a 12 m area burning; -30% HP.",
+          "icon": {
+            "glyph": "napalm"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Leveled Crawler swarms, especially subterranean blitz Crawlers."
+          ],
+          "skip_when": [
+            "Your Badgers cannot afford to lose HP."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "ignite",
+          "name": "Ignite",
+          "effect": "Hits may set the target burning, blocking healing for 2 s.",
+          "icon": {
+            "glyph": "fire"
+          },
+          "tier": "trap",
+          "skip_when": [
+            "Almost always; MechaMonarch says never to tech it."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "field-maintenance",
+          "name": "Field Maintenance",
+          "effect": "+30% HP and fast self-repair while taking damage.",
+          "icon": {
+            "glyph": "repair"
+          },
+          "tier": "strong",
+          "take_when": [
+            "Badgers serve as a frontline tank for the army."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "scorching-fire",
+          "name": "Scorching Fire",
+          "effect": "+85% attack.",
+          "icon": {
+            "glyph": "fire-up"
+          },
+          "order": 2,
+          "tier": "core",
+          "take_when": [
+            "Carry Badgers; teched first or second with Range.",
+            "Medium units such as Sledgehammers and Steel Balls, or enemy Armor Enhancement."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "scorching-charge",
+          "name": "Scorching Charge",
+          "effect": "+80% HP; below half HP it charges and explodes, burning the ground.",
+          "icon": {
+            "glyph": "fire-up"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Boom build, teched first, with Badgers on or close to the line."
+          ],
+          "skip_when": [
+            "The enemy has Scorpions, Hackers or Void Eyes with Electromagnetic Armor.",
+            "Your own chaff stands where the blast would kill it."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-fire-badger",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "counter-fire",
+          "name": "Counter-Fire",
+          "effect": "+50% HP; taking damage grants +70 range for 20 s.",
+          "icon": {
+            "glyph": "counter"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Carry Badgers need extra range once the fight starts."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-fire-badger",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "fortress",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fortress",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "barrier",
+          "name": "Barrier",
+          "effect": "Shield dome protects allies inside; shield HP grows with rank.",
+          "icon": {
+            "glyph": "barrier"
+          },
+          "tier": "strong",
+          "take_when": [
+            "Fragile light units such as Fangs, Mustangs or Hounds stand under the Fortress.",
+            "The enemy uses fire, acid or battlefield abilities."
+          ],
+          "skip_when": [
+            "Nothing fragile stands near the Fortress and the enemy has no area damage."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The Fortress runs Launcher Overload.",
+            "Enemy Melting Points threaten it from range."
+          ],
+          "skip_when": [
+            "The Fortress is your front-line tank or barrier carrier."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "anti-air-barrage",
+          "name": "Anti-Air Barrage",
+          "effect": "Every 10 s fires 16 missiles that hit air units only.",
+          "advice": "The most important Fortress tech against Phoenix or Wasp armies.",
+          "icon": {
+            "glyph": "anti-air"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy has several air units or air techs, such as Phoenix or Wasp armies."
+          ],
+          "skip_when": [
+            "The enemy has no meaningful air."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "fang-production",
+          "name": "Fang Production",
+          "effect": "Produces eight Fangs every 36 s, three times per fight.",
+          "icon": {
+            "glyph": "summon",
+            "badge": "production"
+          },
+          "summons": {
+            "unit": "fang",
+            "rank": "unstated"
+          },
+          "tier": "strong",
+          "take_when": [
+            "Late game, to shield the Fortress from Melting Points, Scorpions or other heavy single-target damage."
+          ],
+          "skip_when": [
+            "The enemy has strong chaff clear such as fire or Mustangs."
+          ],
+          "confidence": "high",
+          "evidence": [
+            {
+              "source": "wikigg-fortress",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-fortress",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-thread-spawning-rules",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-guide-mechanics-faq",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "launcher-overload",
+          "name": "Launcher Overload",
+          "effect": "Halves the attack interval; -20 range.",
+          "icon": {
+            "glyph": "overload"
+          },
+          "tier": "strong",
+          "take_when": [
+            "The Fortress fights on the front line and must clear chaff and medium units."
+          ],
+          "skip_when": [
+            "The Fortress needs every metre of range to stay safe."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "elite-marksman",
+          "name": "Elite Marksman",
+          "effect": "+5 range and +25% attack per rank.",
+          "icon": {
+            "glyph": "reticle",
+            "badge": "elite"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You have a high-rank Fortress you can keep alive."
+          ],
+          "skip_when": [
+            "Your Fortresses are low rank."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "doubleshot",
+          "name": "Doubleshot",
+          "effect": "Two shells per attack; reload 12% slower.",
+          "icon": {
+            "glyph": "doubleshot"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "The Fortress also has to clear chaff."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "+50% HP and blocks 60 damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "niche",
+          "take_when": [
+            "Early, to push Fortresses into chaff and force an enemy Melting Point."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "rocket-punch",
+          "name": "Rocket Punch",
+          "effect": "At 85% and 55% HP, launches a long-range punch with area damage.",
+          "icon": {
+            "glyph": "punch"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on Replicate Crawlers.",
+            "The enemy commits to air and you need to clear its ground units."
+          ],
+          "skip_when": [
+            "You need reliable damage; MechaMonarch reports the punch sometimes fails to fire."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "solid-shot",
+          "name": "Solid Shot",
+          "effect": "+60 range, attacks 0.7 s slower, slightly smaller splash.",
+          "icon": {
+            "glyph": "solid-shot"
+          },
+          "tier": "unranked",
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-fortress",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "hacker",
+      "trap": "Pairing Hackers with heavy single-target damage that kills the units they are trying to take over.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-hacker",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-hacker",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "multi-control",
+          "name": "Multi Control",
+          "effect": "Fires five much weaker control beams at 25 less range.",
+          "icon": {
+            "glyph": "beam-split"
+          },
+          "tier": "niche",
+          "take_when": [
+            "The enemy board has no large units, only many small ones.",
+            "Your Hackers are high rank and face many teched Fangs."
+          ],
+          "skip_when": [
+            "Anything high rank stands in front of your Hackers."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "barrier",
+          "name": "Barrier",
+          "effect": "Projects a shield dome over nearby allies; dome HP grows with rank.",
+          "icon": {
+            "glyph": "barrier"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Late game, when the Hackers stand near valuable allies to protect.",
+            "Hackers sit behind fragile units such as Mustangs.",
+            "Fire or missiles threaten your line during a push."
+          ],
+          "skip_when": [
+            "Few allied units stand inside the dome's reach."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "Your Hackers die before their hacks complete."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "enhanced-control",
+          "name": "Enhanced Control",
+          "effect": "Hacked units heal to full HP the moment they switch sides.",
+          "icon": {
+            "glyph": "control"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Late game, when hacks regularly complete on big units.",
+            "The enemy sends large units down the flanks or line."
+          ],
+          "skip_when": [
+            "Hacks rarely finish before the target dies or the Hacker falls."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "electromagnetic-interference",
+          "name": "Electromagnetic Interference",
+          "effect": "Hits disable the target's techs and slow it by 40%.",
+          "advice": "Strips Marksman Assault Mode before the hack lands.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Enemy tanks rely on techs such as Marksman Assault Mode.",
+            "You need to slow rushing units cheaply."
+          ],
+          "skip_when": [
+            "Enemy frontline units carry no important techs."
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "unit": "marksman",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-marksman",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "doubleshot",
+          "name": "Doubleshot",
+          "effect": "Two bullets per attack; reload 15% slower.",
+          "icon": {
+            "glyph": "doubleshot"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Your Marksmen must kill high-HP targets and the chaff in front is already handled."
+          ],
+          "skip_when": [
+            "Several Marksmen tend to fire at the same target and overkill it."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "The enemy has long-range units such as Stormcaller or Phoenix."
+          ],
+          "skip_when": [
+            "The Marksmen run Assault Mode as a front line."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "quick-reload",
+          "name": "Quick Reload",
+          "effect": "Halves the attack interval but cuts attack by 60%.",
+          "icon": {
+            "glyph": "reload"
+          },
+          "order": 3,
+          "tier": "strong",
+          "take_when": [
+            "Your Marksmen waste shots overkilling small and medium units."
+          ],
+          "skip_when": [
+            "The targets that matter are a few high-HP units."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "electromagnetic-shot",
+          "name": "Electromagnetic Shot",
+          "effect": "Hits disable the target's techs and slow it by 40%.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "strong",
+          "take_when": [
+            "The enemy relies on techs such as respawning Phoenixes or range upgrades on giants."
+          ],
+          "skip_when": [
+            "Another core unit already brings EMP."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "elite-marksman",
+          "name": "Elite Marksman",
+          "effect": "+5 range and +17% attack per rank.",
+          "icon": {
+            "glyph": "reticle",
+            "badge": "elite"
+          },
+          "order": 2,
+          "tier": "core",
+          "take_when": [
+            "Your Marksmen are already levelled or will level over the game."
+          ],
+          "skip_when": [
+            "The Marksmen are rank 1 and the game is short."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "shooting-squad",
+          "name": "Shooting Squad",
+          "effect": "Summons four Fangs of the same rank at the start of each fight.",
+          "icon": {
+            "glyph": "summon"
+          },
+          "summons": {
+            "unit": "fang",
+            "rank": "same"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You already have many Marksmen on the board and need chaff without spending deployments.",
+            "You got an early Subsidized Marksman card."
+          ],
+          "skip_when": [
+            "You have only a few Marksmen."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "assault-mode",
+          "name": "Assault Mode",
+          "effect": "+500% HP, +60% attack, faster, splash damage, but 70 less range.",
+          "icon": {
+            "glyph": "transform"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You want to play Marksmen aggressively as a front line from a weak opening."
+          ],
+          "skip_when": [
+            "The Marksmen are back-line snipers.",
+            "The enemy has Fortresses."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "aerial-specialization",
+          "name": "Aerial Specialization",
+          "effect": "+90% attack and +30 range against air units.",
+          "icon": {
+            "glyph": "air"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy fields Wraiths, Overlords or other air units."
+          ],
+          "skip_when": [
+            "The enemy has no air units."
+          ],
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "unit": "melting-point",
+      "trap": "Relying on Energy Diffraction or Energy Absorption when the enemy has EMP.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "energy-absorption",
+          "name": "Energy Absorption",
+          "effect": "More HP, and damage dealt heals the Melting Point.",
+          "advice": "Best against Fortress; EMP shuts it down.",
+          "icon": {
+            "glyph": "absorb"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Against Fortresses.",
+            "Your Melting Point is gaining ranks."
+          ],
+          "skip_when": [
+            "The enemy has EMP."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "advice": "Usually the first tech, so the beam connects from the back line.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "The Melting Point sits in the back line and must reach enemy giants."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "energy-diffraction",
+          "name": "Energy Diffraction",
+          "effect": "Five rays at 17% damage each; -30 range.",
+          "advice": "Fine against medium units and Crawler masses; poor against giants and EMP.",
+          "icon": {
+            "glyph": "beam-split"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy fields medium units or Crawler masses and you have several Melting Points."
+          ],
+          "skip_when": [
+            "The enemy has giants, its own Melting Points or EMP."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "electromagnetic-barrage",
+          "name": "Electromagnetic Barrage",
+          "effect": "Every 15 s, 16 EMP shots damage shields, slow units and disable techs.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "strong",
+          "take_when": [
+            "The enemy relies on shields, barriers or expensive techs."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "crawler-production",
+          "name": "Crawler Production",
+          "effect": "Produces eight Crawlers every 36 s, three times per fight.",
+          "advice": "Late-game protection for the beam.",
+          "icon": {
+            "glyph": "summon",
+            "badge": "production"
+          },
+          "summons": {
+            "unit": "crawler",
+            "rank": "unstated"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Late game, with several Melting Points that need chaff to protect them."
+          ],
+          "skip_when": [
+            "Early rounds or short fights."
+          ],
+          "confidence": "high",
+          "evidence": [
+            {
+              "source": "wikigg-melting-point",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-melting-point",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-thread-spawning-rules",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-guide-mechanics-faq",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "+50% HP and blocks 60 damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "The threats to the Melting Point are high-damage hits."
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "unit": "mustang",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-mustang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-mustang",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "missile-interceptor",
+          "name": "Missile Interceptor",
+          "effect": "Shoots down enemy missiles within 150 m, but stops firing at units.",
+          "advice": "Roughly one Mustang squad per Stormcaller squad. Niche, and the squad spends its shots on missiles.",
+          "icon": {
+            "glyph": "intercept"
+          },
+          "tier": "niche",
+          "take_when": [
+            "Enemy Stormcallers or other missile units shape the fight; roughly one Mustang squad per Stormcaller squad."
+          ],
+          "skip_when": [
+            "The enemy fields few missiles; the squad wastes its fire.",
+            "Battlefield powers are the threat; they cannot be intercepted."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "advice": "Needed in almost every game.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "Almost every game with Mustangs; it keeps the fragile squads alive and levelling."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "high-explosive-ammo",
+          "name": "High-Explosive Ammo",
+          "effect": "Adds 7 m splash at the cost of 35% attack.",
+          "icon": {
+            "glyph": "explosive"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy leans into Crawlers or other chaff."
+          ],
+          "skip_when": [
+            "Your Mustangs need raw damage against tougher targets.",
+            "Against Fangs and Wasps, buy Range first."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "aerial-specialization",
+          "name": "Aerial Specialization",
+          "effect": "+90% attack and +30 range against air units.",
+          "icon": {
+            "glyph": "air"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy has three or more Overlords or Wasp squads, or has teched its air."
+          ],
+          "skip_when": [
+            "Early, before the enemy commits to air."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "armor-piercing-bullets",
+          "name": "Armor-Piercing Bullets",
+          "effect": "+50% attack.",
+          "icon": {
+            "glyph": "pierce"
+          },
+          "tier": "strong",
+          "take_when": [
+            "Late game, after Range, when Mustangs need more general damage."
+          ],
+          "skip_when": [
+            "Before Range Enhancement.",
+            "Your Mustangs already stack other large attack buffs; bonuses add, so value drops."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "culling-rounds",
+          "name": "Culling Rounds",
+          "effect": "Instantly kills targets below an HP threshold; -35% attack.",
+          "icon": {
+            "glyph": "cull"
+          },
+          "tier": "unranked",
+          "skip_when": [
+            "The enemy relies on high-HP units or Armor Enhancement.",
+            "Your Mustangs already have High-Explosive Ammo; the pair is useless against most targets."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-mustang",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "overlord",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-overlord",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-overlord",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-photon-coating",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-status-effects",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "overlord-artillery",
+          "name": "Overlord Artillery",
+          "effect": "Adds two long-range ground-only cannons whose damage rises with rank.",
+          "icon": {
+            "glyph": "artillery"
+          },
+          "tier": "strong",
+          "take_when": [
+            "You face ground pushes or barriers, or you use Jump Drive."
+          ],
+          "skip_when": [
+            "You also take Range Enhancement and the cannons end up out-ranged by the main guns."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "launcher-overload",
+          "name": "Launcher Overload",
+          "effect": "Halves the attack interval but cuts range by 20.",
+          "icon": {
+            "glyph": "overload"
+          },
+          "tier": "core",
+          "take_when": [
+            "Paired with Range Enhancement to build a carry Overlord."
+          ],
+          "skip_when": [
+            "You cannot also afford Range and the Overlord would walk into the enemy."
+          ],
+          "confidence": "high",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "mothership",
+          "name": "Mothership",
+          "effect": "Releases a wave of five Wasps every 32 s, three times.",
+          "icon": {
+            "glyph": "summon",
+            "badge": "production"
+          },
+          "summons": {
+            "unit": "wasp",
+            "rank": "unstated"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Enemy single-target damage such as Melting Point, Phoenix or Marksman threatens the Overlord."
+          ],
+          "skip_when": [
+            "The enemy already has Mustangs or other anti-air that clears Wasps."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-thread-spawning-rules",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "jump-drive",
+          "name": "Jump Drive",
+          "effect": "Adds movement speed; lets you reposition the Overlord every deployment phase.",
+          "icon": {
+            "glyph": "jump"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You want to keep the opponent guessing where the Overlords will be each round."
+          ],
+          "skip_when": [
+            "Midgame, when you need the Overlord build to stay flexible."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "photon-emission",
+          "name": "Photon Emission",
+          "effect": "For 20 s, nearby allies take 30% less damage and ignore EMP, Ignite, Acid.",
+          "icon": {
+            "glyph": "aura"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Aggressive armies built on Steel Balls or Rhinos.",
+            "The enemy uses EMP, Acid, Ignite or Degeneration Beam on your units, especially air units."
+          ],
+          "skip_when": [
+            "The enemy has no status effects to block."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "wikigg-photon-coating",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "Adds 40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "core",
+          "take_when": [
+            "Paired with Launcher Overload."
+          ],
+          "skip_when": [
+            "As the only Overlord tech; MechaMonarch calls Range alone mostly useless."
+          ],
+          "confidence": "high",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "Adds 35% HP and blocks flat damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on Mustangs or other low-damage-per-hit anti-air."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "field-maintenance",
+          "name": "Field Maintenance",
+          "effect": "Adds 30% HP and regenerates HP while taking damage.",
+          "icon": {
+            "glyph": "repair"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on Fortress anti-air or Mustangs."
+          ],
+          "skip_when": [
+            "The enemy has Ignite, which blocks healing."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "wikigg-status-effects",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "high-explosive-ammo",
+          "name": "High-Explosive Ammo",
+          "effect": "Wider missile splash, but 40% less attack.",
+          "icon": {
+            "glyph": "explosive"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy board is heavy on Crawlers, Fangs, Wasps or Mustangs."
+          ],
+          "skip_when": [
+            "The Overlord's job is killing large, durable targets."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-overlord",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-overlord",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "phoenix",
+      "trap": "Building or teching Phoenixes too fast, which leaves them exposed to Anti-Air Fortresses.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-phoenix",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-phoenix",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "quantum-reassembly",
+          "name": "Quantum Reassembly",
+          "effect": "Once per fight, a destroyed Phoenix rebuilds beside a surviving one after 12 s.",
+          "icon": {
+            "glyph": "recycle"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Several Phoenixes are fielded and the enemy uses burst spells or abilities."
+          ],
+          "skip_when": [
+            "In 1v1 when you are not already winning; MechaMonarch calls it win-more."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "strong",
+          "take_when": [
+            "You play Phoenix as a long-range sniper."
+          ],
+          "skip_when": [
+            "Early rounds, when the money is better spent developing the board.",
+            "Alongside Launcher Overload into Fortress Anti-Air Barrage."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "launcher-overload",
+          "name": "Launcher Overload",
+          "effect": "Halves the attack interval at 25 less range.",
+          "icon": {
+            "glyph": "overload"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You defend or push and the Phoenix can survive at shorter range."
+          ],
+          "skip_when": [
+            "The enemy has Fortress Anti-Air Barrage; with Range too it leaves Phoenixes exposed."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "energy-shield",
+          "name": "Energy Shield",
+          "effect": "Shield equal to its HP that blocks at least one hit.",
+          "icon": {
+            "glyph": "shield"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy uses burst spells or abilities that one-shot Phoenixes."
+          ],
+          "skip_when": [
+            "Other techs serve your Phoenix plan; MechaMonarch's author uses it less over time."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "jump-drive",
+          "name": "Jump Drive",
+          "effect": "More speed, and free repositioning in every deployment phase.",
+          "icon": {
+            "glyph": "jump"
+          },
+          "tier": "strong",
+          "take_when": [
+            "You open with Phoenixes or buy them in round 1.",
+            "The enemy formation has holes to exploit."
+          ],
+          "skip_when": [
+            "Your play style does not use repositioning."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "electromagnetic-shot",
+          "name": "Electromagnetic Shot",
+          "effect": "Hits disable the target's techs and slow it by 40%.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "situational",
+          "take_when": [
+            "An enemy unit becomes a problem because of its techs."
+          ],
+          "skip_when": [
+            "Enemy units carry no key techs."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "elite-marksman",
+          "name": "Elite Marksman",
+          "effect": "+5 range and +20% attack per rank.",
+          "icon": {
+            "glyph": "reticle",
+            "badge": "elite"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Your Phoenixes are high rank and play the long-range sniper role."
+          ],
+          "skip_when": [
+            "Low-rank Phoenixes, or a short-range burst build."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "charged-shot",
+          "name": "Charged Shot",
+          "effect": "+200% attack at 25 less range.",
+          "icon": {
+            "glyph": "charged"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Your frontline is strong enough to protect a shorter-range Phoenix."
+          ],
+          "skip_when": [
+            "A weak frontline leaves the shorter-range Phoenix exposed."
+          ],
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "unit": "sledgehammer",
+      "trap": "Teching a long-range carry Sledgehammer (Range, EMP Shot, Mechanical Rage), which is easy to shut down.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "mm-sledgehammer",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-sledgehammer",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "field-maintenance",
+          "name": "Field Maintenance",
+          "effect": "Adds 30% HP and regenerates HP while taking damage.",
+          "icon": {
+            "glyph": "repair"
+          },
+          "order": 1,
+          "tier": "strong",
+          "take_when": [
+            "The Sledgehammers' job is to tank, in mirrors, or against Stormcallers."
+          ],
+          "skip_when": [
+            "The enemy has Ignite, which blocks healing."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "damage-sharing",
+          "name": "Damage Sharing",
+          "effect": "Links adjacent Sledgehammers; adds 120% HP and splits damage taken evenly.",
+          "icon": {
+            "glyph": "share"
+          },
+          "tier": "situational",
+          "take_when": [
+            "A one-round finishing push with Field Maintenance against an enemy without Melting Points, Scorpions or Steel Balls."
+          ],
+          "skip_when": [
+            "The enemy has Melting Points, Steel Balls or other sustained beam damage."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "mechanical-rage",
+          "name": "Mechanical Rage",
+          "effect": "Adds 6 movement speed and attacks a second faster.",
+          "icon": {
+            "glyph": "rage"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Aggressive Sledgehammer play, or against Stormcallers."
+          ],
+          "skip_when": [
+            "Early, when the Sledgehammers are only screening."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-sledgehammer",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-sledgehammer",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-0-0-5",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "Adds 40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "The Sledgehammers are there to tank."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "mm-sledgehammer",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "electromagnetic-shot",
+          "name": "Electromagnetic Shot",
+          "effect": "Hits apply EMP, disabling the target's techs and slowing it.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "niche",
+          "take_when": [
+            "The enemy leans on a specific tech such as Rocket Punch Fortress or Steel Ball Mechanical Division."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "armor-piercing-bullets",
+          "name": "Armor-Piercing Bullets",
+          "effect": "Adds 250% attack but attacks 30% slower.",
+          "icon": {
+            "glyph": "pierce"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Fast aggressive Sledgehammer play against medium or large targets."
+          ],
+          "skip_when": [
+            "The enemy has plenty of Crawlers or Fangs for the Sledgehammers to clear."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-sledgehammer",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-sledgehammer",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "Adds 35% HP and blocks flat damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on Mustangs or Vulcans."
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "unit": "steel-ball",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-steel-ball",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-steel-ball",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "energy-absorption",
+          "name": "Energy Absorption",
+          "effect": "+40% HP, and damage dealt heals the unit.",
+          "advice": "Best against giants and barriers.",
+          "icon": {
+            "glyph": "absorb"
+          },
+          "tier": "core",
+          "take_when": [
+            "You push with Steel Balls and they can connect to a target.",
+            "Against giants and barriers."
+          ],
+          "skip_when": [
+            "The enemy has EMP."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "damage-sharing",
+          "name": "Damage Sharing",
+          "effect": "Adjacent Steel Balls link up, gain 120% HP and split damage taken.",
+          "icon": {
+            "glyph": "share"
+          },
+          "tier": "niche",
+          "take_when": [
+            "As a last-round surprise paired with Energy Absorption."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "core",
+          "take_when": [
+            "You build Steel Balls to answer enemy giants.",
+            "Against Hackers or Whirlwind and Final Blitz Rhinos."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "mechanical-division",
+          "name": "Mechanical Division",
+          "effect": "Each destroyed Steel Ball releases five rank-1 Crawlers.",
+          "icon": {
+            "glyph": "split"
+          },
+          "summons": {
+            "unit": "crawler",
+            "rank": "one"
+          },
+          "tier": "strong",
+          "take_when": [
+            "You have a Steel Ball Production Line, a producing War Factory or a Subsidized Steel Ball card.",
+            "The enemy has poor Crawler clear."
+          ],
+          "skip_when": [
+            "The enemy has strong chaff clear such as a Vulcan with Scorching Fire."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "+35% HP and blocks 60 damage per hit, more per rank.",
+          "advice": "Good against Mustangs.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy uses Mustangs or other low-damage attackers such as Fire Badgers or Vulcans."
+          ],
+          "skip_when": [
+            "The threats are high-damage single hits."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "fortified-target-lock",
+          "name": "Fortified Target Lock",
+          "effect": "When switching targets, prefers the highest-HP enemy in range.",
+          "icon": {
+            "glyph": "target-lock"
+          },
+          "tier": "niche",
+          "take_when": [
+            "With the High Range Steel Ball card."
+          ],
+          "skip_when": [
+            "In most games; MechaMonarch reports it rarely works out."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "kinetic-charge",
+          "name": "Kinetic Charge",
+          "effect": "+1 range for every 7 m moved, up to +100.",
+          "icon": {
+            "glyph": "kinetic"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Your Steel Balls cover a lot of ground before engaging, as in aggressive pushes."
+          ],
+          "skip_when": [
+            "The Steel Balls hold position."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-steel-ball",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "stormcaller",
+      "trap": "Stacking several techs on Stormcallers, whose rockets can still be shot down; MechaMonarch takes zero or one.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-stormcaller",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-stormcaller",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "incendiary-bomb",
+          "name": "Incendiary Bomb",
+          "effect": "Hits leave burning ground that hurts allies too; -15 range.",
+          "icon": {
+            "glyph": "fire-bomb"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Late game, when the enemy has no missile interception."
+          ],
+          "skip_when": [
+            "Your own units fight inside the target area.",
+            "The enemy can intercept missiles; the costly tech gets shot down."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "Your rockets are being intercepted; it commits you to further techs on a counterable unit."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "mm-stormcaller",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "launcher-overload",
+          "name": "Launcher Overload",
+          "effect": "Halves the attack interval and adds speed; -30 range.",
+          "advice": "Helps get rockets through missile interception.",
+          "icon": {
+            "glyph": "overload"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy intercepts missiles with Mustangs or other anti-missile tech."
+          ],
+          "skip_when": [
+            "The enemy has no missile interception."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "high-explosive-ammo",
+          "name": "High-Explosive Ammo",
+          "effect": "Larger splash at the cost of half its attack.",
+          "advice": "A cheap first tech that wipes Fang groups.",
+          "icon": {
+            "glyph": "explosive"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "The enemy fields grouped chaff such as Fangs."
+          ],
+          "skip_when": [
+            "You need damage against single tough targets."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "electromagnetic-explosion",
+          "name": "Electromagnetic Explosion",
+          "effect": "Hits disable the target's techs and slow it by 40%.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "situational",
+          "take_when": [
+            "A teched enemy formation must lose its techs."
+          ],
+          "skip_when": [
+            "The enemy can intercept the rockets carrying it."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "heavy-missile",
+          "name": "Heavy Missile",
+          "effect": "+80% attack and tougher missiles, with a slower attack interval.",
+          "icon": {
+            "glyph": "missile-heavy"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy shoots down your rockets."
+          ],
+          "skip_when": [
+            "The targets are light units; the slower firing wastes shots."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-stormcaller",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "vortex",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vortex",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-status-effects",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "Adds 40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "unranked",
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "mobile-power-station",
+          "name": "Mobile Power Station",
+          "effect": "Adds 10 Vortex range; nearby ground allies gain attack (does not stack).",
+          "icon": {
+            "glyph": "aura"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The Vortex supports a front line of your own ground damage dealers within 100m."
+          ],
+          "skip_when": [
+            "Your damage comes mainly from air units, which do not get the bonus."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "wikigg-status-effects",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-1-11-1",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "electromagnetic-cloud",
+          "name": "Electromagnetic Cloud",
+          "effect": "Attacks apply EMP to the target and enemies within 10m.",
+          "icon": {
+            "glyph": "emp-cloud"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The Vortex plays support and the enemy depends on its techs."
+          ],
+          "skip_when": [
+            "The enemy has photon coating up for the start of the fight."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "electromagnetic-twin",
+          "name": "Electromagnetic Twin",
+          "effect": "Summons a 1-HP rank-1 Vortex mirage with reduced attack at fight start.",
+          "icon": {
+            "glyph": "twin"
+          },
+          "summons": {
+            "unit": "vortex",
+            "rank": "one"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Several Vortexes are your main anti-ground damage."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-0-0-5",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "accumulator-shield",
+          "name": "Accumulator Shield",
+          "effect": "Attacking charges and drops shield bubbles; each needs more attacks; scales with rank.",
+          "icon": {
+            "glyph": "shield"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The Vortex plays front-line support."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "grid-integration",
+          "name": "Grid Integration",
+          "effect": "Gains attack for each other Vortex linked within 35m, up to three.",
+          "icon": {
+            "glyph": "grid"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Several Vortexes stand close together as your main damage."
+          ],
+          "skip_when": [
+            "You field only one or two spread-out Vortexes."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "emergency-armor",
+          "name": "Emergency Armor",
+          "effect": "First drop below half HP grants 4 s of invulnerability and untargetability.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The Vortex is a front-line tank."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "field-maintenance",
+          "name": "Field Maintenance",
+          "effect": "Adds 30% HP and regenerates HP while taking damage.",
+          "icon": {
+            "glyph": "repair"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The Vortex is a front-line tank."
+          ],
+          "skip_when": [
+            "The enemy has Ignite, which blocks healing."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "machine-learning",
+          "name": "Machine Learning",
+          "effect": "Doubles experience gain.",
+          "icon": {
+            "glyph": "xp"
+          },
+          "tier": "unranked",
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-vortex",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-0-0-4",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "vulcan",
+      "trap": "Buying Range Enhancement before anything on the board can handle the giants and barriers it will lock onto.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "ignite",
+          "name": "Ignite",
+          "effect": "Attacks set the target on fire, draining HP and blocking healing.",
+          "icon": {
+            "glyph": "fire"
+          },
+          "tier": "niche",
+          "take_when": [
+            "The enemy relies on a War Factory."
+          ],
+          "skip_when": [
+            "The Vulcan is only there to clear light units."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "advice": "Risky; a long-range Vulcan can lock onto barriers and giants and spend the fight firing at them.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "situational",
+          "take_when": [
+            "A ranged Melting Point or other giant killer already handles enemy giants and barriers."
+          ],
+          "skip_when": [
+            "The enemy fields barriers or giants that a long-range Vulcan would lock onto first."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "incendiary-bomb",
+          "name": "Incendiary Bomb",
+          "effect": "Every 16 s, fire bombs ignite the ground under enemies 40-180 m away.",
+          "advice": "Use it against Mustangs and other units that stay out of flame range.",
+          "icon": {
+            "glyph": "fire-bomb"
+          },
+          "tier": "strong",
+          "take_when": [
+            "The enemy has committed heavily to ground chaff or Mustangs."
+          ],
+          "skip_when": [
+            "The enemy army is mostly air."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "scorching-fire",
+          "name": "Scorching Fire",
+          "effect": "+85% attack.",
+          "icon": {
+            "glyph": "fire-up"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy fields medium units such as Sledgehammers or Steel Balls.",
+            "Enemy Crawlers are levelled or armoured."
+          ],
+          "skip_when": [
+            "The Vulcan only faces unlevelled light units it already clears."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "best-partner",
+          "name": "Best Partner",
+          "effect": "Summons one Marksman of the same rank at the start of each fight.",
+          "icon": {
+            "glyph": "summon"
+          },
+          "summons": {
+            "unit": "marksman",
+            "rank": "same"
+          },
+          "tier": "strong",
+          "take_when": [
+            "You field several Vulcans and want anti-heavy damage behind them.",
+            "The enemy pushes with Wraiths and your Marksmen have Aerial Specialization."
+          ],
+          "skip_when": [
+            "You have only one low-rank Vulcan."
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "sticky-oil-bomb",
+          "name": "Sticky Oil Bomb",
+          "effect": "Every 16 s, slowing oil bombs up to 180 m; fire ignites them.",
+          "icon": {
+            "glyph": "oil"
+          },
+          "tier": "niche",
+          "take_when": [
+            "Incendiary Bomb or other fire is already on the board to ignite the oil."
+          ],
+          "skip_when": [
+            "You have no fire source to light the oil."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "+50% HP and blocks 60 damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "situational",
+          "take_when": [
+            "In long games where the Vulcans are your front line and take many small hits."
+          ],
+          "skip_when": [
+            "The enemy army is only light units."
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "unit": "war-factory",
+      "trap": "Building a production War Factory from scratch, which costs so much economy that cheap counters punish it.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-war-factory",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-war-factory",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-photon-coating",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "Adds 40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "strong",
+          "take_when": [
+            "The enemy answers with Acid Scorpions or Melting Points and you need to shoot them from the back."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "phoenix-production",
+          "name": "Phoenix Production",
+          "effect": "Produces one Phoenix every 17.2 s during the fight, six times.",
+          "icon": {
+            "glyph": "summon",
+            "badge": "production"
+          },
+          "summons": {
+            "unit": "phoenix",
+            "rank": "same"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Your army lacks anti-air; the War Factory cannot shoot air."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-thread-spawning-rules",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-1-11-0-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "steel-ball-production",
+          "name": "Steel Ball Production",
+          "effect": "Produces one Steel Ball every 9.7 s during the fight, ten times.",
+          "icon": {
+            "glyph": "summon",
+            "badge": "production"
+          },
+          "summons": {
+            "unit": "steel-ball",
+            "rank": "same"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You already have Steel Ball tech, especially Mechanical Division, for a stream of chaff."
+          ],
+          "skip_when": [
+            "You would have to buy the Steel Ball techs from scratch."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-thread-spawning-rules",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-1-11-0-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "sledgehammer-production",
+          "name": "Sledgehammer Production",
+          "effect": "Produces one Sledgehammer every 6.6 s during the fight, 14 times.",
+          "icon": {
+            "glyph": "summon",
+            "badge": "production"
+          },
+          "summons": {
+            "unit": "sledgehammer",
+            "rank": "same"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You want screening bodies that move with the factory."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-thread-spawning-rules",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-1-11-0-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "missile-interceptor",
+          "name": "Missile Interceptor",
+          "effect": "Shoots down enemy missiles within 150m; weakens under sustained use.",
+          "icon": {
+            "glyph": "intercept"
+          },
+          "tier": "situational",
+          "take_when": [
+            "The enemy relies on missiles such as Stormcallers, Fortress anti-air or Melting Point EMP barrages."
+          ],
+          "skip_when": [
+            "The enemy uses Overlords with Launcher Overload, which overwhelm it."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "launcher-overload",
+          "name": "Launcher Overload",
+          "effect": "Halves the attack interval but cuts range by 20.",
+          "icon": {
+            "glyph": "overload"
+          },
+          "tier": "situational",
+          "take_when": [
+            "After Range Enhancement, in War Factory mirrors or against Fortresses."
+          ],
+          "skip_when": [
+            "You do not have Range yet."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "photon-coating",
+          "name": "Photon Coating",
+          "effect": "For 30 s from fight start, takes 30% less damage; ignores EMP, Ignite, Acid, Degeneration.",
+          "icon": {
+            "glyph": "photon"
+          },
+          "tier": "niche",
+          "take_when": [
+            "A one-round play placing the factory on the front line to soak damage."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "wikigg-photon-coating",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-1-11-1",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "Adds 50% HP and blocks flat damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "The threats are Melting Points or Acid, which armor does not stop."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "high-explosive-ammo",
+          "name": "High-Explosive Ammo",
+          "effect": "Wider main-gun splash, but 40% less attack.",
+          "icon": {
+            "glyph": "explosive"
+          },
+          "tier": "niche",
+          "take_when": [
+            "Rhino or Crawler all-ins, though a Wraith answers those better."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-war-factory",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-war-factory",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "wasp",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-wasp",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-wasp",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "energy-shield",
+          "name": "Energy Shield",
+          "effect": "Shield equal to its HP that blocks at least one hit.",
+          "icon": {
+            "glyph": "shield"
+          },
+          "tier": "unranked",
+          "skip_when": [
+            "Your Wasps serve as chaff against Mustangs; the shield is overkill there."
+          ],
+          "confidence": "low"
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "+40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "tier": "situational",
+          "take_when": [
+            "You are committing to Wasps."
+          ],
+          "skip_when": [
+            "Early, before you want to reveal a heavy Wasp commitment."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "mm-wasp",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "jump-drive",
+          "name": "Jump Drive",
+          "effect": "More speed, and free repositioning in every deployment phase.",
+          "advice": "Usually the first tech.",
+          "icon": {
+            "glyph": "jump"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "Almost always the first Wasp tech."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "ground-specialization",
+          "name": "Ground Specialization",
+          "effect": "+200% attack against ground units.",
+          "icon": {
+            "glyph": "ground"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Early game, when Wasps harass ground units."
+          ],
+          "skip_when": [
+            "Late game, when enemy anti-air shoots Wasps down fast."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "elite-marksman",
+          "name": "Elite Marksman",
+          "effect": "+5 range and +25% attack per rank.",
+          "icon": {
+            "glyph": "reticle",
+            "badge": "elite"
+          },
+          "tier": "niche",
+          "take_when": [
+            "Wasp-against-Wasp fights, where the extra range decides the exchange."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "ignite",
+          "name": "Ignite",
+          "effect": "Hits may set the target burning, blocking healing for 2 s.",
+          "icon": {
+            "glyph": "fire"
+          },
+          "tier": "niche",
+          "confidence": "medium"
+        },
+        {
+          "id": "electromagnetic-shot",
+          "name": "Electromagnetic Shot",
+          "effect": "Hits disable the target's techs and slow it by 40%.",
+          "icon": {
+            "glyph": "emp"
+          },
+          "tier": "niche",
+          "confidence": "medium"
+        },
+        {
+          "id": "high-explosive-ammo",
+          "name": "High-Explosive Ammo",
+          "effect": "Adds 7 m splash at the cost of 30% attack.",
+          "icon": {
+            "glyph": "explosive"
+          },
+          "tier": "niche",
+          "confidence": "medium"
+        },
+        {
+          "id": "armor-piercing-bullets",
+          "name": "Armor-Piercing Bullets",
+          "effect": "+50% attack.",
+          "icon": {
+            "glyph": "pierce"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "A specialization tech fits; MechaMonarch rates those higher."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "aerial-specialization",
+          "name": "Aerial Specialization",
+          "effect": "+90% attack and +30 range against air units.",
+          "icon": {
+            "glyph": "air"
+          },
+          "tier": "core",
+          "take_when": [
+            "You commit to Wasps and must win air-against-air fights."
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "unit": "wraith",
+      "trap": "Buying Floating Artillery Array as an early second tech and losing a whole round of tempo to its price.",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-wraith",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-wraith",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-status-effects",
+          "checked": "2026-12-05"
+        }
+      ],
+      "techs": [
+        {
+          "id": "floating-artillery-array",
+          "name": "Floating Artillery Array",
+          "effect": "Doubles the floating cannons from four to eight.",
+          "icon": {
+            "glyph": "artillery",
+            "badge": "elite"
+          },
+          "order": 2,
+          "tier": "strong",
+          "take_when": [
+            "In close-range fights, as the second tech after Range Enhancement."
+          ],
+          "skip_when": [
+            "Supply is too tight to afford it as a second tech this round."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-wraith",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "range-enhancement",
+          "name": "Range Enhancement",
+          "effect": "Adds 40 range.",
+          "icon": {
+            "glyph": "range"
+          },
+          "order": 1,
+          "tier": "core",
+          "take_when": [
+            "The Wraith is your main chaff clear, ideally the round after you field it."
+          ],
+          "skip_when": [
+            "You use the Wraith only to defend and it does not need the reach."
+          ],
+          "confidence": "high",
+          "evidence": [
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-wraith",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "armor-enhancement",
+          "name": "Armor Enhancement",
+          "effect": "Adds 35% HP and blocks flat damage per hit, more per rank.",
+          "icon": {
+            "glyph": "armor"
+          },
+          "tier": "niche",
+          "take_when": [
+            "A one-round play to stall Mustang-heavy armies that cannot beat the damage block."
+          ],
+          "skip_when": [
+            "The enemy has Melting Points or other high-damage counters."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-wraith",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "degeneration-beam",
+          "name": "Degeneration Beam",
+          "effect": "Enemies within 120m move slower, deal 20% less and take 30% more damage.",
+          "icon": {
+            "glyph": "degenerate"
+          },
+          "tier": "situational",
+          "take_when": [
+            "Close-range fights where both armies meet near the middle.",
+            "First tech on a unit-drop Wraith when another unit already clears chaff.",
+            "Defending a heavy flank, where the attacker cannot apply photon coating."
+          ],
+          "skip_when": [
+            "The enemy has or will buy photon coating sources such as Overlord Photon Emission."
+          ],
+          "confidence": "medium"
+        },
+        {
+          "id": "field-maintenance",
+          "name": "Field Maintenance",
+          "effect": "Adds 30% HP and regenerates HP while taking damage.",
+          "icon": {
+            "glyph": "repair"
+          },
+          "tier": "niche",
+          "skip_when": [
+            "The enemy has EMP or Melting Points by midgame."
+          ],
+          "confidence": "low",
+          "evidence": [
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-wraith",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "high-explosive-ammo",
+          "name": "High-Explosive Ammo",
+          "effect": "Wider cannon splash, but 30% less attack.",
+          "icon": {
+            "glyph": "explosive"
+          },
+          "tier": "niche",
+          "take_when": [
+            "Late game with lots of chaff, Loose Formation Crawlers, or a Wraith mirror."
+          ],
+          "skip_when": [
+            "The enemy fields medium units such as Steel Balls."
+          ],
+          "confidence": "high",
+          "evidence": [
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "mm-wraith",
+              "checked": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "land-cruiser",
+          "name": "Land Cruiser",
+          "effect": "Becomes a ground unit; gains 50 range, attacks slower, loses anti-air.",
+          "icon": {
+            "glyph": "transform"
+          },
+          "order": 3,
+          "tier": "situational",
+          "take_when": [
+            "As a third tech after Range and Floating Artillery Array.",
+            "Enemy anti-air specialization keeps locking onto your Wraiths."
+          ],
+          "skip_when": [
+            "The enemy fields Wasps, which a grounded Wraith cannot shoot."
+          ],
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source": "wikigg-wraith",
+              "checked": "2026-12-05"
+            },
+            {
+              "source": "steam-patch-2-0-0-3",
+              "checked": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tech_synergies": [
+    {
+      "id": "vulcan-best-partner",
+      "kind": "chain",
+      "title": "Best Partner adds a Marksman to every Vulcan",
+      "steps": [
+        "vulcan/best-partner"
+      ],
+      "why": "Each Vulcan summons one Marksman of its own rank when the fight starts. The Marksman kills the medium and large targets that stall the Vulcan, without using a deployment slot. Game River raised its price in 1.11.0.2 because Vulcan with Marksman had become one of the most popular combinations and the tech too strong.",
+      "works": "confirmed",
+      "worth": "strong",
+      "take_when": [
+        "You field several Vulcans and need damage against big targets behind them.",
+        "The enemy pushes with Wraiths and your Marksmen can hit air."
+      ],
+      "skip_when": [
+        "You have only one low-rank Vulcan."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-patch-1-11-0-2",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "vulcan-marksman-fang",
+      "kind": "chain",
+      "title": "Vulcan to Marksman to Fang",
+      "steps": [
+        "vulcan/best-partner",
+        "marksman/shooting-squad"
+      ],
+      "carries": [
+        "fang/portable-shield"
+      ],
+      "why": "With Shooting Squad, each Marksman summons four Fangs of its rank, and players report that the Marksman from Best Partner does so too. Fang techs such as Portable Shield then apply to those Fangs. The value comes from multiplying techs across units you already own; buying three tech families to build the chain costs more than it returns.",
+      "works": "reported",
+      "worth": "overpriced-from-scratch",
+      "take_when": [
+        "You already field many Vulcans or Marksmen of good rank.",
+        "You need extra chaff and have no deployment slots left."
+      ],
+      "skip_when": [
+        "You would buy Best Partner, Shooting Squad and a Fang tech from nothing.",
+        "You have only one or two Marksmen."
+      ],
+      "confidence": "low",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-marksman",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-thread-spawning-rules",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-guide-mechanics-faq",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "fortress-fang-production",
+      "kind": "chain",
+      "title": "Fortress Fang Production feeds your Fang techs",
+      "steps": [
+        "fortress/fang-production"
+      ],
+      "carries": [
+        "fang/portable-shield",
+        "fang/ignite"
+      ],
+      "why": "Fang Production makes squads of Fangs three times per fight. Surrey's Fortress and Fang builds pair it with Fang techs, the shield above all, so the produced Fangs screen the Fortress. Neither the wiki nor the guides give the rank of the produced Fangs; players report rank 1.",
+      "works": "reported",
+      "worth": "situational",
+      "take_when": [
+        "Fangs are already part of your army and you own Fang techs.",
+        "The enemy has Melting Points, Scorpions or other giant killers aimed at your Fortress."
+      ],
+      "skip_when": [
+        "You would buy Fortress and Fang techs only to make the chain; more Fangs may cost less."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fortress",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-fang",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-guide-mechanics-faq",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "steel-ball-mechanical-division",
+      "kind": "chain",
+      "title": "Steel Balls leave Crawlers behind",
+      "steps": [
+        "steel-ball/mechanical-division"
+      ],
+      "carries": [
+        "crawler/replicate"
+      ],
+      "why": "Each Steel Ball that dies leaves five rank-1 Crawlers. They arrive after the enemy's first chaff clear is spent and pull fire off your surviving units. Crawler techs you own are reported to apply to them.",
+      "works": "confirmed",
+      "worth": "situational",
+      "take_when": [
+        "You field several Steel Balls, or produce them from a War Factory.",
+        "The enemy lacks splash damage to clear late Crawlers."
+      ],
+      "skip_when": [
+        "The enemy has Vulcans, Fire Badgers or other area damage waiting for the Crawlers."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-steel-ball",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-steel-ball",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "melting-point-crawler-production",
+      "kind": "chain",
+      "title": "Melting Point Crawler Production",
+      "steps": [
+        "melting-point/crawler-production"
+      ],
+      "carries": [
+        "crawler/replicate"
+      ],
+      "why": "Crawler Production releases packs of Crawlers during the fight to draw fire away from the beam. Surrey treats it as late-game protection when you own several Melting Points. Whether your Crawler techs apply to these Crawlers is reported by players only.",
+      "works": "reported",
+      "worth": "situational",
+      "take_when": [
+        "Late game, with several Melting Points that enemy damage keeps reaching."
+      ],
+      "skip_when": [
+        "You have one Melting Point; Range and Energy Absorption do more for it."
+      ],
+      "confidence": "low",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-melting-point",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-guide-mechanics-faq",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "abyss-dark-companion",
+      "kind": "chain",
+      "title": "Dark Companion adds a Wraith to every Abyss",
+      "steps": [
+        "abyss/dark-companion"
+      ],
+      "why": "Each Abyss summons one Wraith of its own rank when the fight starts. The Wraith clears the small units the Abyss handles badly; the wiki calls Abyss the obvious Wraith partner for this reason.",
+      "works": "confirmed",
+      "worth": "strong",
+      "take_when": [
+        "The Abyss is your main damage and you lack chaff clear."
+      ],
+      "skip_when": [
+        "The enemy has anti-air that kills the summoned Wraith quickly."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-abyss",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-wraith",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-patch-1-11-1-2",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "overlord-mothership-wasps",
+      "kind": "chain",
+      "title": "Overlord Mothership releases Wasps",
+      "steps": [
+        "overlord/mothership"
+      ],
+      "why": "Each Overlord releases five Wasps every 32 seconds, three times, as bodies that draw single-target fire. The wiki gives no rank for them; a player reports rank 1, and no page says whether Wasp techs apply.",
+      "works": "confirmed",
+      "worth": "situational",
+      "take_when": [
+        "Melting Points, Phoenixes or Marksmen threaten your Overlords."
+      ],
+      "skip_when": [
+        "The enemy already has Mustangs or other anti-air that clears Wasps."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-overlord",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-overlord",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-thread-spawning-rules",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "war-factory-steel-ball-crawlers",
+      "kind": "chain",
+      "title": "War Factory Steel Balls with Mechanical Division",
+      "steps": [
+        "war-factory/steel-ball-production",
+        "steel-ball/mechanical-division"
+      ],
+      "why": "The factory adds a Steel Ball every 9.7 seconds, up to ten. With Mechanical Division each one that dies leaves five rank-1 Crawlers, a steady stream of tanks and chaff. MechaMonarch recommends the pairing; no game text states that factory-made Balls drop Crawlers.",
+      "works": "reported",
+      "worth": "situational",
+      "take_when": [
+        "You already own Mechanical Division and a War Factory."
+      ],
+      "skip_when": [
+        "You would buy the factory production and the Steel Ball tech from nothing."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-war-factory",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-steel-ball",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-war-factory",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-steel-ball",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "war-factory-production",
+      "kind": "chain",
+      "title": "War Factory production lines",
+      "steps": [
+        "war-factory/sledgehammer-production"
+      ],
+      "partners": [
+        "phoenix",
+        "steel-ball"
+      ],
+      "why": "A War Factory can produce Sledgehammers, Steel Balls or Phoenixes during the fight, and the produced units use the techs you own for their type. MechaMonarch and players report that they spawn at the factory's rank. Game River cut production in 1.11.0.1 because production factories were too strong.",
+      "works": "confirmed",
+      "worth": "situational",
+      "take_when": [
+        "You are already committed to War Factories and want bodies or anti-air that keep coming."
+      ],
+      "skip_when": [
+        "You would build a production factory from scratch; the economy you give up gets punished."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-war-factory",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-war-factory",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-patch-1-11-0-1",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-thread-spawning-rules",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "sticky-oil-fire",
+      "kind": "combo",
+      "title": "Sticky Oil and fire",
+      "techs": [
+        "vulcan/sticky-oil-bomb",
+        "vulcan/incendiary-bomb"
+      ],
+      "partners": [
+        "fire-badger"
+      ],
+      "why": "Oil slows enemies, and any fire attack or burning ground turns connected oil into burning ground. Vulcan and Fire Badger attacks count as fire, so a Vulcan lights its own oil; Incendiary Bomb adds more fire at range.",
+      "works": "confirmed",
+      "worth": "unrated",
+      "take_when": [
+        "Enemy ground units have to cross the oiled ground to reach you."
+      ],
+      "skip_when": [
+        "Your own chaff must cross the same ground; the fire burns it too."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-status-effects",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-vulcan",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-fire-badger",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "wraith-degeneration-amplifier",
+      "kind": "combo",
+      "title": "Degeneration Beam makes the whole army hit harder",
+      "techs": [
+        "wraith/degeneration-beam"
+      ],
+      "why": "Enemies within 120 m of the Wraith move slower, deal 20% less damage and take 30% more damage from every attack, so all your units hit them harder. Photon coating makes units immune.",
+      "works": "confirmed",
+      "worth": "strong",
+      "take_when": [
+        "Both armies fight at close range near the middle.",
+        "Several of your damage dealers can reach units inside the aura."
+      ],
+      "skip_when": [
+        "The enemy has photon coating, such as Overlord Photon Emission."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-wraith",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-status-effects",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-wraith",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "overlord-photon-shield",
+      "kind": "combo",
+      "title": "Photon Emission protects the units around an Overlord",
+      "techs": [
+        "overlord/photon-emission"
+      ],
+      "why": "At the start of the fight, allies within 100 m, air and ground, get photon coating for 20 seconds: 30% less damage taken and immunity to EMP, Ignite, Acid and Degeneration Beam. The Overlord itself is not covered, and the coating lands after a short delay.",
+      "works": "confirmed",
+      "worth": "situational",
+      "take_when": [
+        "Your army depends on techs the enemy would switch off with EMP.",
+        "The enemy uses Degeneration Beam, Acid or Ignite."
+      ],
+      "skip_when": [
+        "The enemy has no EMP, Ignite, Acid or Degeneration."
+      ],
+      "confidence": "high",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-overlord",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-photon-coating",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "mm-overlord",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-patch-1-10-2",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "vortex-power-station",
+      "kind": "combo",
+      "title": "Mobile Power Station boosts nearby ground units",
+      "techs": [
+        "vortex/mobile-power-station"
+      ],
+      "why": "Ground allies within 100 m of the Vortex deal 30% more damage; several Vortexes do not stack the bonus. The wiki tech card still shows 20%, the value before patch 1.11.1.",
+      "works": "confirmed",
+      "worth": "unrated",
+      "take_when": [
+        "Your main ground damage stands within 100 m of a Vortex that survives."
+      ],
+      "skip_when": [
+        "Your damage comes from air units, which get no bonus."
+      ],
+      "confidence": "medium",
+      "validated_through": "2.1.0.3",
+      "evidence": [
+        {
+          "source": "wikigg-vortex",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "wikigg-status-effects",
+          "checked": "2026-12-05"
+        },
+        {
+          "source": "steam-patch-1-11-1",
+          "checked": "2026-12-05"
+        }
+      ]
+    }
+  ]
+}
